@@ -244,7 +244,8 @@ def main():
     # ---- 8. supplementary fixed-seed replicates from C's per-seed columns ---
     # Run C saved Y for each of its 10 seeds separately; each column is itself a
     # complete fixed-seed (CRN) Sobol run on the same X. Re-analysing them costs
-    # no model evaluations and gives 16 fixed-seed replicates in total.
+    # no model evaluations and gives the distinct fixed-seed replicates (15: seed 7 is in both A and C, so its C
+    # column duplicates A_seed7 and is skipped).
     from SALib.analyze.sobol import analyze as sobol_analyze
     c_id = next((r for r in order if r.startswith("C_")), None)
     supp = {}
@@ -254,6 +255,14 @@ def main():
         for s in SCENARIOS:
             Ymat = np.load(os.path.join(rundir, f"Y_{c_id}_{s}_perseed.npy"))
             for k, sd in enumerate(seeds_c):
+                a_twin = f"A_seed{sd}"
+                if a_twin in runs:
+                    # same seed as a run-A seed: same noise path, not an extra replicate
+                    # (seed 7 is in both lists). Verify bit-identity, then skip it.
+                    assert np.array_equal(Ymat[:, k], np.load(os.path.join(rundir, f"Y_{a_twin}_{s}.npy"))), (s, sd)
+                    supp.setdefault("skipped_duplicate_C_columns", {})[s] = supp.get(
+                        "skipped_duplicate_C_columns", {}).get(s, []) + [sd]
+                    continue
                 Si = sobol_analyze({"num_vars": len(names), "names": names}, Ymat[:, k],
                                    calc_second_order=True, num_resamples=1000, seed=8162026)
                 fixed_ST[s][f"Cseed{sd}"] = np.asarray(Si["ST"])
@@ -290,10 +299,10 @@ def main():
         supp[s]["top4_per_fixed_seed"] = {r: [names[i] for i in np.argsort(-fixed_ST[s][r])[:4]] for r in R}
         supp[s]["sum_ST_delivery4_per_fixed_seed"] = {
             r: float(sum(fixed_ST[s][r][idx[p]] for p in DELIVERY4)) for r in R}
-    out["fixed_seed_replicates_16"] = {"seed42_position": pct, "extra": supp,
+    out["fixed_seed_replicates_distinct"] = {"seed42_position": pct, "extra": supp,
                                       "ST": {s: {r: v.tolist() for r, v in fixed_ST[s].items()} for s in SCENARIOS}}
-    md += ["## 8. Where seed 42 sits among 16 fixed-seed replicates",
-           "(6 A runs + the 10 per-seed columns of run C, re-analysed; no new model evaluations)", "",
+    md += [f"## 8. Where seed 42 sits among {len(fixed_ST[SCENARIOS[0]])} distinct fixed-seed replicates",
+           "(6 A runs + the per-seed columns of run C, re-analysed, excluding C's seed-7 column, which is bit-identical to A_seed7; no new model evaluations)", "",
            md_table(["scenario", "param", "S_T seed 42", "median", "min", "max", "SD", "seed-42 rank (1=lowest)"], rows), ""]
     if c_id:
         md += ["### Variance decomposition of Y in the CRN design (C per-seed matrix, 7680 rows × 10 seeds)", "",
@@ -306,7 +315,7 @@ def main():
              float(np.median(list(supp[s]["sum_ST_delivery4_per_fixed_seed"].values()))),
              max(supp[s]["sum_ST_delivery4_per_fixed_seed"].values()),
              supp[s]["sum_ST_delivery4_per_fixed_seed"][REF]] for s in SCENARIOS]
-    md += ["### Rank-1 parameter and Σ S_T(delivery4) across the 16 fixed seeds", "",
+    md += ["### Rank-1 parameter and Σ S_T(delivery4) across the distinct fixed seeds", "",
            md_table(["scenario", "rank-1 param (count)", "ΣS_T del4 min", "median", "max", "seed 42"], rows), ""]
 
     # ---- 9. width contrasts that actually change the parameter's width ----
@@ -324,8 +333,8 @@ def main():
                          ratios.get(c_id), "yes" if all(v < 1 for v in ratios.values()) else "NO"])
     out["width_contrasts"] = wc
     md += ["## 9. Prior-width contrasts (only scenario pairs where the parameter's own width differs)", "",
-           "Ratio = S_T(narrower prior) / S_T(wider prior). Fixed-seed columns: 16 replicates.", "",
-           md_table(["param", "contrast", "seed 42", "median (16)", "min (16)", "max (16)", c_id or "C",
+           "Ratio = S_T(narrower prior) / S_T(wider prior). Fixed-seed columns: distinct fixed-seed replicates (15).", "",
+           md_table(["param", "contrast", "seed 42", "median (15)", "min (15)", "max (15)", c_id or "C",
                      "narrower < wider in all"], rows), ""]
 
     # ---- headline verdicts ---------------------------------------------
@@ -334,7 +343,7 @@ def main():
         return all(fn(r, s) for r in rs for s in SCENARIOS if (r, s) in ST)
     ref_top4 = {s: set(per_run[REF][s]["top4"]) for s in SCENARIOS}
     verdict = {
-        "rank1_param_same_as_seed42_all_16_fixed_seeds_and_C": all(
+        "rank1_param_same_as_seed42_all_distinct_fixed_seeds_and_C": all(
             v == names[int(np.argmax(ST[(REF, s)]))] for s in SCENARIOS
             for v in list(supp[s]["rank1_param_per_fixed_seed"].values()) +
             ([names[int(np.argmax(ST[(c_id, s)]))]] if c_id else [])),
@@ -342,7 +351,7 @@ def main():
         "fus_ST_below_0.01_all_A_and_C": every(lambda r, s: ST[(r, s)][idx[FUS]] < 0.01, fixed_like),
         "fus_ST_below_0.01_B": every(lambda r, s: ST[(r, s)][idx[FUS]] < 0.01, [r for r in order if r.startswith("B_")]),
         "strict_3scenario_ordering_holds_all_runs_width_varied_params": all(sec5[p]["all_hold"] for p in WIDTH_VARIED),
-        "width_narrowing_lowers_ST_all_16_fixed_seeds_and_C": all(
+        "width_narrowing_lowers_ST_all_distinct_fixed_seeds_and_C": all(
             v < 1 for ratios in wc.values() for v in ratios.values()),
         "max_narrow_over_wide_ratio_k_T4_entry_eq_vs_asdoc": max(wc["k_T4_entry: equal_width/as_documented"].values()),
         "max_narrow_over_wide_ratio_t4_dose_eq_vs_asdoc": max(wc["t4_dose_total: equal_width/as_documented"].values()),

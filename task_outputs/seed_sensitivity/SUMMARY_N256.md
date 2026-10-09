@@ -208,35 +208,35 @@ vs task7 rerun (`percentile_cis.json`, same X, same bootstrap seed) and vs the o
 | rho_g | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.8424 | 0.0000 |
 | rho_i | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.9680 | 0.0000 |
 
-## 8. Where seed 42 sits among 16 fixed-seed replicates
-(6 A runs + the 10 per-seed columns of run C, re-analysed; no new model evaluations)
+## 8. Where seed 42 sits among 15 distinct fixed-seed replicates
+(6 A runs + the per-seed columns of run C, re-analysed, excluding C's seed-7 column, which is bit-identical to A_seed7; no new model evaluations)
 
 | scenario | param | S_T seed 42 | median | min | max | SD | seed-42 rank (1=lowest) |
 |---|---|---|---|---|---|---|---|
-| as_documented | k_T4_entry | 0.0393 | 0.0269 | 0.0031 | 0.0660 | 0.0170 | 14/16 |
-| as_documented | t4_dose_total | 0.0581 | 0.0890 | 0.0145 | 0.3682 | 0.0923 | 6/16 |
-| as_documented | gm2_synth | 0.2365 | 0.3506 | 0.2365 | 0.4323 | 0.0630 | 1/16 |
-| as_documented | k_T4_payload | 0.1009 | 0.1064 | 0.0448 | 0.1343 | 0.0281 | 7/16 |
-| as_documented | km_brain | 0.1851 | 0.1335 | 0.0321 | 0.1995 | 0.0472 | 14/16 |
-| as_documented | vmax_brain | 0.2220 | 0.2224 | 0.0852 | 0.2808 | 0.0427 | 8/16 |
-| as_documented | k_T4_decay | 0.2215 | 0.1441 | 0.0260 | 0.2215 | 0.0578 | 16/16 |
-| as_documented | IC50 | 0.0029 | 0.0038 | 0.0019 | 0.0063 | 0.0014 | 5/16 |
-| equal_width | k_T4_entry | 0.0015 | 0.0025 | 0.0001 | 0.0088 | 0.0029 | 7/16 |
-| equal_width | t4_dose_total | 0.0015 | 0.0099 | 0.0007 | 0.0876 | 0.0247 | 2/16 |
-| equal_width | gm2_synth | 0.2601 | 0.3846 | 0.2601 | 0.6495 | 0.0953 | 1/16 |
-| equal_width | k_T4_payload | 0.0966 | 0.1068 | 0.0633 | 0.1453 | 0.0269 | 7/16 |
-| equal_width | km_brain | 0.2063 | 0.1526 | 0.0459 | 0.2267 | 0.0491 | 15/16 |
-| equal_width | vmax_brain | 0.2453 | 0.2446 | 0.1240 | 0.3008 | 0.0380 | 9/16 |
-| equal_width | k_T4_decay | 0.2423 | 0.1607 | 0.0324 | 0.2423 | 0.0616 | 16/16 |
-| equal_width | IC50 | 0.0034 | 0.0044 | 0.0022 | 0.0072 | 0.0017 | 7/16 |
-| tier1_promotion | k_T4_entry | 0.0036 | 0.0028 | 0.0003 | 0.0069 | 0.0020 | 10/16 |
-| tier1_promotion | t4_dose_total | 0.0378 | 0.0812 | 0.0127 | 0.3820 | 0.1005 | 5/16 |
-| tier1_promotion | gm2_synth | 0.2501 | 0.3548 | 0.2501 | 0.4408 | 0.0628 | 1/16 |
-| tier1_promotion | k_T4_payload | 0.1015 | 0.1086 | 0.0449 | 0.1376 | 0.0292 | 7/16 |
-| tier1_promotion | km_brain | 0.1976 | 0.1420 | 0.0323 | 0.2081 | 0.0488 | 15/16 |
-| tier1_promotion | vmax_brain | 0.2350 | 0.2270 | 0.0858 | 0.2817 | 0.0437 | 12/16 |
-| tier1_promotion | k_T4_decay | 0.2323 | 0.1418 | 0.0253 | 0.2323 | 0.0601 | 16/16 |
-| tier1_promotion | IC50 | 0.0031 | 0.0039 | 0.0019 | 0.0065 | 0.0014 | 6/16 |
+| as_documented | k_T4_entry | 0.0393 | 0.0275 | 0.0031 | 0.0660 | 0.0174 | 13/15 |
+| as_documented | t4_dose_total | 0.0581 | 0.0884 | 0.0145 | 0.3682 | 0.0952 | 6/15 |
+| as_documented | gm2_synth | 0.2365 | 0.3555 | 0.2365 | 0.4323 | 0.0643 | 1/15 |
+| as_documented | k_T4_payload | 0.1009 | 0.1089 | 0.0448 | 0.1343 | 0.0273 | 6/15 |
+| as_documented | km_brain | 0.1851 | 0.1237 | 0.0321 | 0.1995 | 0.0479 | 13/15 |
+| as_documented | vmax_brain | 0.2220 | 0.2220 | 0.0852 | 0.2808 | 0.0441 | 8/15 |
+| as_documented | k_T4_decay | 0.2215 | 0.1441 | 0.0260 | 0.2215 | 0.0597 | 15/15 |
+| as_documented | IC50 | 0.0029 | 0.0039 | 0.0019 | 0.0063 | 0.0013 | 4/15 |
+| equal_width | k_T4_entry | 0.0015 | 0.0019 | 0.0001 | 0.0088 | 0.0030 | 7/15 |
+| equal_width | t4_dose_total | 0.0015 | 0.0097 | 0.0007 | 0.0876 | 0.0254 | 2/15 |
+| equal_width | gm2_synth | 0.2601 | 0.3976 | 0.2601 | 0.6495 | 0.0978 | 1/15 |
+| equal_width | k_T4_payload | 0.0966 | 0.1091 | 0.0633 | 0.1453 | 0.0258 | 6/15 |
+| equal_width | km_brain | 0.2063 | 0.1481 | 0.0459 | 0.2267 | 0.0496 | 14/15 |
+| equal_width | vmax_brain | 0.2453 | 0.2439 | 0.1240 | 0.3008 | 0.0391 | 9/15 |
+| equal_width | k_T4_decay | 0.2423 | 0.1607 | 0.0324 | 0.2423 | 0.0636 | 15/15 |
+| equal_width | IC50 | 0.0034 | 0.0046 | 0.0022 | 0.0072 | 0.0016 | 6/15 |
+| tier1_promotion | k_T4_entry | 0.0036 | 0.0032 | 0.0003 | 0.0069 | 0.0021 | 9/15 |
+| tier1_promotion | t4_dose_total | 0.0378 | 0.0803 | 0.0127 | 0.3820 | 0.1034 | 5/15 |
+| tier1_promotion | gm2_synth | 0.2501 | 0.3600 | 0.2501 | 0.4408 | 0.0638 | 1/15 |
+| tier1_promotion | k_T4_payload | 0.1015 | 0.1096 | 0.0449 | 0.1376 | 0.0284 | 6/15 |
+| tier1_promotion | km_brain | 0.1976 | 0.1389 | 0.0323 | 0.2081 | 0.0498 | 14/15 |
+| tier1_promotion | vmax_brain | 0.2350 | 0.2246 | 0.0858 | 0.2817 | 0.0451 | 11/15 |
+| tier1_promotion | k_T4_decay | 0.2323 | 0.1418 | 0.0253 | 0.2323 | 0.0621 | 15/15 |
+| tier1_promotion | IC50 | 0.0031 | 0.0040 | 0.0019 | 0.0065 | 0.0013 | 5/15 |
 
 ### Variance decomposition of Y in the CRN design (C per-seed matrix, 7680 rows × 10 seeds)
 
@@ -246,35 +246,35 @@ vs task7 rerun (`percentile_cis.json`, same X, same bootstrap seed) and vs the o
 | equal_width | 503.8100 | 0.1159 | 0.8364 | 0.0477 |
 | tier1_promotion | 500.5382 | 0.1252 | 0.7957 | 0.0791 |
 
-### Rank-1 parameter and Σ S_T(delivery4) across the 16 fixed seeds
+### Rank-1 parameter and Σ S_T(delivery4) across the distinct fixed seeds
 
 | scenario | rank-1 param (count) | ΣS_T del4 min | median | max | seed 42 |
 |---|---|---|---|---|---|
-| as_documented | gm2_synth: 15, vmax_brain: 1 | 0.2405 | 0.3658 | 0.4726 | 0.4198 |
-| equal_width | gm2_synth: 15, vmax_brain: 1 | 0.1915 | 0.2630 | 0.3418 | 0.3418 |
-| tier1_promotion | gm2_synth: 15, vmax_brain: 1 | 0.2375 | 0.3507 | 0.4569 | 0.3753 |
+| as_documented | gm2_synth: 14, vmax_brain: 1 | 0.2405 | 0.3658 | 0.4726 | 0.4198 |
+| equal_width | gm2_synth: 14, vmax_brain: 1 | 0.1915 | 0.2630 | 0.3418 | 0.3418 |
+| tier1_promotion | gm2_synth: 14, vmax_brain: 1 | 0.2375 | 0.3439 | 0.4569 | 0.3753 |
 
 ## 9. Prior-width contrasts (only scenario pairs where the parameter's own width differs)
 
-Ratio = S_T(narrower prior) / S_T(wider prior). Fixed-seed columns: 16 replicates.
+Ratio = S_T(narrower prior) / S_T(wider prior). Fixed-seed columns: distinct fixed-seed replicates (15).
 
-| param | contrast | seed 42 | median (16) | min (16) | max (16) | C_mean10_seeds0-9 | narrower < wider in all |
+| param | contrast | seed 42 | median (15) | min (15) | max (15) | C_mean10_seeds0-9 | narrower < wider in all |
 |---|---|---|---|---|---|---|---|
-| k_T4_entry | equal_width / as_documented | 0.0371 | 0.0787 | 0.0155 | 0.2449 | 0.1963 | yes |
-| k_T4_entry | tier1_promotion / as_documented | 0.0922 | 0.1069 | 0.0780 | 0.1779 | 0.1550 | yes |
-| t4_dose_total | equal_width / as_documented | 0.0257 | 0.2219 | 0.0172 | 0.2771 | 0.2509 | yes |
-| t4_dose_total | equal_width / tier1_promotion | 0.0394 | 0.2188 | 0.0375 | 0.2587 | 0.2303 | yes |
+| k_T4_entry | equal_width / as_documented | 0.0371 | 0.0776 | 0.0155 | 0.2449 | 0.1963 | yes |
+| k_T4_entry | tier1_promotion / as_documented | 0.0922 | 0.1042 | 0.0780 | 0.1779 | 0.1550 | yes |
+| t4_dose_total | equal_width / as_documented | 0.0257 | 0.2172 | 0.0172 | 0.2771 | 0.2509 | yes |
+| t4_dose_total | equal_width / tier1_promotion | 0.0394 | 0.2132 | 0.0375 | 0.2587 | 0.2303 | yes |
 
 ## Headline checks
 
 | check | result |
 |---|---|
-| rank1_param_same_as_seed42_all_16_fixed_seeds_and_C | False |
+| rank1_param_same_as_seed42_all_distinct_fixed_seeds_and_C | False |
 | top4_set_same_as_seed42_all_A_and_C | False |
 | fus_ST_below_0.01_all_A_and_C | True |
 | fus_ST_below_0.01_B | False |
 | strict_3scenario_ordering_holds_all_runs_width_varied_params | False |
-| width_narrowing_lowers_ST_all_16_fixed_seeds_and_C | True |
+| width_narrowing_lowers_ST_all_distinct_fixed_seeds_and_C | True |
 | max_narrow_over_wide_ratio_k_T4_entry_eq_vs_asdoc | 0.2449 |
 | max_narrow_over_wide_ratio_t4_dose_eq_vs_asdoc | 0.2771 |
 | no_rank_shift_ge2_among_nonnegligible_params_A_runs | False |
