@@ -1,0 +1,101 @@
+{
+ "model_label": "M3",
+ "model": "M3 = gm2_model_v3_m3.py (v3 with sigma_g 0.01; Step-1 rule selection)",
+ "gm2_model_v2_sha256": "6693427fa909a0a95093cf6797890c6c4004912fd2a54b7c9e9966e77fa8a4a6",
+ "gm2_model_v3_sha256": "d4e571684faf0568a2caae96ef5631ad3283e67f9e0d448abad125af3148b258",
+ "model_file_used": "gm2_model_v3_m3.py",
+ "model_sha256": "81c2ce15c561e0865cc65e0162f8068178d2bb1a45d93698d7dad81ed4ea6553",
+ "driver_sha256": {
+  "derive_fus_gain_mapping.py": "3e86a0baf9a0509ed678f73f193aa75d76783fcc89be435cac6486de72f88f86",
+  "diag_dt_convergence_dt005.py": "37342ce809b36bde82ad42e8999d8ef9381b89c222ef3c925d783cfb925c776e",
+  "factorial_arms_shapley.py": "aa23e3bb5fc03ed2b1798270a86d150e28ae96531286ed8ef1c901fc90036e89",
+  "factorial_arms_shapley_dt005.py": "7a22e665ce23e237d073831737a71f2469270098b518faccb1731a9ebe669d36",
+  "gm2_solver.py": "ab3cabf18853562d8421223b293d7723e09c8c92808f55a9c9f8f0366ebaa984",
+  "lsd_disease_params.py": "92c58fd1c45e8e3a3ba18f8ab259a652319c0a87f248028a6e5ba287b5cbc369",
+  "parallel_eval.py": "278a884bed51654ca33a7b274bb5d6cb6f6a789409c32507590c7d7547326307",
+  "run_acoustic_fus_analysis.py": "df418d9938dd81e345c7a50bb19565f0e9b42657f54096c99fb686c0ab575da9",
+  "sobol_driver_lsd.py": "e5308f7157a5248056dce6bb947675eeee7272fa126372cd43cbd2118fc0b85a",
+  "sobol_driver_v2.py": "e12b78395b5d576397edf197c75383eb14a43766abdaeb906eb87b2a3c27f601",
+  "task10_seed_sensitivity.py": "0358045bf1dc39c93efc7fe9ac9556fc4fbb5f8ccdeb195a6ac3d82dd62fe229",
+  "task1_full14.py": "4b72d210595341349d28820555bed8e60c56cd087636d5548fc706f7badd014a",
+  "task2_convergence_grid.py": "6b9ed0fbe36fb535671b2348a13eb2f65a3f4ab62dd6dc379952d9535544f460",
+  "task2c_convergence_grid_second_order_true.py": "972dd72eaaf8e53e2b4e26574c6d52261b2f71cb8115c0fcab189854901fbee5",
+  "task3_saturation_sweep.py": "77dfdcf0c1169d7a80f8cc2fd79051a7d901719c121232a7f006424c1dd6f72a",
+  "task3b_saturation_sweep_extended.py": "80d0bb27197038fb7d0cdb7d3142098881541b63226c51a6f758cf775cc93777",
+  "task3v3_saturation_sweep.py": "e59613a9f7f8a8405cc98dfcf3d5af97dc7ef1180473dd12f973c6612dcebf9f",
+  "task5_paired_contrasts.py": "93655b7466822ef4844e618e076bd3a3671e2833d8956fd8ba088ee802f9a2b4",
+  "task5_paired_contrasts_dt005.py": "075c80fa98d5377f4d8badf6b711b8fe54eddadf8142eb2ddb1efafb5991e87a",
+  "task6_cross_disease.py": "d0175d866919f7e2c71c016e6c3c45c2e4992dafd56c49693e2c9e272056ed13",
+  "task9_external_benchmark.py": "2d8b4ac7cfdaa804c4b7013eeb767ce717d94d2941c4b4b53f556a628157c5be",
+  "task9b_matched_benchmark.py": "cd41444ee7d91c3f04961acb8bedf78649752544c119531f636bc7ccbc94e75a",
+  "timing_test.py": "ed51d2a9a62b14fe9ad0162e0e9b97173963498f00210d2863e74807e6188f95",
+  "trajectory_driver.py": "941de8d2074623f8cecbf8ba0300da38e4c66c5754d1f96716dd18b0e72a4b80",
+  "verification_tests.py": "141555b73df3a04457a94d2305cf6dd1857e061f408f0a21ddc48beab5efbacb"
+ },
+ "repo_script_sha256": {
+  "gm2_analysis/primary_model/export_paper_inputs.py": "be2875cc819743eb48a4442678cfdba7ec1017e03dddb30161697697371e0ce7",
+  "gm2_analysis/primary_model/extras_paper.py": "b7d959a708fc9b16f02d2e3da03545c2f391e81ea2f8459f740cb19548b9ca7b",
+  "gm2_analysis/primary_model/make_primary_model.py": "cfdcede0ad2bc7e4ca00aaa157406ac74a24229f6af85499a985ecbb164af720",
+  "gm2_analysis/primary_model/stage_rundir_primary.py": "2c56d55d625a75c3c87d1a8a7482486989d099235d87fae0feb0f912e27b1200",
+  "gm2_analysis/primary_model/step1_untreated_paths.py": "eee9b1ee43542af80ac4ef8c19cd5311aba6eefb0ea43bf864a9ed6a85d0d164",
+  "gm2_analysis/primary_model/step1_variants_table.py": "d47b3e232a2db62aa24cf64a82f1a794dce83d278a93330e42d18ab51f7999f6",
+  "gm2_analysis/v3_rerun/run_lsd_as_documented.py": "f5caea152a2ae53b0a29ec3e30018fb0ea6b159bea4a72fc8af09432e0861652"
+ },
+ "versions_in_jobs": {
+  "salib_version": "1.5.2",
+  "numpy_version": "2.0.2",
+  "python_version": "3.9.7"
+ },
+ "versions_export_env": {
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "pandas": "2.3.3",
+  "SALib": "1.5.2",
+  "python": "3.9.7"
+ },
+ "slurm_jobs": [
+  {
+   "JobID": "3580555",
+   "JobName": "gm2v3_varsweep",
+   "Partition": "normal",
+   "NNodes": "1",
+   "Elapsed": "00:34:58",
+   "State": "COMPLETED",
+   "Start": "2026-11-13T22:16:27",
+   "End": "2026-11-13T22:51:25"
+  },
+  {
+   "JobID": "3596114",
+   "JobName": "gm2p3_step1",
+   "Partition": "development",
+   "NNodes": "1",
+   "Elapsed": "00:00:34",
+   "State": "COMPLETED",
+   "Start": "2026-11-19T11:22:24",
+   "End": "2026-11-19T11:22:58"
+  },
+  {
+   "JobID": "3596127",
+   "JobName": "gm2p3_m3suite",
+   "Partition": "normal",
+   "NNodes": "1",
+   "Elapsed": "01:16:54",
+   "State": "COMPLETED",
+   "Start": "2026-11-19T11:27:38",
+   "End": "2026-11-19T12:44:32"
+  }
+ ],
+ "seeds": {
+  "sobol_sample_seed_task10": 20260816,
+  "sobol_bootstrap_seed_task10": 8162026,
+  "noise_seeds_runC": "0-9",
+  "noise_seed_singlepath_and_crossdisease": 42,
+  "factorial_seeds": "0-199",
+  "factorial_bootstrap_seed": 42,
+  "convfull_sample_seed": 20260816,
+  "saturation_realizations": "0-49",
+  "benchmark_seeds": "0-9"
+ },
+ "n_workers_runC": 128,
+ "host_runC": "c312-092.ls6.tacc.utexas.edu"
+}

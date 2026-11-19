@@ -1,0 +1,141 @@
+{
+ "model_label": "M1",
+ "model": "M1 = gm2_model_v3.py (v3 default, sigma_g 0.06)",
+ "gm2_model_v2_sha256": "6693427fa909a0a95093cf6797890c6c4004912fd2a54b7c9e9966e77fa8a4a6",
+ "gm2_model_v3_sha256": "d4e571684faf0568a2caae96ef5631ad3283e67f9e0d448abad125af3148b258",
+ "model_file_used": "gm2_model_v3.py",
+ "model_sha256": "d4e571684faf0568a2caae96ef5631ad3283e67f9e0d448abad125af3148b258",
+ "driver_sha256": {
+  "derive_fus_gain_mapping.py": "3e86a0baf9a0509ed678f73f193aa75d76783fcc89be435cac6486de72f88f86",
+  "diag_dt_convergence_dt005.py": "c90a1c9d8fe3fbab01aeeedfc0b062752eff7c981601ec821bdc03c1cabade3b",
+  "factorial_arms_shapley.py": "8f34a40cb594fa7ac36a52a728dd2d6e37fcb0dfac7bb6c911fe370a3510b69e",
+  "factorial_arms_shapley_dt005.py": "9e93d306ea5e3f017ce7c935f4a7bff07ce0a6f6c4d5c193e210d5af17a88d31",
+  "gm2_solver.py": "ab3cabf18853562d8421223b293d7723e09c8c92808f55a9c9f8f0366ebaa984",
+  "lsd_disease_params.py": "92c58fd1c45e8e3a3ba18f8ab259a652319c0a87f248028a6e5ba287b5cbc369",
+  "parallel_eval.py": "278a884bed51654ca33a7b274bb5d6cb6f6a789409c32507590c7d7547326307",
+  "run_acoustic_fus_analysis.py": "6bc7d5f60170766b1fa739aa101a3e0003df158c8483f2c73a6e84c21a509a89",
+  "sobol_driver_lsd.py": "f9d27d818f1bd06e08a15d02d58d723119d893fc26c4ca81d28048d79c766d2a",
+  "sobol_driver_v2.py": "023bc1217b9c0c158e2cab45c4c84ccc4ab2db941dfa8535d04b3ff0d9933385",
+  "task10_seed_sensitivity.py": "b77a3c4187720034525e1909a4c4fce0969614f9b6888c7b8ffb0ffe34318b84",
+  "task1_full14.py": "35c24e3fe96233e51fd131f907f7b67c1b1b5605ca47adae5a56f87ce331d1ce",
+  "task2_convergence_grid.py": "a411f4dd3079175f7e87b16278b38052429256ea4b3383a7ab2dafd36745598d",
+  "task2c_convergence_grid_second_order_true.py": "32181a82ec7af85f414572f650e565b485351240cc35ecf3a168a9984b7b88b7",
+  "task3_saturation_sweep.py": "2a2ea6266333f0aaa4a038c8352784f0b76babdeaf45d9a28cd3f38f569e4da1",
+  "task3b_saturation_sweep_extended.py": "e4d64ed03c396a55c46623deebde312fac116b686b93654546cfa9204a541cb2",
+  "task3v3_saturation_sweep.py": "69742100aa5c0829f7ded825df5404b0a4056d6a433ca5e99afada92848b9e79",
+  "task5_paired_contrasts.py": "93655b7466822ef4844e618e076bd3a3671e2833d8956fd8ba088ee802f9a2b4",
+  "task5_paired_contrasts_dt005.py": "075c80fa98d5377f4d8badf6b711b8fe54eddadf8142eb2ddb1efafb5991e87a",
+  "task6_cross_disease.py": "8a1cf897ac18668fd46538031c7e522001e286f29f7afa1b71eba889aff844bb",
+  "task9_external_benchmark.py": "446c3104bf2d8e7e478f18e3fbaee4725484fc4c82737429d495996ee3c920f5",
+  "task9b_matched_benchmark.py": "01e5160bfc668b73372a7233141f8425164f97d6155c686fd2ff5c2fb418c340",
+  "timing_test.py": "7e78cda5d0c648122d0b90228243be75697a42c7cdd736c0bf0dfbb534c51a36",
+  "trajectory_driver.py": "d5934cd8b67fd66f24e74ae1ab5e7d820cf00c52194241b9799edd0cd5a0a1d2",
+  "verification_tests.py": "9e61a07639359cb0b33fb967a4fce334d1f79b9835d9e64ada338332ea1cb182"
+ },
+ "repo_script_sha256": {
+  "gm2_analysis/primary_model/export_paper_inputs.py": "be2875cc819743eb48a4442678cfdba7ec1017e03dddb30161697697371e0ce7",
+  "gm2_analysis/primary_model/extras_paper.py": "b7d959a708fc9b16f02d2e3da03545c2f391e81ea2f8459f740cb19548b9ca7b",
+  "gm2_analysis/primary_model/make_primary_model.py": "cfdcede0ad2bc7e4ca00aaa157406ac74a24229f6af85499a985ecbb164af720",
+  "gm2_analysis/primary_model/stage_rundir_primary.py": "2c56d55d625a75c3c87d1a8a7482486989d099235d87fae0feb0f912e27b1200",
+  "gm2_analysis/primary_model/step1_untreated_paths.py": "eee9b1ee43542af80ac4ef8c19cd5311aba6eefb0ea43bf864a9ed6a85d0d164",
+  "gm2_analysis/primary_model/step1_variants_table.py": "d47b3e232a2db62aa24cf64a82f1a794dce83d278a93330e42d18ab51f7999f6",
+  "gm2_analysis/v3_rerun/run_lsd_as_documented.py": "f5caea152a2ae53b0a29ec3e30018fb0ea6b159bea4a72fc8af09432e0861652"
+ },
+ "versions_in_jobs": {
+  "salib_version": "1.5.2",
+  "numpy_version": "2.0.2",
+  "python_version": "3.9.7"
+ },
+ "versions_export_env": {
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "pandas": "2.3.3",
+  "SALib": "1.5.2",
+  "python": "3.9.7"
+ },
+ "slurm_jobs": [
+  {
+   "JobID": "3578692",
+   "JobName": "gm2v3_job0",
+   "Partition": "development",
+   "NNodes": "1",
+   "Elapsed": "00:06:01",
+   "State": "COMPLETED",
+   "Start": "2026-11-12T21:34:11",
+   "End": "2026-11-12T21:40:12"
+  },
+  {
+   "JobID": "3578694",
+   "JobName": "gm2v3_job1",
+   "Partition": "normal",
+   "NNodes": "1",
+   "Elapsed": "00:18:28",
+   "State": "COMPLETED",
+   "Start": "2026-11-13T03:46:50",
+   "End": "2026-11-13T04:05:18"
+  },
+  {
+   "JobID": "3578695",
+   "JobName": "gm2v3_job2",
+   "Partition": "normal",
+   "NNodes": "1",
+   "Elapsed": "00:23:24",
+   "State": "COMPLETED",
+   "Start": "2026-11-13T03:48:16",
+   "End": "2026-11-13T04:11:40"
+  },
+  {
+   "JobID": "3578696",
+   "JobName": "gm2v3_job3",
+   "Partition": "normal",
+   "NNodes": "1",
+   "Elapsed": "00:23:36",
+   "State": "COMPLETED",
+   "Start": "2026-11-13T03:48:25",
+   "End": "2026-11-13T04:12:01"
+  },
+  {
+   "JobID": "3580555",
+   "JobName": "gm2v3_varsweep",
+   "Partition": "normal",
+   "NNodes": "1",
+   "Elapsed": "00:34:58",
+   "State": "COMPLETED",
+   "Start": "2026-11-13T22:16:27",
+   "End": "2026-11-13T22:51:25"
+  },
+  {
+   "JobID": "3596114",
+   "JobName": "gm2p3_step1",
+   "Partition": "development",
+   "NNodes": "1",
+   "Elapsed": "00:00:34",
+   "State": "COMPLETED",
+   "Start": "2026-11-19T11:22:24",
+   "End": "2026-11-19T11:22:58"
+  },
+  {
+   "JobID": "3596128",
+   "JobName": "gm2p3_v3extras",
+   "Partition": "normal",
+   "NNodes": "1",
+   "Elapsed": "00:11:41",
+   "State": "COMPLETED",
+   "Start": "2026-11-19T11:27:40",
+   "End": "2026-11-19T11:39:21"
+  }
+ ],
+ "seeds": {
+  "sobol_sample_seed_task10": 20260816,
+  "sobol_bootstrap_seed_task10": 8162026,
+  "noise_seeds_runC": "0-9",
+  "noise_seed_singlepath_and_crossdisease": 42,
+  "factorial_seeds": "0-199",
+  "factorial_bootstrap_seed": 42,
+  "convfull_sample_seed": 20260816,
+  "saturation_realizations": "0-49",
+  "benchmark_seeds": "0-9"
+ },
+ "n_workers_runC": 128,
+ "host_runC": "c303-022.ls6.tacc.utexas.edu"
+}
