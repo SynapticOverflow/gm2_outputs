@@ -120,3 +120,21 @@ crossing day 7.1, max day 128.6, lowest value 781.5; fraction >890 at d30/60/90 
   - M1: the mean declines 65 -> 53.7 (day 94) and then rises to 57.2, because the sigma_g = 0.06 GBM drives ~25% of paths to low G_B/I, where the target lifts off the floor.
   - In neither model does the mean return to baseline. The task9 "recovers above baseline / -0.01*G_B decay term" sentence is hard-coded v2 prose and is stale.
 - Step 3 (Sobol-rigor Parts B/C) is BLOCKED: the earlier prompt's text is not in this session or on disk.
+
+---
+
+## 2026-11-20 — Sobol rigor, Parts B and C (M3 default; Krabbe already removed)
+- Code: `gm2_analysis/sobol_rigor/`. Raw outputs: `$SCRATCH/gm2_m3_outputs/sobol_rigor/` (analysis CSVs in `analysis3/`;
+  `analysis/` and `analysis2/` are partial outputs of two failed analysis attempts, left in place, not used).
+- Estimate given before submitting: ~2.4 node-h compute (4-5 worst case at walltime limits). Actual: 2.42 node-h total
+  (C1 3598900 1:17:23; Part B + C3/4/7/8/9 3598904 0:59:44; smoke 3598897 (failed on a T3 dt-ladder bug) + 3598902;
+  analysis 3599130 / 3599155 failed (S1 estimator on unstandardized Y; np.isclose call), 3599219 OK).
+- v2 sha 6693427f... and M3 sha 81c2ce15... checked at the start and end of every job.
+- C1 replicate sample seeds 1001-1010 chosen before any run. Run C's ST reproduced from saved Y (atol 1e-12) at the start of analysis.
+- B2 T4 (2% criterion, fixed before running) FAILS for tri-modal (-2.41% brain): the dt 0.2 drift step, not the Milstein term
+  (Euler dt 0.2 -2.46%, Milstein dt 0.0125 +0.008%). Criterion left unchanged.
+- task9_external_benchmark.py: prose now generated from the numbers; $GM2_MODEL selects the model; refuses to overwrite output.
+- Headlines in results/paper_inputs/SOBOL_RIGOR.md and sobol_rigor_summary.csv. Key: top-2 (gm2_synth, vmax_brain) and the top-5
+  set are robust; ranks 3-5 are not (k_T4_decay ST 0.116 at 10 seeds -> 0.158 at 40, outside run C's CI); run C's gm2_synth ST
+  is above all 10 sample-seed replicates.
+- New tarball results_paper_inputs_rigor.tar.gz (the earlier results_paper_inputs.tar.gz is untouched; neither is in git).

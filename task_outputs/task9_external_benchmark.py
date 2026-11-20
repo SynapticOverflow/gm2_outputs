@@ -59,7 +59,13 @@ Literature sources (see run_meta.sources_checked for search provenance):
         increase (proposed non-substrate-reduction mechanism of
         benefit, e.g. anti-inflammatory).
 
-Output: data/external_benchmark.json
+Output: data/external_benchmark.json (or $TASK9_OUT); never overwrites an existing file.
+
+2026-11-20: the model module is chosen by $GM2_MODEL (default gm2_model_v2; e.g. gm2_model_v3_m3
+with $GM2_MODEL_DIR pointing at the staged run directory). Every agreement_assessment string is now
+generated from the computed numbers (assess_untreated / assess_aav / assess_srt); the hard-coded
+v2-era verdict prose (untreated "recovers above baseline", "flat -0.01*G_B decay term" root cause,
+"high-variance SRT arm") was removed because it was false for v3/M3.
 """
 import hashlib
 import json
@@ -69,12 +75,20 @@ from datetime import datetime, timezone
 
 import numpy as np
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gm2_model_v2 import make_base_params, make_x0, simulate_milstein, DEFAULT_FUS_EVENTS
+import importlib
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+# Model module: GM2_MODEL env var (default gm2_model_v2, the archived behaviour); GM2_MODEL_DIR
+# adds a directory holding that module to the import path (default: this script's directory).
+MODEL_NAME = os.environ.get("GM2_MODEL", "gm2_model_v2")
+MODEL_DIR = os.environ.get("GM2_MODEL_DIR", ROOT)
+sys.path.insert(0, MODEL_DIR)
+_model = importlib.import_module(MODEL_NAME)
+make_base_params, make_x0, simulate_milstein, DEFAULT_FUS_EVENTS = (
+    _model.make_base_params, _model.make_x0, _model.simulate_milstein, _model.DEFAULT_FUS_EVENTS)
+
 DATA_DIR = os.path.join(ROOT, "data")
-MODEL_FILE = os.path.join(ROOT, "gm2_model_v2.py")
+MODEL_FILE = os.path.join(MODEL_DIR, MODEL_NAME + ".py")
 with open(MODEL_FILE, "rb") as f:
     MODEL_SHA256 = hashlib.sha256(f.read()).hexdigest()[:16]
 
@@ -132,7 +146,9 @@ def run_arm_replicated(dose_mg_per_day, t4_dose_total, tmax_days, days, fus_on=T
 
 # --- (a) Untreated arm vs Bley et al. 2011 ---
 UNTREATED_DAYS = [0, 5, 10, 20, 30, 50, 75, 100, 150, 200, 207, 300, 398, 500, 600, 730]
-base_u, df_untreated, stats_u = run_arm_replicated(0.0, 0.0, 730.0, UNTREATED_DAYS, fus_on=False)
+MATCH_DAYS = [84, 168]  # extra sampling of the same untreated paths, for matched comparisons in (b)/(c)
+base_u, df_untreated, stats_u = run_arm_replicated(0.0, 0.0, 730.0, sorted(set(UNTREATED_DAYS + MATCH_DAYS)),
+                                                   fus_on=False)
 untreated_series = [
     {"day": day, "gm2_brain_mean": stats_u[day]["gm2_brain"]["mean"], "gm2_brain_sd": stats_u[day]["gm2_brain"]["sd"],
      "bayley_motor_composite_mean": stats_u[day]["bayley_motor_composite"]["mean"],
@@ -168,29 +184,51 @@ comparison_a = {
         "bayley_motor_mean_min_over_first_50_days": motor_min_0_50_val,
         "bayley_motor_baseline": base_u['bayley_motor_baseline'],
     },
-    "agreement_assessment": (
-        f"QUALITATIVE ONLY (Bley's data are population survey ages/percentages, not a kinetic "
-        f"trajectory in units this model outputs -- no RMSE is meaningful here). Checked across "
-        f"{N_SEEDS} independent seeds (not a single realization) because this is a stochastic SDE: "
-        f"the pattern below is robust to seed choice, not an artifact of one draw. PARTIAL agreement: "
-        f"the model DOES show an early decline in bayley_motor_composite over the first ~20-50 days "
-        f"(mean down to {motor_min_0_50_val:.1f} from baseline {base_u['bayley_motor_baseline']:.1f}), "
-        f"matching the qualitative direction of early regression. However, the model's untreated arm "
-        f"then RECOVERS -- bayley_motor_composite mean rises back above baseline by day ~200-400 "
-        f"(day207 mean={motor_at_207['mean']:.1f}+/-{motor_at_207['sd']:.1f} [min {motor_at_207['min']:.1f}, "
-        f"max {motor_at_207['max']:.1f}], day398 mean={motor_at_398['mean']:.1f}+/-{motor_at_398['sd']:.1f} "
-        f"[min {motor_at_398['min']:.1f}, max {motor_at_398['max']:.1f}]) and every one of the 10 seeds is "
-        f"above baseline by day 398 -- the recovery is NOT a single-seed fluke. This DISAGREES with the "
-        "literature's monotonic, irreversible progressive-loss pattern (sitting gained then lost by "
-        "13.1mo/~398d, never recovered). Root cause (see model inspection, not a benchmark artifact): "
-        "the dG_B equation's flat -0.01*G_B decay term dominates gm2_brain dynamics at the initial "
-        "condition (890 nmol/g) regardless of enzyme activity, pulling gm2_brain down toward a much "
-        "lower quasi-steady-state within ~100-150 days even with ZERO treatment and ZERO residual "
-        "enzyme; since bayley_motor's target is a decreasing function of gm2_brain, this drives the "
-        "spontaneous 'recovery.' This is a genuine, reportable model limitation for the untreated arm, "
-        "not a benchmark-comparison error or seed-selection artifact."
-    ),
+    "agreement_assessment": None,  # filled by assess_untreated() below from the numbers above
+
 }
+
+
+def _dir(a, b, tol=1e-9):
+    return "rises" if b > a + tol else ("falls" if b < a - tol else "is unchanged")
+
+
+def assess_untreated():
+    """All wording below is chosen by comparisons on the computed numbers (no hard-coded verdict)."""
+    b0 = base_u['bayley_motor_baseline']
+    g = {d: stats_u[d]["gm2_brain"]["mean"] for d in UNTREATED_DAYS}
+    m = {d: stats_u[d]["bayley_motor_composite"]["mean"] for d in UNTREATED_DAYS}
+    d_min = min(UNTREATED_DAYS, key=lambda d: m[d])
+    vals_398 = per_seed_motor_398
+    n_above_398 = int(np.sum(np.array(vals_398) > b0))
+    gm2_monotone = all(g[a] <= g[b] for a, b in zip(UNTREATED_DAYS, UNTREATED_DAYS[1:]))
+    rebound = m[730] - m[d_min]
+    if m[398] >= b0 or m[730] >= b0:
+        verdict = ("DISAGREES with the literature pattern: the untreated motor mean returns to or above "
+                   "baseline within 730 days")
+    elif d_min < 730 and rebound > 0.05 * (b0 - m[d_min]):
+        verdict = (f"PARTIAL agreement: the motor mean declines (minimum {m[d_min]:.1f} at day {d_min}) and does not "
+                   f"return to baseline, but it rises again by {rebound:.1f} points by day 730, whereas the "
+                   "literature describes irreversible loss")
+    else:
+        verdict = ("AGREES in direction: the motor mean declines and stays below baseline through day 730 "
+                   "with no rebound larger than 5% of the drop")
+    return (
+        f"QUALITATIVE ONLY (Bley 2011 reports population ages/percentages, not a trajectory in model units; no RMSE). "
+        f"{N_SEEDS} seeds ({MODEL_NAME}). Untreated brain GM2 mean {_dir(g[0], g[730])} from {g[0]:.1f} (day 0) to "
+        f"{g[730]:.1f} nmol/g (day 730); the mean is {'' if gm2_monotone else 'not '}monotone non-decreasing over the "
+        f"sampled days. Bayley motor mean: baseline {b0:.1f}; minimum over days 0-50 {motor_min_0_50_val:.1f}; "
+        f"day 207 {motor_at_207['mean']:.1f}+/-{motor_at_207['sd']:.1f}; day 398 {motor_at_398['mean']:.1f}+/-"
+        f"{motor_at_398['sd']:.1f}; day 730 {m[730]:.1f}; lowest sampled mean {m[d_min]:.1f} at day {d_min}. "
+        f"{n_above_398}/{N_SEEDS} seeds are above baseline at day 398. {verdict}."
+    )
+
+
+per_seed_motor_398 = []
+for _seed in SEEDS:
+    _, _df = run_arm_seed(0.0, 0.0, 400.0, _seed, fus_on=False)
+    per_seed_motor_398.append(sample_at(_df, 398, "bayley_motor_composite")[0])
+comparison_a["agreement_assessment"] = assess_untreated()
 
 
 # --- (b) AAV-only arm vs Eichler et al. 2025 (Nature Medicine) ---
@@ -226,20 +264,34 @@ comparison_b = {
         "gm2_brain_at_day84_across_seeds": aav_84, "pct_reduction_at_day84_mean": aav_84_pct, "pct_reduction_at_day84_sd": aav_84_pct_sd,
         "gm2_brain_at_day168_across_seeds": aav_168, "pct_reduction_at_day168_mean": aav_168_pct, "pct_reduction_at_day168_sd": aav_168_pct_sd,
     },
-    "agreement_assessment": (
-        f"Direction agrees (both show AAV reduces GM2 burden). Magnitude does NOT: across {N_SEEDS} seeds "
-        f"the model's AAV-only arm is TIGHTLY reproducible (day84 {aav_84_pct:.1f}%+/-{aav_84_pct_sd:.2f}%, "
-        f"day168 {aav_168_pct:.1f}%+/-{aav_168_pct_sd:.2f}%, i.e. seed noise is negligible here -- this is "
-        "essentially complete clearance every run) versus the trial's dose-dependent 9-53% CSF GM2 "
-        "reduction over the same window, with CSF enzyme activity reaching only 13% of normal even in "
-        "the best responder. The model's brain compartment (a single well-mixed nmol/g burden) and the "
-        "trial's CSF C20:0-GM2 species concentration are not the same quantity (whole-brain-tissue "
-        "burden vs. one CSF lipid species), so no RMSE is computed -- but the normalized "
-        "(%-reduction-from-baseline) comparison is legitimate and, being low-noise on the model side, "
-        "the gap to the trial's 9-53% is a real, well-resolved disagreement, not sampling noise: the "
-        "model substantially OVER-predicts AAV monotherapy efficacy relative to the actual clinical trial."
-    ),
+    "agreement_assessment": None,  # filled by assess_aav()
+
 }
+
+
+def matched_pct(stats_t, day):
+    """% of the untreated mean at the same day (same seeds 0..N-1, untreated without FUS)."""
+    return 100.0 * stats_t[day]["gm2_brain"]["mean"] / stats_u[day]["gm2_brain"]["mean"]
+
+
+def assess_aav():
+    lit = comparison_b["literature_quantitative"]["csf_C20_GM2_pct_reduction_from_baseline_to_nadir"]
+    lo, hi = min(lit.values()), max(lit.values())
+    parts = []
+    for d, p, sd in ((84, aav_84_pct, aav_84_pct_sd), (168, aav_168_pct, aav_168_pct_sd)):
+        rel = "above" if p > hi else ("below" if p < lo else "within")
+        parts.append(f"day {d}: {p:.1f}% +/- {sd:.2f} pp reduction from the initial {baseline_gm2_brain:.0f} nmol/g "
+                     f"({rel} the trial's {lo}-{hi}% range); {matched_pct(stats_a, d):.1f}% of untreated at the same day")
+    both_above = aav_84_pct > hi and aav_168_pct > hi
+    direction = "agrees" if (aav_84_pct > 0 and aav_168_pct > 0) else "does NOT agree"
+    verdict = ("the model OVER-predicts AAV monotherapy substrate reduction relative to the trial at both days"
+               if both_above else "the model's reduction is not above the trial range at both days")
+    return (f"{N_SEEDS} seeds ({MODEL_NAME}); AAV-only arm as coded here includes the FUS events. Direction {direction} "
+            f"with the trial (reduction > 0). " + "; ".join(parts) + f". Magnitude: {verdict}. Caveat: whole-brain "
+            "nmol/g burden vs one CSF lipid species, so only the normalized % change is compared; no RMSE.")
+
+
+comparison_b["agreement_assessment"] = assess_aav()
 
 
 # --- (c) SRT-only arm vs SRT literature ---
@@ -276,39 +328,36 @@ comparison_c = {
         "baseline_gm2_brain": baseline_gm2_brain,
         "gm2_brain_at_day84_across_seeds": srt_84, "pct_reduction_at_day84_mean": srt_84_pct, "pct_reduction_at_day84_sd": srt_84_pct_sd,
         "gm2_brain_at_day168_across_seeds": srt_168, "pct_reduction_at_day168_mean": srt_168_pct, "pct_reduction_at_day168_sd": srt_168_pct_sd,
-        "note_on_variance": (
-            "Unlike the AAV-only arm, this arm's %-reduction is HIGH-VARIANCE across seeds "
-            f"(day84 sd={srt_84_pct_sd:.1f}pp, day168 sd={srt_168_pct_sd:.1f}pp, over {N_SEEDS} seeds) -- "
-            "a single realization (as originally reported) would have been a misleading point estimate. "
-            "Reporting mean+/-sd and the worst-case (max gm2_brain across seeds = smallest reduction) below "
-            "instead of one seed's number."
-        ),
+        "note_on_variance": (f"SD of % reduction across {N_SEEDS} seeds: day84 {srt_84_pct_sd:.1f} pp, "
+                             f"day168 {srt_168_pct_sd:.1f} pp (AAV-only: {aav_84_pct_sd:.2f} / {aav_168_pct_sd:.2f} pp)."),
         "pct_reduction_at_day84_worst_case_min": srt_84_pct_min,
         "pct_reduction_at_day168_worst_case_min": srt_168_pct_min,
     },
-    "agreement_assessment": (
-        f"DISAGREEMENT in mechanism/magnitude, and this is the most substantive of the three findings -- "
-        f"but note this arm required checking across {N_SEEDS} seeds rather than one, because a single "
-        f"realization here has real run-to-run variance (day168 %-reduction ranged "
-        f"{srt_168_pct_min:.0f}-{pct_change(srt_168['min'], baseline_gm2_brain):.0f}% across 10 seeds, "
-        f"sd={srt_168_pct_sd:.1f}pp): the model's SRT-only arm still produces a substantial mean "
-        f"{srt_84_pct:.0f}% (day84) to {srt_168_pct:.0f}% (day168) brain GM2 reduction, and even its "
-        f"WORST-CASE seed ({srt_168_pct_min:.0f}% at day168) is still a clear net reduction, so the "
-        "conclusion is not an artifact of averaging over noise. This implies SRT directly and "
-        "substantially clears brain substrate in the model. The best available quantitative brain-tissue "
-        "data (Sandhoff MICE, GCS-inhibitor class) show the OPPOSITE in the brain compartment specifically "
-        "-- GM2 INCREASED to 120-150% of untreated -- with real substrate reduction confined to the liver "
-        "(40-60%) and the drug's survival benefit attributed to a non-substrate-reduction mechanism. The "
-        "single human GM2/Sandhoff case report (miglustat, same drug class) is consistent with this being "
-        "a real limitation of GCS-inhibitor SRT in the brain ('minor effects' only, no substrate data). "
-        "The model's SRT submodel (direct Hill-inhibition of brain synthesis) is a simplification that "
-        "does not reproduce this known brain/liver asymmetry or the paradoxical brain-substrate increase "
-        "reported for this drug class -- worth flagging explicitly rather than treating the model's SRT "
-        "mechanism as validated against real GCS-inhibitor pharmacology. Separately: because this arm is "
-        "high-variance, any SINGLE-realization number quoted for it (including in other analyses in this "
-        "project that may only use one seed) should be treated with caution."
-    ),
+    "agreement_assessment": None,  # filled by assess_srt()
+
 }
+
+
+def assess_srt():
+    m84, m168 = matched_pct(stats_s, 84), matched_pct(stats_s, 168)
+    best_168 = pct_change(srt_168["min"], baseline_gm2_brain)
+    if m84 >= 120 and m168 >= 120:
+        verdict = "AGREES with the Sandhoff-mouse brain data (brain GM2 at or above 120% of untreated)"
+    elif m84 < 100 and m168 < 100:
+        verdict = ("DISAGREES in direction with the Sandhoff-mouse brain data: the model's SRT lowers brain GM2 "
+                   "below untreated, whereas the GCS inhibitor raised it to 120-150% of untreated")
+    else:
+        verdict = ("does not reproduce the Sandhoff-mouse brain increase to 120-150% of untreated "
+                   "(model at or above untreated, but below 120%, at one or both days)")
+    return (f"{N_SEEDS} seeds ({MODEL_NAME}); SRT-only arm as coded here includes the FUS events. "
+            f"% reduction from the initial {baseline_gm2_brain:.0f} nmol/g: day 84 {srt_84_pct:.1f}% +/- "
+            f"{srt_84_pct_sd:.1f} pp, day 168 {srt_168_pct:.1f}% +/- {srt_168_pct_sd:.1f} pp (seed range at day 168 "
+            f"{srt_168_pct_min:.1f}% to {best_168:.1f}%; negative = increase). As % of untreated at the same day: "
+            f"day 84 {m84:.1f}%, day 168 {m168:.1f}%. Verdict: {verdict}. The miglustat case report has no "
+            "substrate numbers and is not used quantitatively.")
+
+
+comparison_c["agreement_assessment"] = assess_srt()
 
 
 out = {
@@ -319,14 +368,13 @@ out = {
         "c_srt_only_vs_srt_literature": comparison_c,
     },
     "run_meta": {
-        "model_file": "gm2_model_v2.py", "model_sha256_16": MODEL_SHA256,
+        "model_file": MODEL_NAME + ".py", "model_sha256_16": MODEL_SHA256,
         "n_seeds": N_SEEDS, "seeds": SEEDS, "dt": DT,
         "timestamp_utc": datetime.now(timezone.utc).isoformat(),
         "revision_note": (
-            "Revised from an initial single-seed (seed=1) version after checking sample-size "
-            "adequacy: the AAV-only arm turned out low-variance across seeds (single seed was "
-            "fine), but the SRT-only arm turned out high-variance (single seed was NOT "
-            "representative) -- all three arms now use N_SEEDS=10 replication."
+            "Revised from an initial single-seed (seed=1) version: all three arms use N_SEEDS=10 "
+            "replication. 2026-11-20: every agreement_assessment is generated from the computed numbers "
+            "(assess_untreated/assess_aav/assess_srt); the earlier hard-coded v2-era prose was removed."
         ),
         "sources_checked_but_not_usable": [
             "Cachon-Gonzalez et al. original Sandhoff-mouse AAV2/1 paper: only a categorical "
@@ -345,7 +393,9 @@ out = {
     },
 }
 
-outpath = os.path.join(DATA_DIR, "external_benchmark.json")
+outpath = os.environ.get("TASK9_OUT", os.path.join(DATA_DIR, "external_benchmark.json"))
+if os.path.exists(outpath):
+    sys.exit(f"ABORT: refusing to overwrite {outpath} (set TASK9_OUT to a new path)")
 with open(outpath, "w") as f:
     json.dump(out, f, indent=2)
 
