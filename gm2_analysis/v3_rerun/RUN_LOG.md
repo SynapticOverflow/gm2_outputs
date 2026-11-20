@@ -111,3 +111,12 @@ crossing day 7.1, max day 128.6, lowest value 781.5; fraction >890 at d30/60/90 
 - export_paper_inputs.py: fixed SALib version lookup (importlib.metadata); exported results/paper_inputs (M3) and results/paper_inputs_v3default (M1), 37 entries each, all <1 MB, no Krabbe rows. File 18 (sobol_rigor_summary) NOT PRODUCED.
 - Headlines, M3 (M1): untreated d365 1707.9 (1864.9); Shapley d365 shares SRT 2.29% (2.18), AAV 97.71% (97.82), FUS 0.00097% (0.00107); all FUS contrasts "equivalent" at delta = 1% untreated; Sobol run-C as_documented top: gm2_synth ST 0.407 (0.405), vmax_brain 0.240 (0.240); AAV matched-control reduction 99.6% (99.4%) vs Eichler 9-53% CSF.
 - v2 sha 6693427fa909a0a9... unchanged at end.
+
+### 2026-11-19 — follow-up (user: commit v3 + v3_rerun; dominance recount; Bayley diagnosis; Sobol rigor)
+- Committed gm2_model_v3.py, the v3 acoustic copy and v3_rerun/ (code, jobs, RUN_LOG, small summaries; all < 1 MB) as 9f564a3. Not pushed.
+- crossdisease_dominant_summary.csv now counts the paper's enzyme-kinetics class {gm2_synth, k_T4_decay, vmax_brain, km_brain, k_T4_payload}. M3: as_documented 8/9, equal_width 9/9, tier1_promotion 8/9; only exception is Pompe (t4_dose_total). M1 is the same. Narrow-set counts were kept. Tay-Sachs, Sandhoff and GM1 dominants are not separated from the second parameter (ST_dom - conf <= ST_second).
+- Bayley motor (report only, primary_model/bayley_motor_untreated.py, 200 seeds, untreated):
+  - M3: target = 100*(1-G_B/2500)*(1-0.8 I)*(1+0.4(res_hexa+E)) is below the 46 clip from day ~5 in 100% of paths (inflammation I grows 0.3 -> 6.1, so its factor hits the 0.01 clip). The mean declines 65 -> 50.6 (min at day 269) -> 51.8 at day 365; it plateaus about 6 above 46 because of multiplicative sigma_cl = 0.03 noise plus the [46, 154] clamp.
+  - M1: the mean declines 65 -> 53.7 (day 94) and then rises to 57.2, because the sigma_g = 0.06 GBM drives ~25% of paths to low G_B/I, where the target lifts off the floor.
+  - In neither model does the mean return to baseline. The task9 "recovers above baseline / -0.01*G_B decay term" sentence is hard-coded v2 prose and is stale.
+- Step 3 (Sobol-rigor Parts B/C) is BLOCKED: the earlier prompt's text is not in this session or on disk.
