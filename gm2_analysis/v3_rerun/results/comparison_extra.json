@@ -1,0 +1,20 @@
+{
+ "prev_zero_became_nonzero": {
+  "inf_threshold/as_documented": false,
+  "inf_threshold/equal_width": false,
+  "inf_threshold/tier1_promotion": false,
+  "k_inf/as_documented": false,
+  "k_inf/equal_width": false,
+  "k_inf/tier1_promotion": false,
+  "k_res/as_documented": false,
+  "k_res/equal_width": false,
+  "k_res/tier1_promotion": false,
+  "rho_g/as_documented": false,
+  "rho_g/equal_width": false,
+  "rho_g/tier1_promotion": false,
+  "rho_i/as_documented": false,
+  "rho_i/equal_width": false,
+  "rho_i/tier1_promotion": false
+ },
+ "untreated_730d_monotone_in_mean": false
+}

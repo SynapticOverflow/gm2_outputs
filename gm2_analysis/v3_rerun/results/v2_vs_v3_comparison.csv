@@ -1,0 +1,1196 @@
+section,quantity,condition,v2,v2_ci_lo,v2_ci_hi,v3,v3_ci_lo,v3_ci_hi,note
+factorial_arm_mean,G_B mean (untreated),day 45,661.0373417091909,,,1011.8992171958963,,,"sd v2=263.04, sd v3=408.52"
+factorial_arm_mean,G_B mean (untreated),day 90,492.62589265618305,,,1093.4728054746834,,,"sd v2=242.37, sd v3=574.76"
+factorial_arm_mean,G_B mean (untreated),day 180,349.7891728457322,,,1386.3976480499734,,,"sd v2=233.31, sd v3=1180.45"
+factorial_arm_mean,G_B mean (untreated),day 365,250.76291313262342,,,1864.8720934813264,,,"sd v2=135.00, sd v3=2582.47"
+factorial_arm_mean,G_B mean (SRT),day 45,655.7570220630279,,,1005.7107702274063,,,"sd v2=262.21, sd v3=407.51"
+factorial_arm_mean,G_B mean (SRT),day 90,481.8343316535878,,,1078.0810109523113,,,"sd v2=240.06, sd v3=571.06"
+factorial_arm_mean,G_B mean (SRT),day 180,332.51944465889835,,,1350.7038253744595,,,"sd v2=226.31, sd v3=1162.24"
+factorial_arm_mean,G_B mean (SRT),day 365,230.1209069318237,,,1788.270596683906,,,"sd v2=126.10, sd v3=2524.12"
+factorial_arm_mean,G_B mean (AAV),day 45,551.5047672594707,,,892.8871024630399,,,"sd v2=255.59, sd v3=401.85"
+factorial_arm_mean,G_B mean (AAV),day 90,3.965627855433265,,,35.05998914285549,,,"sd v2=7.12, sd v3=145.24"
+factorial_arm_mean,G_B mean (AAV),day 180,5.3144670794930855,,,5.460668186653976,,,"sd v2=1.67, sd v3=1.76"
+factorial_arm_mean,G_B mean (AAV),day 365,25.13938411834996,,,30.379539397149745,,,"sd v2=18.41, sd v3=26.84"
+factorial_arm_mean,G_B mean (FUS),day 45,661.037341688125,,,1011.8992171729323,,,"sd v2=263.04, sd v3=408.52"
+factorial_arm_mean,G_B mean (FUS),day 90,492.6258924375927,,,1093.4728051917273,,,"sd v2=242.37, sd v3=574.76"
+factorial_arm_mean,G_B mean (FUS),day 180,349.78917198762593,,,1386.3976464306872,,,"sd v2=233.31, sd v3=1180.45"
+factorial_arm_mean,G_B mean (FUS),day 365,250.7629123996192,,,1864.8720900957405,,,"sd v2=135.00, sd v3=2582.47"
+factorial_arm_mean,G_B mean (SRT+AAV),day 45,546.3435304242802,,,886.7663264872353,,,"sd v2=254.73, sd v3=400.82"
+factorial_arm_mean,G_B mean (SRT+AAV),day 90,3.5908244131305582,,,33.37096018567951,,,"sd v2=6.47, sd v3=141.73"
+factorial_arm_mean,G_B mean (SRT+AAV),day 180,4.797884381466108,,,4.927717273176576,,,"sd v2=1.49, sd v3=1.58"
+factorial_arm_mean,G_B mean (SRT+AAV),day 365,22.382028026430547,,,26.866635408998967,,,"sd v2=16.33, sd v3=23.60"
+factorial_arm_mean,G_B mean (SRT+FUS),day 45,655.695209747868,,,1005.6426847697212,,,"sd v2=262.21, sd v3=407.50"
+factorial_arm_mean,G_B mean (SRT+FUS),day 90,481.73079178723304,,,1077.9310259177112,,,"sd v2=240.04, sd v3=571.03"
+factorial_arm_mean,G_B mean (SRT+FUS),day 180,332.4419632665267,,,1350.4687637121458,,,"sd v2=226.26, sd v3=1162.07"
+factorial_arm_mean,G_B mean (SRT+FUS),day 365,230.1080719500581,,,1788.0206941091885,,,"sd v2=126.09, sd v3=2523.75"
+factorial_arm_mean,G_B mean (AAV+FUS),day 45,546.4346579983292,,,887.2572846699519,,,"sd v2=255.09, sd v3=401.38"
+factorial_arm_mean,G_B mean (AAV+FUS),day 90,3.8598364417367197,,,33.00161411794769,,,"sd v2=6.01, sd v3=140.13"
+factorial_arm_mean,G_B mean (AAV+FUS),day 180,5.303567763852254,,,5.44910418447207,,,"sd v2=1.66, sd v3=1.76"
+factorial_arm_mean,G_B mean (AAV+FUS),day 365,25.171210060771283,,,30.427065997953488,,,"sd v2=18.45, sd v3=26.91"
+factorial_arm_mean,G_B mean (tri-modal),day 45,541.2196735049737,,,881.0728352806653,,,"sd v2=254.22, sd v3=400.35"
+factorial_arm_mean,G_B mean (tri-modal),day 90,3.490864201551698,,,31.37017692881039,,,"sd v2=5.40, sd v3=136.69"
+factorial_arm_mean,G_B mean (tri-modal),day 180,4.788089466765992,,,4.917336648193497,,,"sd v2=1.49, sd v3=1.57"
+factorial_arm_mean,G_B mean (tri-modal),day 365,22.410408487981048,,,26.908682239387034,,,"sd v2=16.37, sd v3=23.67"
+practical_equivalence,delta = 1% of untreated mean at day 365,,2.5076291313262344,,,18.648720934813266,,,
+shapley,Shapley SRT,day 45,5.24899617574753,5.063861575215935,5.454702560566899,6.187183515761072,5.963743173157403,6.433879262086433,
+shapley,Shapley share % SRT,day 45,4.380819836020456,4.2263062293827005,4.552502683719313,4.729308741236972,4.558517239299352,4.917876018504647,share CI = Shapley CI / point total benefit
+shapley,Shapley AAV,day 45,112.00539945229556,109.76181306142088,114.14001222697327,121.79171744782937,119.41620535142619,124.00555835088755,
+shapley,Shapley share % AAV,day 45,93.47986914700545,91.60736868484429,95.2614200707302,93.0941570536932,91.27838254275211,94.78635465990128,share CI = Shapley CI / point total benefit
+shapley,Shapley FUS,day 45,2.563272576174294,2.496052851793024,2.630120015863613,2.847480951640288,2.7772195958827055,2.917598064316403,
+shapley,Shapley share % FUS,day 45,2.1393110169740983,2.083209337323063,2.1951019872802338,2.17653420506983,2.1228284045049963,2.2301297502875737,share CI = Shapley CI / point total benefit
+shapley,total tri-modal benefit,day 45,119.8176682042174,,,130.82638191523074,,,
+shapley,Shapley SRT,day 90,5.598495096370651,5.370992815581062,5.843595540643464,8.546211942368434,8.010790004945756,9.04897666403024,
+shapley,Shapley share % SRT,day 90,1.1445704704605768,1.098059329864419,1.1946794240244178,0.8046502958070139,0.7542387891378584,0.8519870322154476,share CI = Shapley CI / point total benefit
+shapley,Shapley AAV,day 90,483.4683246681959,451.3118421145931,516.5124390741739,1052.521428746978,984.4886707972361,1124.6880403984478,
+shapley,Shapley share % AAV,day 90,98.84148477275511,92.26733230299686,105.59710693916941,99.09790263752456,92.69242390870475,105.89259551482901,share CI = Shapley CI / point total benefit
+shapley,Shapley FUS,day 90,0.0682086900649305,0.028151251495874635,0.14631040683444022,1.034987856526148,0.5997362256123214,1.49015169320447,
+shapley,Shapley share % FUS,day 90,0.01394475678432362,0.005755312921426917,0.029912068922295733,0.09744706666842097,0.05646688083555746,0.14030204362121204,share CI = Shapley CI / point total benefit
+shapley,total tri-modal benefit,day 90,489.1350284546315,,,1062.1026285458727,,,
+shapley,Shapley SRT,day 180,8.905700731161062,8.413839962527781,9.465251342140464,18.15216900926752,16.875119874892754,19.5896247531422,
+shapley,Shapley share % SRT,day 180,2.58135442472759,2.438786533689116,2.7435424983124963,1.3139650894371868,1.221524457179536,1.4180169338254796,share CI = Shapley CI / point total benefit
+shapley,Shapley AAV,day 180,336.07738727220084,306.7570754694957,369.65525549672435,1363.2835773670067,1213.5748529261455,1532.7094885414385,
+shapley,Shapley share % AAV,day 180,97.41342954075222,88.91481512611331,107.14611440529217,98.68280902126584,87.84597528536173,110.9468934078552,share CI = Shapley CI / point total benefit
+shapley,Shapley FUS,day 180,0.017995375604130004,0.01644913721704976,0.01970542211866331,0.044565025505373036,0.04035435851399901,0.049300906464739565,
+shapley,Shapley share % FUS,day 180,0.005216034520205551,0.004767850887871335,0.005711698620093292,0.003225889296978339,0.0029210954496377652,0.0035687013457842364,share CI = Shapley CI / point total benefit
+shapley,total tri-modal benefit,day 180,345.00108337896603,,,1381.4803114017795,,,
+shapley,Shapley SRT,day 365,11.702968681443323,11.012225526171637,12.372242456477451,40.100676847779674,35.91669146625227,44.93390424649238,
+shapley,Shapley share % SRT,day 365,5.124957442290923,4.822467589444068,5.418045436256936,2.1817995180155974,1.9541570439632865,2.4447659823722967,share CI = Shapley CI / point total benefit
+shapley,Shapley AAV,day 365,216.6621610328237,199.65966226094207,235.6658149767214,1797.8430195467754,1478.0749230193524,2194.995893959439,
+shapley,Shapley share % AAV,day 365,94.88057132107618,87.43484665151735,103.20264073453448,97.81712783563769,80.41917015206494,119.42544016565851,share CI = Shapley CI / point total benefit
+shapley,Shapley FUS,day 365,-0.012625069624675689,-0.018370551595636657,-0.006792304466898477,0.019714847384724028,0.007823428137233654,0.03272380279406756,
+shapley,Shapley share % FUS,day 365,-0.005528763367111988,-0.008044821590297223,-0.0029744821400004033,0.0010726463467192967,0.0004256574472256357,0.0017804382064360894,share CI = Shapley CI / point total benefit
+shapley,total tri-modal benefit,day 365,228.35250464464235,,,1837.9634112419396,,,
+paired_contrast,untreated_vs_FUS_alone,day 45,2.1065885249527126e-08,1.8405408443555873e-08,2.4106082598507327e-08,2.2964214849707786e-08,2.0053044366363794e-08,2.627667154087021e-08,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,AAV_vs_AAV_FUS,day 45,5.0701092611410425,4.939779782442101,5.202665816818413,5.629817793088543,5.487497499985661,5.7656386562965585,v2: different (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,SRT_vs_SRT_FUS,day 45,0.06181231515957563,0.059228172167310876,0.06433244703328225,0.06808545768495236,0.06526152719551387,0.07083802903143276,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,SRT_AAV_vs_tri_modal,day 45,5.123856919306526,4.989020748081523,5.248055957201028,5.6934912065699566,5.551575055160324,5.828034351940037,v2: different (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,untreated_vs_FUS_alone,day 90,2.1859020016279374e-07,1.9591329577117734e-07,2.4500992323872595e-07,2.829550747662779e-07,2.5327649991169206e-07,3.180022566233731e-07,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,AAV_vs_AAV_FUS,day 90,0.10579141369654596,0.02375965191293441,0.2666023366336097,2.05837502490783,1.238145834938711,3.0426900325879758,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,SRT_vs_SRT_FUS,day 90,0.10353986635486984,0.09851946775856607,0.10863002306977837,0.14998503460035295,0.14250534045136387,0.15757483545264828,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,SRT_AAV_vs_tri_modal,day 90,0.09996021157885888,0.021707373667559184,0.2541851722942008,2.000783256869121,1.1660537605798942,3.0533004492960747,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,untreated_vs_FUS_alone,day 180,8.581060886569958e-07,7.535972471668374e-07,9.680743235787048e-07,1.6192860448427382e-06,1.408800728874837e-06,1.835979958322298e-06,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,AAV_vs_AAV_FUS,day 180,0.010899315640831934,0.00937337984336639,0.012480474275712678,0.011564002181905994,0.009918177056583684,0.013283427769812884,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,SRT_vs_SRT_FUS,day 180,0.07748139237161183,0.0696527090086317,0.08663953640848318,0.2350616623130702,0.2112400101738673,0.26372283752004155,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,SRT_AAV_vs_tri_modal,day 180,0.009794914700114208,0.008474003303526692,0.011249479078021107,0.010380624983076547,0.008965630529162487,0.011941847574770553,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,untreated_vs_FUS_alone,day 365,7.330042965492112e-07,6.441564702566182e-07,8.278394094567432e-07,3.3855856034392673e-06,2.9477364794985306e-06,3.88830247310068e-06,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,AAV_vs_AAV_FUS,day 365,-0.03182594242129918,-0.04538465996249092,-0.01915083939397541,-0.04752660080372016,-0.06817015476325289,-0.028658399734705176,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,SRT_vs_SRT_FUS,day 365,0.012834981765693953,0.010378501869051872,0.015650986274888777,0.24990257471714258,0.20198412615325287,0.3065682877639254,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+paired_contrast,SRT_AAV_vs_tri_modal,day 365,-0.028380461550517308,-0.04073251437333122,-0.017253486542668926,-0.04204683038810195,-0.061115324926808615,-0.025483221559185566,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+sobol14_ST,S_T k_T4_entry,seed-averaged (C) / as_documented,0.006577997489033062,0.005206379265928607,0.008294302577908736,0.00813057617966879,0.006334481119962835,0.010432194514794277,
+sobol14_ST,S_T t4_dose_total,seed-averaged (C) / as_documented,0.06498439514797318,0.05204749198210025,0.08098407282961695,0.07440176989908256,0.05906097511043521,0.09325182484149074,
+sobol14_ST,S_T fus_entry_gain_scale,seed-averaged (C) / as_documented,1.750692924924639e-06,1.395028213777468e-06,2.1864233977514605e-06,2.0561202229209946e-06,1.6319859515987906e-06,2.5672399113670975e-06,
+sobol14_ST,S_T gm2_synth,seed-averaged (C) / as_documented,0.4418215851777363,0.36646559607361245,0.5366667638867687,0.40483178222419697,0.32987187788276545,0.4989489741006047,
+sobol14_ST,S_T k_T4_payload,seed-averaged (C) / as_documented,0.10349788664165611,0.08469545692560486,0.12407768081848612,0.11700749875868659,0.09508445593570158,0.14119316277134558,
+sobol14_ST,S_T km_brain,seed-averaged (C) / as_documented,0.10850023889152632,0.08987170010747285,0.13030723672153124,0.10814493205803809,0.08896079941046917,0.13047259632792158,
+sobol14_ST,S_T vmax_brain,seed-averaged (C) / as_documented,0.21609450904141148,0.17889611299702526,0.2576992215174135,0.2398799713952285,0.19549965269023853,0.2880015865212759,
+sobol14_ST,S_T k_T4_decay,seed-averaged (C) / as_documented,0.11094680665129608,0.09127418307967239,0.13300350030302643,0.11746968365381098,0.096360798226494,0.14129544622681156,
+sobol14_ST,S_T IC50,seed-averaged (C) / as_documented,0.004979965522436743,0.003988934896461785,0.00605412429588515,0.004636454507504164,0.003687927882378861,0.005670817181909008,
+sobol14_ST,S_T inf_threshold,seed-averaged (C) / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T k_inf,seed-averaged (C) / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T k_res,seed-averaged (C) / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T rho_g,seed-averaged (C) / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T rho_i,seed-averaged (C) / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_top5,top-5 order,seed-averaged (C) / as_documented,gm2_synth > vmax_brain > k_T4_decay > km_brain > k_T4_payload,,,gm2_synth > vmax_brain > k_T4_decay > k_T4_payload > km_brain,,,same top-5 set: True; same order: False
+sobol14_Ymean,Y mean (day-365 G_B over Sobol rows),seed-averaged (C) / as_documented,28.83357374749588,,,35.845567476172306,,,
+sobol14_ST,S_T k_T4_entry,seed-averaged (C) / equal_width,0.0012914378098410092,0.0010552723621173811,0.0015824185766048966,0.0015143203010891957,0.0012292562490602281,0.001862102638300032,
+sobol14_ST,S_T t4_dose_total,seed-averaged (C) / equal_width,0.016306901292891706,0.013170299329168512,0.020055257582649307,0.019127983099339378,0.015356139541695861,0.023586448518114537,
+sobol14_ST,S_T fus_entry_gain_scale,seed-averaged (C) / equal_width,1.91449543392224e-06,1.5646313119326152e-06,2.3358062518624765e-06,2.17307457510172e-06,1.7563477594267502e-06,2.653459287463326e-06,
+sobol14_ST,S_T gm2_synth,seed-averaged (C) / equal_width,0.4699577445108346,0.3885223554535434,0.5716529191356933,0.4344323808931639,0.3546791764814015,0.5330848585219339,
+sobol14_ST,S_T k_T4_payload,seed-averaged (C) / equal_width,0.10251931609358489,0.08485572302807404,0.12341546694038862,0.11602676332427948,0.09464511325859581,0.14158240839258573,
+sobol14_ST,S_T km_brain,seed-averaged (C) / equal_width,0.11516481382928477,0.0952824927931954,0.13784472597339423,0.11603756080636003,0.09517430470133428,0.1401269816857842,
+sobol14_ST,S_T vmax_brain,seed-averaged (C) / equal_width,0.2278622279594124,0.18700167954636868,0.27227813721681154,0.2545290736850178,0.20666670523984243,0.3075135439544594,
+sobol14_ST,S_T k_T4_decay,seed-averaged (C) / equal_width,0.11230742106977493,0.09276076422060246,0.134106660661034,0.11989565599982002,0.09861674911688675,0.1436654099331216,
+sobol14_ST,S_T IC50,seed-averaged (C) / equal_width,0.005334651390126579,0.004285830885271599,0.0064713777046413986,0.005029771279237703,0.0039994261366727585,0.006132834332583299,
+sobol14_ST,S_T inf_threshold,seed-averaged (C) / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T k_inf,seed-averaged (C) / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T k_res,seed-averaged (C) / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T rho_g,seed-averaged (C) / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T rho_i,seed-averaged (C) / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_top5,top-5 order,seed-averaged (C) / equal_width,gm2_synth > vmax_brain > km_brain > k_T4_decay > k_T4_payload,,,gm2_synth > vmax_brain > k_T4_decay > km_brain > k_T4_payload,,,same top-5 set: True; same order: False
+sobol14_Ymean,Y mean (day-365 G_B over Sobol rows),seed-averaged (C) / equal_width,28.768998365223485,,,35.703737416339145,,,
+sobol14_ST,S_T k_T4_entry,seed-averaged (C) / tier1_promotion,0.001019597307900223,0.0008158250782219667,0.0012648305789987567,0.001225213869678088,0.000987678802530786,0.0015183547097161881,
+sobol14_ST,S_T t4_dose_total,seed-averaged (C) / tier1_promotion,0.0708098791403603,0.05747712366179744,0.08692926740048286,0.08116412377480758,0.06568594385356892,0.09949646985588176,
+sobol14_ST,S_T fus_entry_gain_scale,seed-averaged (C) / tier1_promotion,1.8540836961773955e-06,1.4867864255712849e-06,2.2834358674783303e-06,2.1504071112442973e-06,1.7173658262909221e-06,2.646102788313315e-06,
+sobol14_ST,S_T gm2_synth,seed-averaged (C) / tier1_promotion,0.4421516182035959,0.367684183695961,0.5362827255144198,0.4056300589775492,0.3309195739334118,0.4980014288237911,
+sobol14_ST,S_T k_T4_payload,seed-averaged (C) / tier1_promotion,0.10143204520203909,0.08360246593340029,0.12199098589081403,0.11426715456069608,0.09286279894685116,0.138931915645103,
+sobol14_ST,S_T km_brain,seed-averaged (C) / tier1_promotion,0.10839760234239254,0.08961614493380551,0.13035694417259458,0.10824113095684267,0.08901553429458037,0.13111331465881162,
+sobol14_ST,S_T vmax_brain,seed-averaged (C) / tier1_promotion,0.21537557652881129,0.17761436571646466,0.2567722780588787,0.23901814321777096,0.19485268667825034,0.28743815497137426,
+sobol14_ST,S_T k_T4_decay,seed-averaged (C) / tier1_promotion,0.10865556294664094,0.08980638279531218,0.129931599570482,0.11485355369257567,0.09449730542874625,0.13795800770081568,
+sobol14_ST,S_T IC50,seed-averaged (C) / tier1_promotion,0.004990113817635177,0.003989279197784968,0.006055359999746802,0.004648234522921393,0.003688264360569881,0.005682625660910664,
+sobol14_ST,S_T inf_threshold,seed-averaged (C) / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T k_inf,seed-averaged (C) / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T k_res,seed-averaged (C) / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T rho_g,seed-averaged (C) / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T rho_i,seed-averaged (C) / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_top5,top-5 order,seed-averaged (C) / tier1_promotion,gm2_synth > vmax_brain > k_T4_decay > km_brain > k_T4_payload,,,gm2_synth > vmax_brain > k_T4_decay > k_T4_payload > km_brain,,,same top-5 set: True; same order: False
+sobol14_Ymean,Y mean (day-365 G_B over Sobol rows),seed-averaged (C) / tier1_promotion,28.80055962549511,,,35.78849690233332,,,
+sobol14_ST,S_T k_T4_entry,single path seed 42 (A) / as_documented,0.039283118428554725,0.025112558052383462,0.05761621882346919,0.040176606819309714,0.025540820407488018,0.05897166506878455,
+sobol14_ST,S_T t4_dose_total,single path seed 42 (A) / as_documented,0.05812676750312649,0.04047766067036662,0.07997851234659413,0.05936374132888351,0.04138316787595555,0.08181306361473735,
+sobol14_ST,S_T fus_entry_gain_scale,single path seed 42 (A) / as_documented,1.887899470657299e-06,1.2131880466781017e-06,2.749508705287875e-06,1.9478051081248375e-06,1.2259646820978346e-06,2.8605287684885272e-06,
+sobol14_ST,S_T gm2_synth,single path seed 42 (A) / as_documented,0.23653095085130202,0.187982449846475,0.2971974415269975,0.23048383805651584,0.18269310985414222,0.2908052987641429,
+sobol14_ST,S_T k_T4_payload,single path seed 42 (A) / as_documented,0.10086248717659542,0.07986465828748512,0.12544826945869228,0.10268011565636657,0.0812234773467006,0.12774230818698087,
+sobol14_ST,S_T km_brain,single path seed 42 (A) / as_documented,0.18511302108931682,0.1477043961446529,0.23069860115072682,0.1862071652485824,0.14837278997901202,0.23277035886417727,
+sobol14_ST,S_T vmax_brain,single path seed 42 (A) / as_documented,0.22197651038954944,0.17638230508084402,0.2734995921175077,0.22441589267340342,0.1778173425988568,0.2771430202348277,
+sobol14_ST,S_T k_T4_decay,single path seed 42 (A) / as_documented,0.22148591762950237,0.18031585092198468,0.27112368551685045,0.22316168964051314,0.18114832305155998,0.273333377584614,
+sobol14_ST,S_T IC50,single path seed 42 (A) / as_documented,0.0029382882138180946,0.002329052400199436,0.0036648317567152455,0.0028512420137376867,0.00225415720570449,0.0035679536236633527,
+sobol14_ST,S_T inf_threshold,single path seed 42 (A) / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T k_inf,single path seed 42 (A) / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T k_res,single path seed 42 (A) / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T rho_g,single path seed 42 (A) / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T rho_i,single path seed 42 (A) / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_top5,top-5 order,single path seed 42 (A) / as_documented,gm2_synth > vmax_brain > k_T4_decay > km_brain > k_T4_payload,,,gm2_synth > vmax_brain > k_T4_decay > km_brain > k_T4_payload,,,same top-5 set: True; same order: True
+sobol14_Ymean,Y mean (day-365 G_B over Sobol rows),single path seed 42 (A) / as_documented,3.8328222191758026,,,3.9139629604745636,,,
+sobol14_ST,S_T k_T4_entry,single path seed 42 (A) / equal_width,0.001458453213283945,0.0010327719035895181,0.002021150574115632,0.001483952125332101,0.0010430005237462335,0.002065891605444784,
+sobol14_ST,S_T t4_dose_total,single path seed 42 (A) / equal_width,0.0014924248176574131,0.0010766282601702873,0.002002211787920759,0.0015193890112541898,0.0010910535006375247,0.002042992186647478,
+sobol14_ST,S_T fus_entry_gain_scale,single path seed 42 (A) / equal_width,4.0066167479244043e-07,2.863897750207789e-07,5.50903513838492e-07,4.090681391075637e-07,2.904122589472433e-07,5.636325947205204e-07,
+sobol14_ST,S_T gm2_synth,single path seed 42 (A) / equal_width,0.2601199794967692,0.20835391559958144,0.32266335472007307,0.25422164259432073,0.20284733343885616,0.31610822133458905,
+sobol14_ST,S_T k_T4_payload,single path seed 42 (A) / equal_width,0.09659319926502449,0.07750392803872529,0.11900421988954973,0.09816895809541365,0.07821701685070216,0.12129862302329299,
+sobol14_ST,S_T km_brain,single path seed 42 (A) / equal_width,0.20633377196510047,0.16719970133381828,0.24955563541185488,0.20795395165043523,0.16826353352688417,0.2521266257009587,
+sobol14_ST,S_T vmax_brain,single path seed 42 (A) / equal_width,0.24525380197665356,0.19442091285094396,0.3028668211043619,0.2482089469072346,0.19615286295779302,0.3074043661658258,
+sobol14_ST,S_T k_T4_decay,single path seed 42 (A) / equal_width,0.2423036349692881,0.20076106934501,0.29089569652778935,0.24447665729193913,0.20205653172856344,0.29444463942145677,
+sobol14_ST,S_T IC50,single path seed 42 (A) / equal_width,0.0033525243629554695,0.002655552545202192,0.004120672905416981,0.003265710463088159,0.002584171417005833,0.0040229727915974,
+sobol14_ST,S_T inf_threshold,single path seed 42 (A) / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T k_inf,single path seed 42 (A) / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T k_res,single path seed 42 (A) / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T rho_g,single path seed 42 (A) / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T rho_i,single path seed 42 (A) / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_top5,top-5 order,single path seed 42 (A) / equal_width,gm2_synth > vmax_brain > k_T4_decay > km_brain > k_T4_payload,,,gm2_synth > vmax_brain > k_T4_decay > km_brain > k_T4_payload,,,same top-5 set: True; same order: True
+sobol14_Ymean,Y mean (day-365 G_B over Sobol rows),single path seed 42 (A) / equal_width,3.636589429320951,,,3.7087395587583525,,,
+sobol14_ST,S_T k_T4_entry,single path seed 42 (A) / tier1_promotion,0.0036236215619745477,0.002381003138814075,0.0052766118011162,0.0036991883117554465,0.0024224931581572386,0.00539949445458964,
+sobol14_ST,S_T t4_dose_total,single path seed 42 (A) / tier1_promotion,0.03783112958962907,0.027010802202212407,0.04933108994708867,0.038600820980514046,0.02739888143737141,0.05039590680960382,
+sobol14_ST,S_T fus_entry_gain_scale,single path seed 42 (A) / tier1_promotion,1.0554241840396847e-06,6.994087626760984e-07,1.4892649597621631e-06,1.0767617398607807e-06,7.107343134724573e-07,1.5280039816982478e-06,
+sobol14_ST,S_T gm2_synth,single path seed 42 (A) / tier1_promotion,0.2500841436999465,0.20121448405842166,0.31034559537362777,0.24416324229505548,0.19615627782984899,0.303498852646605,
+sobol14_ST,S_T k_T4_payload,single path seed 42 (A) / tier1_promotion,0.10153622373479568,0.08064024703244399,0.12483072736042321,0.10331660945584846,0.08162636679095654,0.1277390210234497,
+sobol14_ST,S_T km_brain,single path seed 42 (A) / tier1_promotion,0.19763128538536168,0.160538451294429,0.24307822962127365,0.19922072993926634,0.16115171813773718,0.2449459757298283,
+sobol14_ST,S_T vmax_brain,single path seed 42 (A) / tier1_promotion,0.23501647277223534,0.18663444146926642,0.29026925511073637,0.23798768416831498,0.18865855315972732,0.2951070059628074,
+sobol14_ST,S_T k_T4_decay,single path seed 42 (A) / tier1_promotion,0.2323173580970021,0.1923351848684719,0.2799413864002093,0.2343639776278149,0.19399356145934543,0.28297344816222314,
+sobol14_ST,S_T IC50,single path seed 42 (A) / tier1_promotion,0.0030954811886902034,0.0024619268037417864,0.0038343133208642755,0.003008883861904846,0.00238817451395668,0.003735593400493963,
+sobol14_ST,S_T inf_threshold,single path seed 42 (A) / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T k_inf,single path seed 42 (A) / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T k_res,single path seed 42 (A) / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T rho_g,single path seed 42 (A) / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_ST,S_T rho_i,single path seed 42 (A) / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+sobol14_top5,top-5 order,single path seed 42 (A) / tier1_promotion,gm2_synth > vmax_brain > k_T4_decay > km_brain > k_T4_payload,,,gm2_synth > vmax_brain > k_T4_decay > km_brain > k_T4_payload,,,same top-5 set: True; same order: True
+sobol14_Ymean,Y mean (day-365 G_B over Sobol rows),single path seed 42 (A) / tier1_promotion,3.7613052950047643,,,3.838920320167055,,,
+prev_zero_params,S_T inf_threshold non-zero in v3?,seed-averaged / as_documented,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T inf_threshold non-zero in v3?,seed-averaged / equal_width,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T inf_threshold non-zero in v3?,seed-averaged / tier1_promotion,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T k_inf non-zero in v3?,seed-averaged / as_documented,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T k_inf non-zero in v3?,seed-averaged / equal_width,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T k_inf non-zero in v3?,seed-averaged / tier1_promotion,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T k_res non-zero in v3?,seed-averaged / as_documented,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T k_res non-zero in v3?,seed-averaged / equal_width,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T k_res non-zero in v3?,seed-averaged / tier1_promotion,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T rho_g non-zero in v3?,seed-averaged / as_documented,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T rho_g non-zero in v3?,seed-averaged / equal_width,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T rho_g non-zero in v3?,seed-averaged / tier1_promotion,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T rho_i non-zero in v3?,seed-averaged / as_documented,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T rho_i non-zero in v3?,seed-averaged / equal_width,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+prev_zero_params,S_T rho_i non-zero in v3?,seed-averaged / tier1_promotion,0.0,,,0.0,,,non-zero (S_T>0.0001 and CI lower bound >0): False
+sobol14_15seeds,S_T k_T4_entry median over seeds (min..max in CI cols),as_documented,0.027517479162857326,0.0030567083146877433,0.0660235671504283,0.03509242363629191,0.003173452681594749,0.08082750407678066,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T t4_dose_total median over seeds (min..max in CI cols),as_documented,0.08842969228553886,0.014531858859411498,0.36815155714781,0.09173633655432553,0.015485652990109894,0.394097687072737,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T fus_entry_gain_scale median over seeds (min..max in CI cols),as_documented,2.2385051758481625e-06,1.9192825831206748e-07,1.775955875321762e-05,2.730647400431255e-06,2.387692425300368e-07,2.0164473537627498e-05,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T gm2_synth median over seeds (min..max in CI cols),as_documented,0.3555315989658231,0.23653095085130202,0.4322781363028693,0.30974405027227314,0.23048383805651584,0.4060210545023336,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T k_T4_payload median over seeds (min..max in CI cols),as_documented,0.10891698844584333,0.04476643059960689,0.13430103225716683,0.11900010651179822,0.05240749146324838,0.15846259791475625,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T km_brain median over seeds (min..max in CI cols),as_documented,0.12374440230095111,0.03206232421624106,0.19948016700458726,0.12250571405835062,0.035159305748811764,0.2020429216509616,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T vmax_brain median over seeds (min..max in CI cols),as_documented,0.22197651038954944,0.08516909019039128,0.28075248406195463,0.23841292263433825,0.10187254847957891,0.2896643806298492,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T k_T4_decay median over seeds (min..max in CI cols),as_documented,0.14406854940159344,0.02599788086785857,0.22148591762950237,0.1493406235832138,0.02919431227727087,0.22316168964051314,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T IC50 median over seeds (min..max in CI cols),as_documented,0.003895198916900877,0.0019036022035831648,0.006271715322001561,0.0036722033794627344,0.0017949869551310454,0.0058749079723301074,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T inf_threshold median over seeds (min..max in CI cols),as_documented,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T k_inf median over seeds (min..max in CI cols),as_documented,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T k_res median over seeds (min..max in CI cols),as_documented,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T rho_g median over seeds (min..max in CI cols),as_documented,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T rho_i median over seeds (min..max in CI cols),as_documented,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,rank-1 parameter counts,as_documented,"{""gm2_synth"": 14, ""vmax_brain"": 1}",,,"{""gm2_synth"": 13, ""t4_dose_total"": 1, ""vmax_brain"": 1}",,,
+sobol14_15seeds,S_T k_T4_entry median over seeds (min..max in CI cols),equal_width,0.001936147913441664,9.194049255280745e-05,0.008759344005149996,0.0020004896937676595,9.69760858424144e-05,0.009586455784693745,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T t4_dose_total median over seeds (min..max in CI cols),equal_width,0.009685549053295238,0.0006656375466631114,0.08758729745017294,0.010515797032945003,0.0006812563588818308,0.09943243046076557,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T fus_entry_gain_scale median over seeds (min..max in CI cols),equal_width,1.467844373859457e-06,9.669533429663934e-08,2.271469463569065e-05,1.5432499267144595e-06,9.961646694759857e-08,2.5353968568857496e-05,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T gm2_synth median over seeds (min..max in CI cols),equal_width,0.3975628953179564,0.2601199794967692,0.6495287776302124,0.36265580427203975,0.25422164259432073,0.5865215665999182,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T k_T4_payload median over seeds (min..max in CI cols),equal_width,0.10912545272785713,0.06328493677196022,0.14532630673871533,0.1206620686220087,0.06957163046527899,0.1695968187309804,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T km_brain median over seeds (min..max in CI cols),equal_width,0.14813512205470514,0.04594898943148062,0.22667409783675657,0.1538690919464361,0.05292896885917273,0.2303102486142404,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T vmax_brain median over seeds (min..max in CI cols),equal_width,0.24389664099297123,0.12401797220226843,0.3008360242397175,0.2714189328044458,0.15459357614499603,0.30905855557415157,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T k_T4_decay median over seeds (min..max in CI cols),equal_width,0.1606590147236014,0.03240376095808712,0.2423036349692881,0.16679679316878335,0.039264372888977564,0.24447665729193913,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T IC50 median over seeds (min..max in CI cols),equal_width,0.0046022424330884985,0.002165810954333501,0.0072050250287939415,0.0043075529907627905,0.0020531567073307487,0.006794642392092935,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T inf_threshold median over seeds (min..max in CI cols),equal_width,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T k_inf median over seeds (min..max in CI cols),equal_width,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T k_res median over seeds (min..max in CI cols),equal_width,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T rho_g median over seeds (min..max in CI cols),equal_width,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T rho_i median over seeds (min..max in CI cols),equal_width,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,rank-1 parameter counts,equal_width,"{""gm2_synth"": 14, ""vmax_brain"": 1}",,,"{""gm2_synth"": 13, ""vmax_brain"": 2}",,,
+sobol14_15seeds,S_T k_T4_entry median over seeds (min..max in CI cols),tier1_promotion,0.003155446992618736,0.0002739205797698505,0.0068795239482473715,0.0036991883117554465,0.00028190040755881365,0.00825743149709137,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T t4_dose_total median over seeds (min..max in CI cols),tier1_promotion,0.0802941836254991,0.01267174961417606,0.38196609161977596,0.08506130116749717,0.012980623035962506,0.41014959694214104,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T fus_entry_gain_scale median over seeds (min..max in CI cols),tier1_promotion,2.34188275589812e-06,1.3753724246218223e-07,1.913448768892239e-05,2.557966489290671e-06,1.489315507863462e-07,2.1730866952420965e-05,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T gm2_synth median over seeds (min..max in CI cols),tier1_promotion,0.36003022627079173,0.2500841436999465,0.4408067629290564,0.3218998856700907,0.24416324229505548,0.4064949581511891,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T k_T4_payload median over seeds (min..max in CI cols),tier1_promotion,0.10959359975985848,0.04491611549532355,0.13762238872265875,0.1210070600928283,0.05267984780158162,0.16227507959279508,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T km_brain median over seeds (min..max in CI cols),tier1_promotion,0.13893585925550334,0.03226357880818883,0.2080757858200875,0.14334532974442288,0.03547446255419921,0.21126176903282917,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T vmax_brain median over seeds (min..max in CI cols),tier1_promotion,0.2246299916617504,0.08577363365465307,0.28173758356009604,0.24782694245991838,0.10292905824866443,0.2907681612602797,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T k_T4_decay median over seeds (min..max in CI cols),tier1_promotion,0.14179426872367354,0.02529097739133649,0.2323173580970021,0.14673669807934003,0.02854392195068631,0.2343639776278149,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T IC50 median over seeds (min..max in CI cols),tier1_promotion,0.003954431088710956,0.0018989307086443642,0.006494075876158164,0.0037290539291195933,0.0017846191808774978,0.006096615891131317,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T inf_threshold median over seeds (min..max in CI cols),tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T k_inf median over seeds (min..max in CI cols),tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T k_res median over seeds (min..max in CI cols),tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T rho_g median over seeds (min..max in CI cols),tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,S_T rho_i median over seeds (min..max in CI cols),tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,"n_seeds v2=15, v3=15"
+sobol14_15seeds,rank-1 parameter counts,tier1_promotion,"{""gm2_synth"": 14, ""vmax_brain"": 1}",,,"{""gm2_synth"": 12, ""vmax_brain"": 2, ""t4_dose_total"": 1}",,,
+convergence,S_T k_T4_entry (calc_second_order=False),N=64,0.028424767112788938,,,0.028929522874816184,,,"bootstrap SE v2=0.009027, v3=0.01205"
+convergence,top-5 (calc_second_order=False),N=64,k_T4_decay > vmax_brain > gm2_synth > km_brain > k_T4_payload,,,vmax_brain > gm2_synth > k_T4_decay > km_brain > k_T4_payload,,,
+convergence,S_T k_T4_entry (calc_second_order=False),N=128,0.04441580076071674,,,0.04148324871369054,,,"bootstrap SE v2=0.01267, v3=0.01192"
+convergence,top-5 (calc_second_order=False),N=128,gm2_synth > vmax_brain > k_T4_decay > km_brain > k_T4_payload,,,k_T4_decay > gm2_synth > vmax_brain > km_brain > k_T4_payload,,,
+convergence,S_T k_T4_entry (calc_second_order=False),N=256,0.0418222510121704,,,0.0445448442295615,,,"bootstrap SE v2=0.009551, v3=0.01066"
+convergence,top-5 (calc_second_order=False),N=256,k_T4_decay > gm2_synth > vmax_brain > km_brain > k_T4_payload,,,k_T4_decay > vmax_brain > gm2_synth > km_brain > k_T4_payload,,,
+convergence,S_T k_T4_entry (calc_second_order=False),N=512,0.03939540416295848,,,0.0368417275825305,,,"bootstrap SE v2=0.00596, v3=0.005152"
+convergence,top-5 (calc_second_order=False),N=512,k_T4_decay > gm2_synth > vmax_brain > km_brain > k_T4_payload,,,k_T4_decay > gm2_synth > vmax_brain > km_brain > k_T4_payload,,,
+convergence,S_T k_T4_entry (calc_second_order=False),N=1024,0.04180869969361038,,,0.03838578166605844,,,"bootstrap SE v2=0.004334, v3=0.003697"
+convergence,top-5 (calc_second_order=False),N=1024,k_T4_decay > gm2_synth > vmax_brain > km_brain > k_T4_payload,,,vmax_brain > k_T4_decay > gm2_synth > km_brain > k_T4_payload,,,
+convergence,S_T k_T4_entry (calc_second_order=True),N=64,0.03039340797830709,,,0.04283490342683428,,,"bootstrap SE v2=0.007647, v3=0.01732"
+convergence,top-5 (calc_second_order=True),N=64,k_T4_decay > vmax_brain > km_brain > gm2_synth > k_T4_payload,,,gm2_synth > k_T4_decay > vmax_brain > km_brain > k_T4_payload,,,
+convergence,S_T k_T4_entry (calc_second_order=True),N=128,0.031252637087813,,,0.039900463202812264,,,"bootstrap SE v2=0.006552, v3=0.01128"
+convergence,top-5 (calc_second_order=True),N=128,vmax_brain > k_T4_decay > gm2_synth > km_brain > k_T4_payload,,,vmax_brain > k_T4_decay > gm2_synth > km_brain > k_T4_payload,,,
+convergence,S_T k_T4_entry (calc_second_order=True),N=256,0.04109427797345228,,,0.04378571368959769,,,"bootstrap SE v2=0.00777, v3=0.01014"
+convergence,top-5 (calc_second_order=True),N=256,vmax_brain > gm2_synth > k_T4_decay > km_brain > k_T4_payload,,,k_T4_decay > gm2_synth > vmax_brain > km_brain > k_T4_payload,,,
+convergence,S_T k_T4_entry (calc_second_order=True),N=512,0.040217799587703114,,,0.04009957439073609,,,"bootstrap SE v2=0.005718, v3=0.005436"
+convergence,top-5 (calc_second_order=True),N=512,k_T4_decay > vmax_brain > gm2_synth > km_brain > k_T4_payload,,,k_T4_decay > vmax_brain > gm2_synth > km_brain > k_T4_payload,,,
+convergence,S_T k_T4_entry (calc_second_order=True),N=1024,0.041279446883409864,,,0.03903608942104414,,,"bootstrap SE v2=0.0042, v3=0.004184"
+convergence,top-5 (calc_second_order=True),N=1024,k_T4_decay > gm2_synth > vmax_brain > km_brain > k_T4_payload,,,k_T4_decay > vmax_brain > gm2_synth > km_brain > k_T4_payload,,,
+cross_disease_ST,S_T k_T4_entry,tay-sachs / as_documented,0.047344210514637025,0.03234360174139908,0.06507887895426723,0.04848621124864544,0.030545400728225626,0.0703244242719485,
+cross_disease_ST,S_T t4_dose_total,tay-sachs / as_documented,0.06716958907514753,0.04985337532937202,0.08878076955527815,0.06699222438716233,0.050069044131754885,0.08681643391265939,
+cross_disease_ST,S_T fus_entry_gain_scale,tay-sachs / as_documented,3.1793047826127377e-06,2.3386952039554657e-06,4.150160000279178e-06,3.617352580971253e-06,2.2589264037974072e-06,5.3868902781711495e-06,
+cross_disease_ST,S_T gm2_synth,tay-sachs / as_documented,0.23964109167391362,0.20302816360531764,0.2788203855662488,0.21044907188786896,0.17527546847716952,0.2510771943113598,
+cross_disease_ST,S_T k_T4_payload,tay-sachs / as_documented,0.09970257080698194,0.08328416311872501,0.11720877095051396,0.10539156402029966,0.08451973760292802,0.12893111296770524,
+cross_disease_ST,S_T km_brain,tay-sachs / as_documented,0.1974573517695527,0.16664299281883357,0.23435714305916855,0.18895666819120435,0.15447985485775995,0.2258250357147257,
+cross_disease_ST,S_T vmax_brain,tay-sachs / as_documented,0.23860586996584157,0.19960323578425868,0.2837884955439319,0.2259931150664634,0.1878016029705984,0.26661170369596016,
+cross_disease_ST,S_T k_T4_decay,tay-sachs / as_documented,0.24083104379018014,0.2012696856915907,0.2792129949608316,0.22960973555091763,0.1879133621086456,0.2801775781622446,
+cross_disease_ST,S_T IC50,tay-sachs / as_documented,0.003246657873708384,0.002672553150047596,0.003911010541417559,0.0028124490304498166,0.002302684321836506,0.0034036571746408634,
+cross_disease_ST,S_T inf_threshold,tay-sachs / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,tay-sachs / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,tay-sachs / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,tay-sachs / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,tay-sachs / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),tay-sachs / as_documented,k_T4_decay (0.241),,,k_T4_decay (0.230),,,"same dominant: True; Y_mean v2=3.8, v3=3.9; tmax=365.0; n_evals=6144"
+cross_disease_ST,S_T k_T4_entry,tay-sachs / equal_width,0.0013800449256615973,0.001071953295920914,0.0017301910207192068,0.001430539582727157,0.0010948826841539706,0.0018462557689579637,
+cross_disease_ST,S_T t4_dose_total,tay-sachs / equal_width,0.0015658953570509854,0.0012109733216891481,0.0020010535015612583,0.0015675008074181014,0.0011906500489242962,0.002038768859340524,
+cross_disease_ST,S_T fus_entry_gain_scale,tay-sachs / equal_width,5.092676069116824e-07,3.742361875531025e-07,6.828337078002636e-07,4.7679548858419325e-07,3.607653675252857e-07,6.189329665384999e-07,
+cross_disease_ST,S_T gm2_synth,tay-sachs / equal_width,0.2593995026861736,0.21409931974857122,0.3110654685290371,0.23976220428116496,0.2020972429990753,0.28007765703021575,
+cross_disease_ST,S_T k_T4_payload,tay-sachs / equal_width,0.09994638554486238,0.0831141096303047,0.11971807173945523,0.09522474265979534,0.07947260563663266,0.11397509347035728,
+cross_disease_ST,S_T km_brain,tay-sachs / equal_width,0.21976080506469323,0.1820185472718441,0.2615261192199986,0.20872204687493454,0.17578285682514794,0.24467310227567626,
+cross_disease_ST,S_T vmax_brain,tay-sachs / equal_width,0.2506924804992959,0.20924848023569245,0.2974852048554199,0.24083322496143492,0.20308677845323192,0.28844733481180135,
+cross_disease_ST,S_T k_T4_decay,tay-sachs / equal_width,0.24922520089195205,0.20786577483777854,0.29996855384864485,0.23442119123234162,0.19728968474557024,0.27677103666621145,
+cross_disease_ST,S_T IC50,tay-sachs / equal_width,0.003637188268297221,0.002994590605196776,0.0043506109643404785,0.0031455147538052906,0.0026359330889934446,0.003714514334084521,
+cross_disease_ST,S_T inf_threshold,tay-sachs / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,tay-sachs / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,tay-sachs / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,tay-sachs / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,tay-sachs / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),tay-sachs / equal_width,gm2_synth (0.259),,,vmax_brain (0.241),,,"same dominant: False; Y_mean v2=3.6, v3=3.7; tmax=365.0; n_evals=6144"
+cross_disease_ST,S_T k_T4_entry,tay-sachs / tier1_promotion,0.0033180594797357133,0.0024797157112958755,0.0043583386967281585,0.003941095698471811,0.0028033645062545275,0.005310387034945097,
+cross_disease_ST,S_T t4_dose_total,tay-sachs / tier1_promotion,0.03661893540865707,0.02937732869357409,0.04592557032824679,0.043199085575436114,0.03192434858552007,0.055726356035285876,
+cross_disease_ST,S_T fus_entry_gain_scale,tay-sachs / tier1_promotion,1.8669311195682848e-06,1.2909322765733415e-06,2.5343726927400814e-06,2.319417626536715e-06,1.60360636302862e-06,3.174339804011387e-06,
+cross_disease_ST,S_T gm2_synth,tay-sachs / tier1_promotion,0.22503878386953224,0.18996968358404648,0.26497676599777453,0.2171202033677944,0.1789389414176928,0.2611766307962353,
+cross_disease_ST,S_T k_T4_payload,tay-sachs / tier1_promotion,0.10401846477136462,0.08554394905300516,0.12575198219482703,0.09406910628006296,0.07723054898700903,0.11398367160023999,
+cross_disease_ST,S_T km_brain,tay-sachs / tier1_promotion,0.19592581554914967,0.16661744028819586,0.2310719514898064,0.20394673227839547,0.17087358798946864,0.23800156834422684,
+cross_disease_ST,S_T vmax_brain,tay-sachs / tier1_promotion,0.2263585817666623,0.19039987981790274,0.26794252866468565,0.2342705528977771,0.19605532279804364,0.2736717906197096,
+cross_disease_ST,S_T k_T4_decay,tay-sachs / tier1_promotion,0.23193564270098166,0.1946382412020215,0.2763295267874971,0.23800888075330512,0.20055115983090446,0.281979788830086,
+cross_disease_ST,S_T IC50,tay-sachs / tier1_promotion,0.0033123305303200392,0.002738658509758765,0.003969906262717337,0.0034711478722021555,0.002826707986849237,0.004212728827637176,
+cross_disease_ST,S_T inf_threshold,tay-sachs / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,tay-sachs / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,tay-sachs / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,tay-sachs / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,tay-sachs / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),tay-sachs / tier1_promotion,k_T4_decay (0.232),,,k_T4_decay (0.238),,,"same dominant: True; Y_mean v2=3.8, v3=3.8; tmax=365.0; n_evals=6144"
+cross_disease_ST,S_T k_T4_entry,sandhoff / as_documented,0.03991403654672124,0.026628664812080725,0.05519792947643702,0.04353462879178699,0.032368800325683504,0.057725437055077176,
+cross_disease_ST,S_T t4_dose_total,sandhoff / as_documented,0.0636619583657018,0.044654362442070245,0.08393319540156495,0.0608803731543041,0.04612816471894044,0.07896819156606119,
+cross_disease_ST,S_T fus_entry_gain_scale,sandhoff / as_documented,3.4757723635215936e-06,2.3862988210610005e-06,4.684278603915856e-06,2.8977435234300173e-06,2.0493485409047683e-06,3.894401240224283e-06,
+cross_disease_ST,S_T gm2_synth,sandhoff / as_documented,0.2407153353824505,0.20666870892150455,0.282729125823134,0.21119938167940255,0.17871994206481034,0.24946401598930562,
+cross_disease_ST,S_T k_T4_payload,sandhoff / as_documented,0.10090316705867858,0.083549994961335,0.12094435404618466,0.10050120368163827,0.0819445068584225,0.1224895712152888,
+cross_disease_ST,S_T km_brain,sandhoff / as_documented,0.18881686524615524,0.15953947590042766,0.22251319651059231,0.1877262632078956,0.15685298544864815,0.2254804989497652,
+cross_disease_ST,S_T vmax_brain,sandhoff / as_documented,0.21423422627195937,0.18021665263929104,0.253524641424813,0.22839024333833594,0.19017162895971376,0.27361536887648663,
+cross_disease_ST,S_T k_T4_decay,sandhoff / as_documented,0.2282080052863752,0.18696521169633573,0.27612919009085923,0.2324250768327882,0.19383049111132677,0.278823873565479,
+cross_disease_ST,S_T IC50,sandhoff / as_documented,0.00326290399469272,0.0026633679711457595,0.0039647041348413225,0.0032414030196478813,0.0026656564687313855,0.003842362979797454,
+cross_disease_ST,S_T inf_threshold,sandhoff / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,sandhoff / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,sandhoff / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,sandhoff / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,sandhoff / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),sandhoff / as_documented,gm2_synth (0.241),,,k_T4_decay (0.232),,,"same dominant: False; Y_mean v2=5.3, v3=5.4; tmax=365.0; n_evals=6144"
+cross_disease_ST,S_T k_T4_entry,sandhoff / equal_width,0.0014827461926495862,0.0011277907760051699,0.0019279082819102552,0.0015367372324899093,0.0011538103906976406,0.0020220355929977413,
+cross_disease_ST,S_T t4_dose_total,sandhoff / equal_width,0.001475576734819966,0.0011106236106796445,0.0019063068643638363,0.0016784463343029674,0.0012736421632850766,0.002124948815943668,
+cross_disease_ST,S_T fus_entry_gain_scale,sandhoff / equal_width,5.119575055303105e-07,3.7286150662867344e-07,6.821587907975745e-07,5.120904393452318e-07,3.7971132637604477e-07,6.639078427106392e-07,
+cross_disease_ST,S_T gm2_synth,sandhoff / equal_width,0.24492267822448074,0.2090084792369572,0.2888376298851785,0.24822441086852176,0.21182073777412275,0.2951501615268198,
+cross_disease_ST,S_T k_T4_payload,sandhoff / equal_width,0.09568533401790837,0.0813043938059852,0.11171125882246853,0.09933828700115764,0.08174269753647362,0.11901507441166823,
+cross_disease_ST,S_T km_brain,sandhoff / equal_width,0.20783970882410052,0.1762859135169701,0.24338483876800465,0.20659838631878946,0.17307540971741547,0.24541661466286935,
+cross_disease_ST,S_T vmax_brain,sandhoff / equal_width,0.2572573453343663,0.22297892737458036,0.2973959945075618,0.23761405327737184,0.20166820540156716,0.2783208597739618,
+cross_disease_ST,S_T k_T4_decay,sandhoff / equal_width,0.24967064677577774,0.20995505383463595,0.29281543355601913,0.24866186073810004,0.2110409615483212,0.2960996619873586,
+cross_disease_ST,S_T IC50,sandhoff / equal_width,0.0037406917732532305,0.0031877507052042947,0.004331836091473134,0.00314784869532856,0.0026702881384170433,0.003740945747994922,
+cross_disease_ST,S_T inf_threshold,sandhoff / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,sandhoff / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,sandhoff / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,sandhoff / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,sandhoff / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),sandhoff / equal_width,vmax_brain (0.257),,,k_T4_decay (0.249),,,"same dominant: False; Y_mean v2=5.0, v3=5.1; tmax=365.0; n_evals=6144"
+cross_disease_ST,S_T k_T4_entry,sandhoff / tier1_promotion,0.0042102826638026995,0.0025047030752828408,0.0066784675416289106,0.003701933800212504,0.0026438939159281285,0.004970919333342963,
+cross_disease_ST,S_T t4_dose_total,sandhoff / tier1_promotion,0.0338734914300136,0.025781185494218734,0.043978459852532036,0.04192337612838624,0.03136069919027398,0.05305110147384056,
+cross_disease_ST,S_T fus_entry_gain_scale,sandhoff / tier1_promotion,1.7488287985937258e-06,1.1744235778765607e-06,2.478681096374526e-06,2.3032316982461887e-06,1.4846483764317023e-06,3.2360158727398566e-06,
+cross_disease_ST,S_T gm2_synth,sandhoff / tier1_promotion,0.22222762413510655,0.18232958927343546,0.2736408517453185,0.23603816959052884,0.20025177632633487,0.2760796224310242,
+cross_disease_ST,S_T k_T4_payload,sandhoff / tier1_promotion,0.0952649005004312,0.07630070451579862,0.11733498569757317,0.09920195043299668,0.07986352764894877,0.11920029117710286,
+cross_disease_ST,S_T km_brain,sandhoff / tier1_promotion,0.18365544520755597,0.15003080771888302,0.2200301388565671,0.2045737566581203,0.17099841277197775,0.24361124765243258,
+cross_disease_ST,S_T vmax_brain,sandhoff / tier1_promotion,0.21175774983265735,0.1727417438380353,0.2598556261425479,0.25131850587384025,0.2097945330890005,0.30275770710937444,
+cross_disease_ST,S_T k_T4_decay,sandhoff / tier1_promotion,0.22840810634237474,0.18674715138834344,0.2777512260571097,0.24359482400119126,0.20577807672550905,0.28517770740155973,
+cross_disease_ST,S_T IC50,sandhoff / tier1_promotion,0.003089366988482602,0.002474405188662849,0.0037466146370898133,0.0031979483262413004,0.002684887311176939,0.003825980522249611,
+cross_disease_ST,S_T inf_threshold,sandhoff / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,sandhoff / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,sandhoff / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,sandhoff / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,sandhoff / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),sandhoff / tier1_promotion,k_T4_decay (0.228),,,vmax_brain (0.251),,,"same dominant: False; Y_mean v2=5.2, v3=5.3; tmax=365.0; n_evals=6144"
+cross_disease_ST,S_T k_T4_entry,pompe / as_documented,0.17005402141326473,0.139475777558565,0.2080494228470177,0.17896632723873743,0.15464541173824148,0.20281857409758472,
+cross_disease_ST,S_T t4_dose_total,pompe / as_documented,0.4167943646641578,0.35212778156000335,0.49398136120755504,0.4841403242611704,0.4305046631406656,0.5405731864551597,
+cross_disease_ST,S_T fus_entry_gain_scale,pompe / as_documented,5.559202846003158e-06,4.275713257693035e-06,7.215058023639564e-06,4.833516938255557e-06,4.1063760382789134e-06,5.675752785254142e-06,
+cross_disease_ST,S_T gm2_synth,pompe / as_documented,0.19774636521029856,0.1632130060519875,0.24253744923845763,0.09044077563556492,0.07862249514531548,0.10296770656324944,
+cross_disease_ST,S_T k_T4_payload,pompe / as_documented,0.126899284242479,0.10386349447892348,0.15382573856068527,0.13935258798796876,0.12063799098010658,0.1585502013216754,
+cross_disease_ST,S_T km_brain,pompe / as_documented,0.038168774272582306,0.03236760586958889,0.04604938055706284,0.005369604565505715,0.004684110089249665,0.006118718533076159,
+cross_disease_ST,S_T vmax_brain,pompe / as_documented,0.2499814109493416,0.2078855629460603,0.29733947577017156,0.25579931756058427,0.22669134541381947,0.29044278580029953,
+cross_disease_ST,S_T k_T4_decay,pompe / as_documented,0.009620419915336747,0.008073211652540466,0.011403637377937217,0.005430964029394564,0.004682248213917509,0.00620656472787851,
+cross_disease_ST,S_T IC50,pompe / as_documented,0.0020861315582640125,0.0017008645512293235,0.0025170108225416443,0.0009744808331250213,0.0008390141624186571,0.0011273582355251792,
+cross_disease_ST,S_T inf_threshold,pompe / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,pompe / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,pompe / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,pompe / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,pompe / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),pompe / as_documented,t4_dose_total (0.417),,,t4_dose_total (0.484),,,"same dominant: True; Y_mean v2=62.3, v3=207.8; tmax=150.0; n_evals=16384"
+cross_disease_ST,S_T k_T4_entry,pompe / equal_width,0.015980020652939117,0.012591541988142477,0.01958188131297171,0.035440936520783325,0.030509427013213287,0.04074694125049969,
+cross_disease_ST,S_T t4_dose_total,pompe / equal_width,0.06189740237869365,0.05054971223393255,0.0741056172793846,0.10816357513791369,0.09373920263075758,0.12211486580793496,
+cross_disease_ST,S_T fus_entry_gain_scale,pompe / equal_width,3.314468598688308e-06,2.7174676718794484e-06,4.0196326560296626e-06,5.8626280300370025e-06,5.0059501138222375e-06,6.7123914894312205e-06,
+cross_disease_ST,S_T gm2_synth,pompe / equal_width,0.3359371022782479,0.2970742041127363,0.3792289285449307,0.16888330006469135,0.1459174327506181,0.19002272052953378,
+cross_disease_ST,S_T k_T4_payload,pompe / equal_width,0.18186258206835623,0.15526138947628246,0.21063596081261787,0.26305006480437193,0.2304297975281576,0.29597282209605175,
+cross_disease_ST,S_T km_brain,pompe / equal_width,0.10141997720937833,0.09050260409535996,0.11422884552765537,0.015824583713673367,0.013909415783418668,0.018052561368431412,
+cross_disease_ST,S_T vmax_brain,pompe / equal_width,0.39947344123567907,0.3487048952504066,0.44885861684861017,0.5505803522569404,0.48607281558531085,0.6226928595412975,
+cross_disease_ST,S_T k_T4_decay,pompe / equal_width,0.017522388726576608,0.015489190584034055,0.020077764435527057,0.01151434210578652,0.009991737929669314,0.01315523658829364,
+cross_disease_ST,S_T IC50,pompe / equal_width,0.0033077776387843505,0.0028489399518823785,0.0038215187702843804,0.0018839364525227568,0.001629541390012335,0.002144926764379061,
+cross_disease_ST,S_T inf_threshold,pompe / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,pompe / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,pompe / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,pompe / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,pompe / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),pompe / equal_width,vmax_brain (0.399),,,vmax_brain (0.551),,,"same dominant: True; Y_mean v2=51.6, v3=138.6; tmax=150.0; n_evals=16384"
+cross_disease_ST,S_T k_T4_entry,pompe / tier1_promotion,0.017496226873937967,0.013962974666274707,0.02142053012837466,0.024046946554879555,0.020571785249899284,0.027544904299871026,
+cross_disease_ST,S_T t4_dose_total,pompe / tier1_promotion,0.43151272659862977,0.3646938751270725,0.5060986856497613,0.5419333258123931,0.48538319366350313,0.6064505455514828,
+cross_disease_ST,S_T fus_entry_gain_scale,pompe / tier1_promotion,3.593808254055177e-06,2.8596845803987423e-06,4.4161627097040134e-06,3.800769378197445e-06,3.2627158626752626e-06,4.423351988758424e-06,
+cross_disease_ST,S_T gm2_synth,pompe / tier1_promotion,0.23086121411672345,0.19654723850860628,0.2703757129942445,0.10584657354931001,0.0934527493813581,0.11949868201975182,
+cross_disease_ST,S_T k_T4_payload,pompe / tier1_promotion,0.1737377686566869,0.14647246480575746,0.20713045197403288,0.15763564444735165,0.13906545208950627,0.17836123342377383,
+cross_disease_ST,S_T km_brain,pompe / tier1_promotion,0.0497003941992941,0.0424311491735968,0.05770143708229585,0.007196070928531978,0.006306298191691241,0.008191606018181256,
+cross_disease_ST,S_T vmax_brain,pompe / tier1_promotion,0.29957211035589515,0.25367388209025915,0.3513554758350342,0.2924011080773015,0.25734833820151143,0.3300738502381369,
+cross_disease_ST,S_T k_T4_decay,pompe / tier1_promotion,0.01200385388376656,0.010238614802695752,0.014090712975353229,0.006548863224182424,0.005687926504267489,0.0074645376197006764,
+cross_disease_ST,S_T IC50,pompe / tier1_promotion,0.0023554188184062314,0.0018988332204920805,0.002836188927137298,0.0011675527602525223,0.00101963033710574,0.0013411141687701064,
+cross_disease_ST,S_T inf_threshold,pompe / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,pompe / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,pompe / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,pompe / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,pompe / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),pompe / tier1_promotion,t4_dose_total (0.432),,,t4_dose_total (0.542),,,"same dominant: True; Y_mean v2=58.4, v3=184.1; tmax=150.0; n_evals=16384"
+cross_disease_ST,S_T k_T4_entry,krabbe_infantile / as_documented,0.03839744027548541,0.03177995907158078,0.046260811404002414,0.04312111877908421,0.03228007792686294,0.05548788542655461,
+cross_disease_ST,S_T t4_dose_total,krabbe_infantile / as_documented,0.058348742518099,0.04823737300939993,0.06979311872999022,0.06718909489429331,0.050818366975766145,0.0863227747847626,
+cross_disease_ST,S_T fus_entry_gain_scale,krabbe_infantile / as_documented,3.0493946865535894e-06,2.4231860441207887e-06,3.774986999787383e-06,3.4916664367588735e-06,2.3466594242517616e-06,5.157186403232463e-06,
+cross_disease_ST,S_T gm2_synth,krabbe_infantile / as_documented,0.21371361735992175,0.18943438399136542,0.24122105975431346,0.20516146611895864,0.18341829796090275,0.2290777826938366,
+cross_disease_ST,S_T k_T4_payload,krabbe_infantile / as_documented,0.09752663031129702,0.08576113263576249,0.11105486243094982,0.1008061648264915,0.08744397371503838,0.11506244826198778,
+cross_disease_ST,S_T km_brain,krabbe_infantile / as_documented,0.1853455256146845,0.16272315103548898,0.20933172283114115,0.18390325708028854,0.16323168887296777,0.20691197683078255,
+cross_disease_ST,S_T vmax_brain,krabbe_infantile / as_documented,0.20888317760496736,0.18560220203996963,0.23594670862673245,0.21542192138710806,0.19068370434962992,0.24396875335158655,
+cross_disease_ST,S_T k_T4_decay,krabbe_infantile / as_documented,0.2253834737849888,0.1981395579380964,0.25533484220726543,0.2248499537625587,0.19763660671175673,0.25339628543979914,
+cross_disease_ST,S_T IC50,krabbe_infantile / as_documented,0.003030594645745969,0.0026533130633999446,0.0034341179988518,0.0028883478232213555,0.0025451640686480837,0.0032898715636939754,
+cross_disease_ST,S_T inf_threshold,krabbe_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,krabbe_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,krabbe_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,krabbe_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,krabbe_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),krabbe_infantile / as_documented,k_T4_decay (0.225),,,k_T4_decay (0.225),,,"same dominant: True; Y_mean v2=3.8, v3=3.9; tmax=365.0; n_evals=16384"
+cross_disease_ST,S_T k_T4_entry,krabbe_infantile / equal_width,0.0014330014744910011,0.0012215692804994562,0.0016566442088825277,0.0015199149855188068,0.0012337829968484834,0.0018560816278338473,
+cross_disease_ST,S_T t4_dose_total,krabbe_infantile / equal_width,0.0016649441069086042,0.0013654853980177956,0.00200325145430955,0.0015494371532076,0.0012841006772390529,0.0018413761063225068,
+cross_disease_ST,S_T fus_entry_gain_scale,krabbe_infantile / equal_width,5.442557052210639e-07,4.559000813704656e-07,6.588236035666558e-07,5.547214092892732e-07,4.6595957772990504e-07,6.674603960652083e-07,
+cross_disease_ST,S_T gm2_synth,krabbe_infantile / equal_width,0.25111315754408803,0.22723998827072991,0.27732156619687875,0.2396520444946577,0.2167350482278253,0.2620374667367097,
+cross_disease_ST,S_T k_T4_payload,krabbe_infantile / equal_width,0.09397406645490254,0.08509101322467122,0.10444688845388847,0.09792356607961081,0.08748380983967403,0.10838688623274637,
+cross_disease_ST,S_T km_brain,krabbe_infantile / equal_width,0.20793230325128098,0.18888032926759976,0.2310661847729318,0.21228777237563634,0.18939496889885976,0.23479592894322115,
+cross_disease_ST,S_T vmax_brain,krabbe_infantile / equal_width,0.24296728833711276,0.21953635996451693,0.269575654748413,0.24365378385150907,0.2178652307373292,0.26933732449350056,
+cross_disease_ST,S_T k_T4_decay,krabbe_infantile / equal_width,0.24513805537175892,0.2226164514441394,0.27160684503954896,0.25118497265634937,0.22725398549866388,0.27604019954324605,
+cross_disease_ST,S_T IC50,krabbe_infantile / equal_width,0.0033987756017720056,0.0030098530329520177,0.003816053188559233,0.0033093483946302076,0.002970494237579059,0.003696846346772461,
+cross_disease_ST,S_T inf_threshold,krabbe_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,krabbe_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,krabbe_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,krabbe_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,krabbe_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),krabbe_infantile / equal_width,gm2_synth (0.251),,,k_T4_decay (0.251),,,"same dominant: False; Y_mean v2=3.6, v3=3.7; tmax=365.0; n_evals=16384"
+cross_disease_ST,S_T k_T4_entry,krabbe_infantile / tier1_promotion,0.0038322480537172914,0.003093869873457717,0.004815121762682542,0.003913640020446191,0.0031030869109603463,0.00490053053847779,
+cross_disease_ST,S_T t4_dose_total,krabbe_infantile / tier1_promotion,0.041066423220444806,0.034418772139116816,0.048824774666181625,0.04308746711596595,0.03679736926829439,0.05022043771222604,
+cross_disease_ST,S_T fus_entry_gain_scale,krabbe_infantile / tier1_promotion,1.9294040503829315e-06,1.5505364212034358e-06,2.3694612306115346e-06,1.8193429365831072e-06,1.476820266367136e-06,2.226475199644961e-06,
+cross_disease_ST,S_T gm2_synth,krabbe_infantile / tier1_promotion,0.23440233692318035,0.20905270905464107,0.2593391413137284,0.23838850133303405,0.2129421224077794,0.26430685750510985,
+cross_disease_ST,S_T k_T4_payload,krabbe_infantile / tier1_promotion,0.09566844011139468,0.08563656748505172,0.10628208553936941,0.09549728477640486,0.08527679818024121,0.10654877609882327,
+cross_disease_ST,S_T km_brain,krabbe_infantile / tier1_promotion,0.20047831621144876,0.17881260113878877,0.22247023100666774,0.20121082129551837,0.17966766650961097,0.22354322956447392,
+cross_disease_ST,S_T vmax_brain,krabbe_infantile / tier1_promotion,0.22664758505062577,0.2030573300604364,0.24969165378039967,0.2395230135262352,0.2148466264788206,0.2659659503729191,
+cross_disease_ST,S_T k_T4_decay,krabbe_infantile / tier1_promotion,0.23439530177527731,0.20927348438717572,0.26591552677808183,0.24081744277147885,0.21586269523978213,0.26799694744295344,
+cross_disease_ST,S_T IC50,krabbe_infantile / tier1_promotion,0.003265789518061373,0.002894806331634648,0.003697521843817275,0.003218358816223905,0.002900506701033127,0.003603721054264407,
+cross_disease_ST,S_T inf_threshold,krabbe_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,krabbe_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,krabbe_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,krabbe_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,krabbe_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),krabbe_infantile / tier1_promotion,gm2_synth (0.234),,,k_T4_decay (0.241),,,"same dominant: False; Y_mean v2=3.8, v3=3.8; tmax=365.0; n_evals=16384"
+cross_disease_ST,S_T k_T4_entry,gm1_infantile / as_documented,0.06267549226088652,0.05231291987826048,0.07599099401200382,0.06374613780944512,0.05239628406836203,0.07693785856210052,
+cross_disease_ST,S_T t4_dose_total,gm1_infantile / as_documented,0.10863359308020246,0.09295673460131001,0.12627844787433243,0.12149841586570849,0.10127904162763944,0.14237629567698956,
+cross_disease_ST,S_T fus_entry_gain_scale,gm1_infantile / as_documented,1.0998653691769174e-05,8.979589267089823e-06,1.326170402454937e-05,1.2107466527283577e-05,9.720690261918958e-06,1.4957199782213102e-05,
+cross_disease_ST,S_T gm2_synth,gm1_infantile / as_documented,0.23116691507599169,0.2046180873642142,0.2604652820259381,0.23803917997937968,0.2109374270448452,0.2649146486915143,
+cross_disease_ST,S_T k_T4_payload,gm1_infantile / as_documented,0.1008345354598681,0.08932814486086016,0.11422227811421813,0.10437285401193047,0.09283831308397006,0.11821358332323165,
+cross_disease_ST,S_T km_brain,gm1_infantile / as_documented,0.18697983520005507,0.16645108332007835,0.20945383010977697,0.19535279232196615,0.1762378402946225,0.21617430505968727,
+cross_disease_ST,S_T vmax_brain,gm1_infantile / as_documented,0.22418844349641973,0.19867933065198698,0.25196414206576967,0.23695497331092205,0.2132997621922675,0.2618857501559862,
+cross_disease_ST,S_T k_T4_decay,gm1_infantile / as_documented,0.11868616609004766,0.10581719271783221,0.13156632616101133,0.12338413091449045,0.10966448278472592,0.14016227110012083,
+cross_disease_ST,S_T IC50,gm1_infantile / as_documented,0.002121399158725999,0.0018679783215325273,0.002400819235803549,0.002235936074982998,0.0019498576402447556,0.0025077912233845024,
+cross_disease_ST,S_T inf_threshold,gm1_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,gm1_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,gm1_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,gm1_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,gm1_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),gm1_infantile / as_documented,gm2_synth (0.231),,,gm2_synth (0.238),,,"same dominant: True; Y_mean v2=4.9, v3=5.0; tmax=287.5; n_evals=16384"
+cross_disease_ST,S_T k_T4_entry,gm1_infantile / equal_width,0.0033109610784587194,0.0028638207347421265,0.0037842074087135547,0.0032283461083548676,0.0028310136859318997,0.003694121577604656,
+cross_disease_ST,S_T t4_dose_total,gm1_infantile / equal_width,0.006859543488002407,0.0060141034061763,0.007882560690459669,0.0071828002283835036,0.0061646158090005385,0.008329696152531341,
+cross_disease_ST,S_T fus_entry_gain_scale,gm1_infantile / equal_width,4.152118129847107e-06,3.550806108505874e-06,4.830042425208574e-06,4.327398611504429e-06,3.6334106790995582e-06,5.066473854821635e-06,
+cross_disease_ST,S_T gm2_synth,gm1_infantile / equal_width,0.2938039187091537,0.26619769630283907,0.3253374363281878,0.2667654929742389,0.2399005410022068,0.294897825902651,
+cross_disease_ST,S_T k_T4_payload,gm1_infantile / equal_width,0.10776915991955824,0.09617842187486365,0.12104265414518814,0.1069515643719671,0.09584355547600432,0.12009294558705559,
+cross_disease_ST,S_T km_brain,gm1_infantile / equal_width,0.22901963865637376,0.20491397337393852,0.25468062505159794,0.22334569653243957,0.20110113024741114,0.2475996907585623,
+cross_disease_ST,S_T vmax_brain,gm1_infantile / equal_width,0.27201217318918935,0.2456388246095573,0.3038361519224146,0.2689593777548867,0.2450025940369522,0.2966704975773889,
+cross_disease_ST,S_T k_T4_decay,gm1_infantile / equal_width,0.14004219295704629,0.1268836803834273,0.1549205233122209,0.13557343344886366,0.12204984304736691,0.15160175117936547,
+cross_disease_ST,S_T IC50,gm1_infantile / equal_width,0.002492279272478694,0.0022333937301504876,0.002778299602890158,0.002430072645890248,0.0021860196733503,0.0027352451743734314,
+cross_disease_ST,S_T inf_threshold,gm1_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,gm1_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,gm1_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,gm1_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,gm1_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),gm1_infantile / equal_width,gm2_synth (0.294),,,vmax_brain (0.269),,,"same dominant: False; Y_mean v2=4.6, v3=4.7; tmax=287.5; n_evals=16384"
+cross_disease_ST,S_T k_T4_entry,gm1_infantile / tier1_promotion,0.006051254553442144,0.005067879987173987,0.007272073729793856,0.0062433589812656886,0.005147679310974302,0.007255879837241789,
+cross_disease_ST,S_T t4_dose_total,gm1_infantile / tier1_promotion,0.0899857364270838,0.07826178095167109,0.10189700711417556,0.09350979129016533,0.08222465817053079,0.10648690310512521,
+cross_disease_ST,S_T fus_entry_gain_scale,gm1_infantile / tier1_promotion,8.041420880446837e-06,6.733065293399675e-06,9.472842557892139e-06,9.448675880459642e-06,7.319848801597227e-06,1.2147253463495852e-05,
+cross_disease_ST,S_T gm2_synth,gm1_infantile / tier1_promotion,0.25972567870965285,0.232322595497948,0.2876721111102938,0.2583526903292664,0.23046688552282818,0.2873277134078737,
+cross_disease_ST,S_T k_T4_payload,gm1_infantile / tier1_promotion,0.10441146165331683,0.09344403682683239,0.11594255429380525,0.10761707983951496,0.09528591675718318,0.12049889134410278,
+cross_disease_ST,S_T km_brain,gm1_infantile / tier1_promotion,0.20648465734598861,0.18517012411164363,0.22952552958621517,0.20748634183071818,0.18634658959979536,0.23039380203918658,
+cross_disease_ST,S_T vmax_brain,gm1_infantile / tier1_promotion,0.2498716053236381,0.2239069682646522,0.27724061300861547,0.2530985775184867,0.22646948900614053,0.2808025850527456,
+cross_disease_ST,S_T k_T4_decay,gm1_infantile / tier1_promotion,0.12934102802362257,0.11579511312624462,0.14368520607026625,0.1294756096392575,0.11628898367468037,0.14477827934803825,
+cross_disease_ST,S_T IC50,gm1_infantile / tier1_promotion,0.002173754341556717,0.0019351553390127623,0.002438937750807458,0.0022567948662165567,0.0019742730402061257,0.002550161293083226,
+cross_disease_ST,S_T inf_threshold,gm1_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,gm1_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,gm1_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,gm1_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,gm1_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),gm1_infantile / tier1_promotion,gm2_synth (0.260),,,gm2_synth (0.258),,,"same dominant: True; Y_mean v2=4.8, v3=4.9; tmax=287.5; n_evals=16384"
+cross_disease_ST,S_T k_T4_entry,mps1_hurler / as_documented,0.00864877822595271,0.005569485083818252,0.012598517864369144,0.013330763696267208,0.00916455128039249,0.01900872979871049,
+cross_disease_ST,S_T t4_dose_total,mps1_hurler / as_documented,0.060156236506044805,0.0436834384994352,0.07989155140802472,0.08222090370014583,0.06198990072712383,0.10778942178919321,
+cross_disease_ST,S_T fus_entry_gain_scale,mps1_hurler / as_documented,1.1871279577428124e-06,7.861567921661551e-07,1.652888758950702e-06,1.9810763079264013e-06,1.4445032762059246e-06,2.691627264913413e-06,
+cross_disease_ST,S_T gm2_synth,mps1_hurler / as_documented,0.31286374355808666,0.24012473261911196,0.3896725870552174,0.1484642647236572,0.1180462346154215,0.18210607687664432,
+cross_disease_ST,S_T k_T4_payload,mps1_hurler / as_documented,0.007841377971353484,0.005760712862773778,0.010357148713237228,0.009916714249638787,0.007754147892622637,0.013024784230513625,
+cross_disease_ST,S_T km_brain,mps1_hurler / as_documented,0.008973536929930878,0.006510311902600315,0.011913060419729457,0.007718872449771037,0.005923078179616203,0.009998248484267544,
+cross_disease_ST,S_T vmax_brain,mps1_hurler / as_documented,0.015372033431972543,0.011386578861210863,0.02034167655517382,0.020362758366673495,0.015486380948322005,0.026332281963973362,
+cross_disease_ST,S_T k_T4_decay,mps1_hurler / as_documented,0.597201631863995,0.47840767851525867,0.7279011106561901,0.7495733670345082,0.6044920170047704,0.9148119600553002,
+cross_disease_ST,S_T IC50,mps1_hurler / as_documented,0.0025420427185433234,0.0019472314426216286,0.003270915974929382,0.0008505601082538718,0.00064561117397029,0.0011027127617491443,
+cross_disease_ST,S_T inf_threshold,mps1_hurler / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,mps1_hurler / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,mps1_hurler / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,mps1_hurler / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,mps1_hurler / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),mps1_hurler / as_documented,k_T4_decay (0.597),,,k_T4_decay (0.750),,,"same dominant: True; Y_mean v2=36.3, v3=144.0; tmax=1642.5; n_evals=2560"
+cross_disease_ST,S_T k_T4_entry,mps1_hurler / equal_width,0.0018254002510543685,0.0013454852705594648,0.0024953685148439526,0.002400954398881191,0.0018435321943014759,0.0030518913999647043,
+cross_disease_ST,S_T t4_dose_total,mps1_hurler / equal_width,0.012674067333965387,0.009449422681398478,0.016604399542457564,0.0154357468071194,0.011803456314805824,0.019605142403476078,
+cross_disease_ST,S_T fus_entry_gain_scale,mps1_hurler / equal_width,1.4761822317042816e-06,1.0772560699081985e-06,2.0187757032368305e-06,1.9654956408425787e-06,1.4603486994848562e-06,2.4871913122764448e-06,
+cross_disease_ST,S_T gm2_synth,mps1_hurler / equal_width,0.31855868224976436,0.24377404503213498,0.4038786840531563,0.15208563113871104,0.11385945808298613,0.19657240028894746,
+cross_disease_ST,S_T k_T4_payload,mps1_hurler / equal_width,0.0072965175571523795,0.005264913925017606,0.009866682598043281,0.009841543894279417,0.007536363534315078,0.012530650664555259,
+cross_disease_ST,S_T km_brain,mps1_hurler / equal_width,0.009495391313801492,0.007205204530218564,0.012656072261430198,0.008052494608382506,0.0063291852602623605,0.010151833241655485,
+cross_disease_ST,S_T vmax_brain,mps1_hurler / equal_width,0.02214951494260514,0.0168913416700924,0.028869015060499367,0.028773100630179457,0.02311688600914444,0.03540541207003727,
+cross_disease_ST,S_T k_T4_decay,mps1_hurler / equal_width,0.6226194659847518,0.505823232697923,0.760069276905744,0.8031570739956487,0.644721457394525,0.9638198020542224,
+cross_disease_ST,S_T IC50,mps1_hurler / equal_width,0.002506712554066541,0.0019107818838951355,0.0032239453227361314,0.0009500303299676572,0.0007000379707131796,0.0012459758178428196,
+cross_disease_ST,S_T inf_threshold,mps1_hurler / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,mps1_hurler / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,mps1_hurler / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,mps1_hurler / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,mps1_hurler / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),mps1_hurler / equal_width,k_T4_decay (0.623),,,k_T4_decay (0.803),,,"same dominant: True; Y_mean v2=36.3, v3=143.4; tmax=1642.5; n_evals=2560"
+cross_disease_ST,S_T k_T4_entry,mps1_hurler / tier1_promotion,0.0015965841076517532,0.0011474112749622295,0.002124600137139342,0.0018928013537525196,0.0013887864773927307,0.0025324234999529733,
+cross_disease_ST,S_T t4_dose_total,mps1_hurler / tier1_promotion,0.06798453000119158,0.05149362503965948,0.08919188537498603,0.08624664115013558,0.0646143102843574,0.11392040053383251,
+cross_disease_ST,S_T fus_entry_gain_scale,mps1_hurler / tier1_promotion,1.16289994246511e-06,7.827667994856263e-07,1.675208794318872e-06,2.2374368228679787e-06,1.5507770931029044e-06,3.1411580801323227e-06,
+cross_disease_ST,S_T gm2_synth,mps1_hurler / tier1_promotion,0.32494373869227533,0.2557159344840038,0.40195735849663705,0.12793500931344798,0.09440232462897336,0.17112082905559223,
+cross_disease_ST,S_T k_T4_payload,mps1_hurler / tier1_promotion,0.007111299878233986,0.005181705976648692,0.009321849507064108,0.008695863078664223,0.006636318336351479,0.011261367257884647,
+cross_disease_ST,S_T km_brain,mps1_hurler / tier1_promotion,0.00913090765334048,0.006788034374684519,0.011960918742955101,0.0074990870086632175,0.005718679135562228,0.009811933176876907,
+cross_disease_ST,S_T vmax_brain,mps1_hurler / tier1_promotion,0.015082152170831161,0.011248287566911291,0.019796904217283848,0.019293295251886042,0.014788983326065938,0.02466794772466932,
+cross_disease_ST,S_T k_T4_decay,mps1_hurler / tier1_promotion,0.5973993848694853,0.4665611662405701,0.7403022365126204,0.7054472786148773,0.5781066191144479,0.8561711213021124,
+cross_disease_ST,S_T IC50,mps1_hurler / tier1_promotion,0.002290810496455835,0.0017726822684476441,0.0029639779662350343,0.0007898761547301659,0.000586955443671273,0.001030647600617874,
+cross_disease_ST,S_T inf_threshold,mps1_hurler / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,mps1_hurler / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,mps1_hurler / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,mps1_hurler / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,mps1_hurler / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),mps1_hurler / tier1_promotion,k_T4_decay (0.597),,,k_T4_decay (0.705),,,"same dominant: True; Y_mean v2=36.4, v3=143.6; tmax=1642.5; n_evals=2560"
+cross_disease_ST,S_T k_T4_entry,mld_late_infantile / as_documented,0.023163039240254136,0.017764636041639654,0.029713354767776846,0.026517305443545625,0.019481877775041817,0.03457817218414831,
+cross_disease_ST,S_T t4_dose_total,mld_late_infantile / as_documented,0.129781010821794,0.10573383557913967,0.15816469482030704,0.134530181891305,0.10898455617195303,0.16689518943218634,
+cross_disease_ST,S_T fus_entry_gain_scale,mld_late_infantile / as_documented,2.9330890272077565e-06,2.292303346868257e-06,3.6404722518482048e-06,3.674171165739474e-06,2.7249844264683213e-06,4.787563422219169e-06,
+cross_disease_ST,S_T gm2_synth,mld_late_infantile / as_documented,0.16787804491499753,0.13154128623141748,0.20640682316303408,0.14565544304208652,0.11395689315442298,0.18379828011254304,
+cross_disease_ST,S_T k_T4_payload,mld_late_infantile / as_documented,0.024326901783567688,0.020039083450814184,0.029632995348338503,0.028297610299036328,0.022798694285967258,0.03450872363061833,
+cross_disease_ST,S_T km_brain,mld_late_infantile / as_documented,0.03256214000145901,0.026613352831704407,0.03950915771929804,0.031986732251102955,0.025977582854924037,0.03948534567763752,
+cross_disease_ST,S_T vmax_brain,mld_late_infantile / as_documented,0.0603312498474673,0.0496856049006674,0.07230043160871176,0.06701492615507593,0.05261237412207759,0.08262852413325662,
+cross_disease_ST,S_T k_T4_decay,mld_late_infantile / as_documented,0.5972964128320286,0.4997878473317302,0.7074866003717535,0.6133349741619148,0.511503524820045,0.7279545768440302,
+cross_disease_ST,S_T IC50,mld_late_infantile / as_documented,0.0012347133430729341,0.0009726997844926454,0.001543493731047614,0.0008902064489710522,0.0006966786987838906,0.0011323859185121035,
+cross_disease_ST,S_T inf_threshold,mld_late_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,mld_late_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,mld_late_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,mld_late_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,mld_late_infantile / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),mld_late_infantile / as_documented,k_T4_decay (0.597),,,k_T4_decay (0.613),,,"same dominant: True; Y_mean v2=30.1, v3=47.1; tmax=912.5; n_evals=4096"
+cross_disease_ST,S_T k_T4_entry,mld_late_infantile / equal_width,0.00407556050164321,0.003315699867937855,0.005111039744098579,0.004344948447267363,0.003503340953185595,0.005272107518482396,
+cross_disease_ST,S_T t4_dose_total,mld_late_infantile / equal_width,0.03299470318463942,0.02642532914561021,0.040880704221591534,0.0336480108847961,0.027793514751577385,0.039957426946963755,
+cross_disease_ST,S_T fus_entry_gain_scale,mld_late_infantile / equal_width,3.4164420771409404e-06,2.762051802721658e-06,4.205194296950212e-06,3.819812951762097e-06,3.0605134695692902e-06,4.752061402163554e-06,
+cross_disease_ST,S_T gm2_synth,mld_late_infantile / equal_width,0.18243879208263106,0.14598453132774453,0.2226901991870297,0.13711967510754836,0.11107328531993556,0.16818229998222844,
+cross_disease_ST,S_T k_T4_payload,mld_late_infantile / equal_width,0.02636256459862307,0.021381963738517386,0.03216502606713111,0.030911116301251807,0.02456951210316547,0.03761735766860993,
+cross_disease_ST,S_T km_brain,mld_late_infantile / equal_width,0.037083273609358994,0.030843043245924184,0.04363598315603742,0.03667524508630135,0.029612437598165595,0.04489366132115162,
+cross_disease_ST,S_T vmax_brain,mld_late_infantile / equal_width,0.06721746018941087,0.05505332243687034,0.08135073078199073,0.07802403932432554,0.06290879166479055,0.09668443414630748,
+cross_disease_ST,S_T k_T4_decay,mld_late_infantile / equal_width,0.6838956249760444,0.5658425145535698,0.8043163097187626,0.7040872974601917,0.591770942082095,0.8325008591460019,
+cross_disease_ST,S_T IC50,mld_late_infantile / equal_width,0.0014499988062106047,0.0011339847773044383,0.0018266224637757196,0.0011156898657818399,0.0008874366701960509,0.0013973191973264368,
+cross_disease_ST,S_T inf_threshold,mld_late_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,mld_late_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,mld_late_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,mld_late_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,mld_late_infantile / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),mld_late_infantile / equal_width,k_T4_decay (0.684),,,k_T4_decay (0.704),,,"same dominant: True; Y_mean v2=29.8, v3=46.2; tmax=912.5; n_evals=4096"
+cross_disease_ST,S_T k_T4_entry,mld_late_infantile / tier1_promotion,0.003916267565315552,0.0030405600998466447,0.0050173098142621535,0.004512681615416562,0.0034586373708245625,0.005914352824280236,
+cross_disease_ST,S_T t4_dose_total,mld_late_infantile / tier1_promotion,0.13852977877583358,0.11559869397189176,0.1685396325018179,0.14446186260164348,0.11873616431130125,0.17582088174186708,
+cross_disease_ST,S_T fus_entry_gain_scale,mld_late_infantile / tier1_promotion,2.3982341101413317e-06,1.9366129210142987e-06,2.9432375050089117e-06,3.7929282868669857e-06,2.998484529004705e-06,4.899580218802799e-06,
+cross_disease_ST,S_T gm2_synth,mld_late_infantile / tier1_promotion,0.15424279756147355,0.1287546720026115,0.18731337595804054,0.13738196483910947,0.1050248177282014,0.17762537524099317,
+cross_disease_ST,S_T k_T4_payload,mld_late_infantile / tier1_promotion,0.02292095083414809,0.01870062501095868,0.028306243676080405,0.027139899123696767,0.02180617208181525,0.033459084044681654,
+cross_disease_ST,S_T km_brain,mld_late_infantile / tier1_promotion,0.03272774600870307,0.02700384942821361,0.03937066807862173,0.03088811659099144,0.02512479661987225,0.037664607267968504,
+cross_disease_ST,S_T vmax_brain,mld_late_infantile / tier1_promotion,0.05823396127913311,0.04803623171615416,0.07183574775310694,0.06481737771985184,0.05251621128603529,0.07904127351376285,
+cross_disease_ST,S_T k_T4_decay,mld_late_infantile / tier1_promotion,0.5838605373224779,0.48989931311117624,0.6853254341517,0.6261487125318684,0.5176443208329301,0.7524278784994229,
+cross_disease_ST,S_T IC50,mld_late_infantile / tier1_promotion,0.001376814704374534,0.0010792551807804365,0.0016799148764691228,0.000864658700889165,0.000677471516472362,0.0011066043503497088,
+cross_disease_ST,S_T inf_threshold,mld_late_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,mld_late_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,mld_late_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,mld_late_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,mld_late_infantile / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),mld_late_infantile / tier1_promotion,k_T4_decay (0.584),,,k_T4_decay (0.626),,,"same dominant: True; Y_mean v2=30.2, v3=47.3; tmax=912.5; n_evals=4096"
+cross_disease_ST,S_T k_T4_entry,cln2 / as_documented,0.008999142845856461,0.007272958790724098,0.010972895608329545,0.012560051981170455,0.010403116373526339,0.014976169462521238,
+cross_disease_ST,S_T t4_dose_total,cln2 / as_documented,0.06040063839458259,0.051056164083991634,0.07122618497901152,0.07750619501771135,0.06688969724470907,0.08925118268583289,
+cross_disease_ST,S_T fus_entry_gain_scale,cln2 / as_documented,1.110102591329409e-06,8.949139121059771e-07,1.3415831051951318e-06,1.6053820250452756e-06,1.3300172204623053e-06,1.920640526068428e-06,
+cross_disease_ST,S_T gm2_synth,cln2 / as_documented,0.3351483877126248,0.2939098675333005,0.3805552440953253,0.14487276443965627,0.12472442392760029,0.1654007948031216,
+cross_disease_ST,S_T k_T4_payload,cln2 / as_documented,0.0074996232181350755,0.006372073024815619,0.008876612428413639,0.009331327223523837,0.008103307634669996,0.0107609834969254,
+cross_disease_ST,S_T km_brain,cln2 / as_documented,0.009345166079574162,0.0078622023266968,0.011025303059601093,0.007655793818896201,0.006556122859982171,0.008852061223401604,
+cross_disease_ST,S_T vmax_brain,cln2 / as_documented,0.018904823645240147,0.015886681845507837,0.022206660226252187,0.024770288464704533,0.021369617885914544,0.02887966876640073,
+cross_disease_ST,S_T k_T4_decay,cln2 / as_documented,0.5984113154216785,0.5331027673833372,0.6770538864349399,0.7452049755540493,0.6679573961312684,0.8290317313378371,
+cross_disease_ST,S_T IC50,cln2 / as_documented,0.004237557677660891,0.0036266117483207097,0.004905323269477008,0.001653912049399664,0.0014095902105459612,0.0019357372648060736,
+cross_disease_ST,S_T inf_threshold,cln2 / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,cln2 / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,cln2 / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,cln2 / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,cln2 / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),cln2 / as_documented,k_T4_decay (0.598),,,k_T4_decay (0.745),,,"same dominant: True; Y_mean v2=27.3, v3=107.9; tmax=1650.0; n_evals=8192"
+cross_disease_ST,S_T k_T4_entry,cln2 / equal_width,0.0018288586082977306,0.0015110227019138481,0.00217061219826502,0.0022034037624596822,0.00191844897869733,0.0025479565388025547,
+cross_disease_ST,S_T t4_dose_total,cln2 / equal_width,0.013427025657519479,0.011457071063493184,0.015518824492115106,0.017398585747173838,0.015036572514047084,0.01998180731535602,
+cross_disease_ST,S_T fus_entry_gain_scale,cln2 / equal_width,1.4507942696040563e-06,1.1823865202593286e-06,1.7349222540086e-06,1.8530588959237137e-06,1.5841451155473108e-06,2.148015044631495e-06,
+cross_disease_ST,S_T gm2_synth,cln2 / equal_width,0.33241344313304905,0.29158118022098606,0.3746852274805099,0.1590555357635278,0.1337535334719713,0.18451708342125914,
+cross_disease_ST,S_T k_T4_payload,cln2 / equal_width,0.006819603448189482,0.005860584035886742,0.00796298299534359,0.009460114736137299,0.008176216242448395,0.010812274495682124,
+cross_disease_ST,S_T km_brain,cln2 / equal_width,0.009845699825509221,0.008179534203893514,0.011664605796717409,0.008139731916413255,0.007124898958220608,0.009343145491986837,
+cross_disease_ST,S_T vmax_brain,cln2 / equal_width,0.019565585711696646,0.016659477674163835,0.022602253186856554,0.025951053854608143,0.022291230927462012,0.0296579791469765,
+cross_disease_ST,S_T k_T4_decay,cln2 / equal_width,0.6200392338962893,0.5501723156318928,0.6959789827501931,0.7998098412096831,0.7144500376916323,0.8803486218789063,
+cross_disease_ST,S_T IC50,cln2 / equal_width,0.004380593562409558,0.0037644248192053244,0.005017313533268781,0.0016962966060206268,0.0014612835542588355,0.0019473660004663829,
+cross_disease_ST,S_T inf_threshold,cln2 / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,cln2 / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,cln2 / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,cln2 / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,cln2 / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),cln2 / equal_width,k_T4_decay (0.620),,,k_T4_decay (0.800),,,"same dominant: True; Y_mean v2=27.4, v3=107.6; tmax=1650.0; n_evals=8192"
+cross_disease_ST,S_T k_T4_entry,cln2 / tier1_promotion,0.0014704855961760765,0.0011751853683687125,0.0018102930219594062,0.0021253305596832597,0.0017736482010601072,0.002528388548270285,
+cross_disease_ST,S_T t4_dose_total,cln2 / tier1_promotion,0.0646693157080544,0.05472069534931078,0.07537634863982072,0.08304903792671146,0.07186420303366685,0.09436305355830388,
+cross_disease_ST,S_T fus_entry_gain_scale,cln2 / tier1_promotion,1.2517745351018465e-06,9.964913247495411e-07,1.5363408615054401e-06,1.7572923120702406e-06,1.4700217839058162e-06,2.0861386951398245e-06,
+cross_disease_ST,S_T gm2_synth,cln2 / tier1_promotion,0.32854898255988446,0.2899295668437787,0.3752608311653609,0.1461192752373624,0.12850233374381279,0.16674268846627602,
+cross_disease_ST,S_T k_T4_payload,cln2 / tier1_promotion,0.007113205421104671,0.005945826741645149,0.008325042227340094,0.009526838392655309,0.008261049739007565,0.011122713451036112,
+cross_disease_ST,S_T km_brain,cln2 / tier1_promotion,0.00922797113597826,0.007848739862269676,0.010808559800541337,0.0076895149056860545,0.006673855825750198,0.008838085557685204,
+cross_disease_ST,S_T vmax_brain,cln2 / tier1_promotion,0.01601601328912713,0.013728420505500053,0.018608992504015657,0.025140083079831826,0.021903131094594526,0.028921026109064257,
+cross_disease_ST,S_T k_T4_decay,cln2 / tier1_promotion,0.5922967311082077,0.524468811123642,0.6617605614830063,0.7533676496168747,0.68278595107231,0.8327269272693502,
+cross_disease_ST,S_T IC50,cln2 / tier1_promotion,0.004210502587215955,0.003669381928529844,0.004820734297453465,0.0016360399908827855,0.0013981102064792787,0.0019157425910568864,
+cross_disease_ST,S_T inf_threshold,cln2 / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,cln2 / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,cln2 / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,cln2 / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,cln2 / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),cln2 / tier1_promotion,k_T4_decay (0.592),,,k_T4_decay (0.753),,,"same dominant: True; Y_mean v2=27.4, v3=108.3; tmax=1650.0; n_evals=8192"
+cross_disease_ST,S_T k_T4_entry,niemann_pick_c / as_documented,0.00039156376113428466,0.00022841180880634883,0.0005806462607831727,0.008835512112331228,0.0060379386587416164,0.012239282391161461,
+cross_disease_ST,S_T t4_dose_total,niemann_pick_c / as_documented,0.004213678406147003,0.002092170454386852,0.006876339781451884,0.05372097058708414,0.03992010190287166,0.07161762736367924,
+cross_disease_ST,S_T fus_entry_gain_scale,niemann_pick_c / as_documented,4.751477064350719e-08,2.3495764782332714e-08,7.731873660702168e-08,1.1209950577374456e-06,7.342525008586798e-07,1.631134650745825e-06,
+cross_disease_ST,S_T gm2_synth,niemann_pick_c / as_documented,0.9585681423295639,0.8399074520321624,1.0883417121571628,0.3236792522721154,0.24530580292140713,0.41812763649091284,
+cross_disease_ST,S_T k_T4_payload,niemann_pick_c / as_documented,0.0005181348894034998,0.0002343259313651177,0.0009651902894458885,0.006587475046277188,0.005043711853390176,0.008324908401756002,
+cross_disease_ST,S_T km_brain,niemann_pick_c / as_documented,0.0005165698492938815,0.0002451446144019424,0.0008901513132474188,0.005732428954871534,0.004116675671027957,0.007510936719416288,
+cross_disease_ST,S_T vmax_brain,niemann_pick_c / as_documented,0.001562245916054059,0.0006860372625133324,0.0026291766591943675,0.01621411116619989,0.012388202099419886,0.02153804842326016,
+cross_disease_ST,S_T k_T4_decay,niemann_pick_c / as_documented,0.03012012991897078,0.02174256303956803,0.040805958276768965,0.5996024348787873,0.4851527335604374,0.7577932028033272,
+cross_disease_ST,S_T IC50,niemann_pick_c / as_documented,0.011525281756981805,0.008852938971469253,0.014159186822351748,0.0039517776847210985,0.0029611352528485643,0.005297541425941195,
+cross_disease_ST,S_T inf_threshold,niemann_pick_c / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,niemann_pick_c / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,niemann_pick_c / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,niemann_pick_c / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,niemann_pick_c / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),niemann_pick_c / as_documented,gm2_synth (0.959),,,k_T4_decay (0.600),,,"same dominant: False; Y_mean v2=44.0, v3=428.5; tmax=2190.0; n_evals=2048"
+cross_disease_ST,S_T k_T4_entry,niemann_pick_c / equal_width,8.03336528952355e-05,4.991542937451071e-05,0.00011731424741294789,0.0015218881926085067,0.0011239433922339492,0.002093391803825158,
+cross_disease_ST,S_T t4_dose_total,niemann_pick_c / equal_width,0.0007318724313070281,0.0004144311076045351,0.0011615610160761187,0.012765293508294898,0.009554195469508642,0.016409396863207616,
+cross_disease_ST,S_T fus_entry_gain_scale,niemann_pick_c / equal_width,1.1098087096552065e-07,4.347062304878961e-08,2.1663940826730577e-07,1.1289920453029157e-06,8.530127277388875e-07,1.4825665200821062e-06,
+cross_disease_ST,S_T gm2_synth,niemann_pick_c / equal_width,0.9506433258560013,0.7886215945247813,1.1198581785738069,0.33300210282760656,0.2555638446877588,0.426432092415,
+cross_disease_ST,S_T k_T4_payload,niemann_pick_c / equal_width,0.00029921247600716634,0.00018419549239301287,0.0004449141339883315,0.006050805676158119,0.004585382645713197,0.007811603167092673,
+cross_disease_ST,S_T km_brain,niemann_pick_c / equal_width,0.00046562596499780215,0.00025307042572013144,0.0007638625655878044,0.005562015965808779,0.004174457677839728,0.007397645182681709,
+cross_disease_ST,S_T vmax_brain,niemann_pick_c / equal_width,0.0009250286947189015,0.0004892690473294838,0.001472726952655934,0.01660556710516575,0.012273582335258642,0.02182113983698274,
+cross_disease_ST,S_T k_T4_decay,niemann_pick_c / equal_width,0.02754027003676224,0.019150023933265252,0.03712321091767542,0.6315829116653342,0.49698535568170543,0.7949840019432053,
+cross_disease_ST,S_T IC50,niemann_pick_c / equal_width,0.011431704651074747,0.00863088448088562,0.01458142211609802,0.003994099484257119,0.0029317129245069783,0.005289964368682974,
+cross_disease_ST,S_T inf_threshold,niemann_pick_c / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,niemann_pick_c / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,niemann_pick_c / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,niemann_pick_c / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,niemann_pick_c / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),niemann_pick_c / equal_width,gm2_synth (0.951),,,k_T4_decay (0.632),,,"same dominant: False; Y_mean v2=44.1, v3=427.8; tmax=2190.0; n_evals=2048"
+cross_disease_ST,S_T k_T4_entry,niemann_pick_c / tier1_promotion,7.105561959899347e-05,3.238346864302937e-05,0.00011929601181869886,0.0013290036598463352,0.0009259418184195115,0.0018802598108539174,
+cross_disease_ST,S_T t4_dose_total,niemann_pick_c / tier1_promotion,0.003993155192795978,0.002297057420697675,0.006399517800167963,0.0559026573766071,0.043096208150055104,0.0733971916972016,
+cross_disease_ST,S_T fus_entry_gain_scale,niemann_pick_c / tier1_promotion,4.6532735935949445e-08,3.0379943854291037e-08,6.823325602924409e-08,8.444443538077192e-07,6.169700381450792e-07,1.1491442152083092e-06,
+cross_disease_ST,S_T gm2_synth,niemann_pick_c / tier1_promotion,0.9562752190373156,0.7868407007429695,1.1259554543009693,0.3078179351608427,0.2375930755082902,0.38535204112511895,
+cross_disease_ST,S_T k_T4_payload,niemann_pick_c / tier1_promotion,0.0004153152698473114,0.00022023895254579025,0.0006851607427435173,0.006659577369375374,0.004926808491257214,0.008795849432716283,
+cross_disease_ST,S_T km_brain,niemann_pick_c / tier1_promotion,0.0005845385380124637,0.0002988310414661928,0.0010037790176576646,0.005691285508737366,0.0040932227998813605,0.007888985190952928,
+cross_disease_ST,S_T vmax_brain,niemann_pick_c / tier1_promotion,0.000802214456094102,0.0005376794044575315,0.0011534873995062663,0.016067908543894335,0.012092063392430775,0.020997858075086882,
+cross_disease_ST,S_T k_T4_decay,niemann_pick_c / tier1_promotion,0.03395298637825328,0.023586665808430576,0.04700308648780542,0.6015577820111864,0.4704331444544988,0.7404820908901317,
+cross_disease_ST,S_T IC50,niemann_pick_c / tier1_promotion,0.011828575504810267,0.009015888514635029,0.015269738930160391,0.004083820005829256,0.0031174249629370102,0.005269439508386419,
+cross_disease_ST,S_T inf_threshold,niemann_pick_c / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,niemann_pick_c / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,niemann_pick_c / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,niemann_pick_c / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,niemann_pick_c / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),niemann_pick_c / tier1_promotion,gm2_synth (0.956),,,k_T4_decay (0.602),,,"same dominant: False; Y_mean v2=44.0, v3=429.0; tmax=2190.0; n_evals=2048"
+cross_disease_ST,S_T k_T4_entry,fabry / as_documented,3.048727634448188e-08,2.4250704894839372e-08,3.805692782110318e-08,2.761503161845516e-07,2.2549035702997736e-07,3.330001837523612e-07,
+cross_disease_ST,S_T t4_dose_total,fabry / as_documented,5.507879727373426e-23,1.856258468299266e-23,1.1970428631011552e-22,1.5160506277970417e-12,1.259164816821884e-12,1.8026501525542825e-12,
+cross_disease_ST,S_T fus_entry_gain_scale,fabry / as_documented,9.546415483027895e-28,3.425284956687592e-28,1.8447225482669284e-27,3.0040676376274197e-17,2.3933862334082213e-17,3.73864458367219e-17,
+cross_disease_ST,S_T gm2_synth,fabry / as_documented,0.9907821870570641,0.8770298325896215,1.1104001197242415,0.9852537943630025,0.8628756324831247,1.1094662641395578,
+cross_disease_ST,S_T k_T4_payload,fabry / as_documented,1.5610916234440942e-08,1.2352892316006324e-08,1.936507406476824e-08,1.8512431806307465e-07,1.5139590799074818e-07,2.2310025690515082e-07,
+cross_disease_ST,S_T km_brain,fabry / as_documented,1.3278380621513147e-08,1.0578526411012377e-08,1.6402539917684574e-08,9.654950597455027e-08,7.978058125523388e-08,1.1624926284364175e-07,
+cross_disease_ST,S_T vmax_brain,fabry / as_documented,1.5220482679439916e-08,1.2161448759376088e-08,1.8517046530480828e-08,1.829178261699699e-07,1.5153124698890345e-07,2.2102015974419007e-07,
+cross_disease_ST,S_T k_T4_decay,fabry / as_documented,6.720568319945993e-09,5.387013606553072e-09,8.317668290980936e-09,8.270753147025409e-08,6.773676291729345e-08,1.0019205684479234e-07,
+cross_disease_ST,S_T IC50,fabry / as_documented,0.008929103477552613,0.007438756604430742,0.010754146693702742,0.007164655047409012,0.005939662188669606,0.008591662698117725,
+cross_disease_ST,S_T inf_threshold,fabry / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,fabry / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,fabry / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,fabry / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,fabry / as_documented,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),fabry / as_documented,gm2_synth (0.991),,,gm2_synth (0.985),,,"same dominant: True; Y_mean v2=9.0, v3=42.3; tmax=8212.5; n_evals=4096"
+cross_disease_ST,S_T k_T4_entry,fabry / equal_width,4.911698731887793e-09,3.853947107169312e-09,6.139141558278045e-09,4.7600729282204425e-08,3.8916681827591064e-08,5.826760565711813e-08,
+cross_disease_ST,S_T t4_dose_total,fabry / equal_width,1.1469278693263801e-23,6.052668459574147e-24,1.8230378816394644e-23,3.079972303513577e-13,2.594095834402721e-13,3.6525594180812337e-13,
+cross_disease_ST,S_T fus_entry_gain_scale,fabry / equal_width,1.607881055838609e-27,6.279668995347148e-28,3.0026510493603144e-27,3.069348953993512e-17,2.555441113705912e-17,3.6680003878296164e-17,
+cross_disease_ST,S_T gm2_synth,fabry / equal_width,0.9911831516588617,0.8699121371138921,1.1092932120229353,0.985448944481723,0.8517778455333498,1.115555333020064,
+cross_disease_ST,S_T k_T4_payload,fabry / equal_width,1.581673273863191e-08,1.2679780208852766e-08,1.9118355671909438e-08,1.8714911059349003e-07,1.5248709925074586e-07,2.2462108929674157e-07,
+cross_disease_ST,S_T km_brain,fabry / equal_width,1.2751012263229906e-08,1.053786137846746e-08,1.527711704156757e-08,9.766113091322926e-08,7.950869136776975e-08,1.1771079185719948e-07,
+cross_disease_ST,S_T vmax_brain,fabry / equal_width,1.5694193175117408e-08,1.3103659749905936e-08,1.8918205404388415e-08,1.8822589109540445e-07,1.5196634096260836e-07,2.2452487719473037e-07,
+cross_disease_ST,S_T k_T4_decay,fabry / equal_width,6.601000686010943e-09,5.328543889476457e-09,8.09935671337553e-09,8.663032489160782e-08,6.985189342533497e-08,1.0483035929483601e-07,
+cross_disease_ST,S_T IC50,fabry / equal_width,0.009168175913277798,0.007541981063382556,0.01112915675854453,0.007233457930049241,0.0060835062356550855,0.008536408838955147,
+cross_disease_ST,S_T inf_threshold,fabry / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,fabry / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,fabry / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,fabry / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,fabry / equal_width,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),fabry / equal_width,gm2_synth (0.991),,,gm2_synth (0.985),,,"same dominant: True; Y_mean v2=9.0, v3=42.3; tmax=8212.5; n_evals=4096"
+cross_disease_ST,S_T k_T4_entry,fabry / tier1_promotion,4.879314141078941e-09,4.026907669726469e-09,5.90466415482945e-09,4.7842421672363574e-08,3.865299939879098e-08,5.880617934623219e-08,
+cross_disease_ST,S_T t4_dose_total,fabry / tier1_promotion,8.52316651211336e-23,3.455291741255296e-23,1.4541595654868873e-22,1.6985989892083665e-12,1.4022128822691756e-12,2.0302382760886935e-12,
+cross_disease_ST,S_T fus_entry_gain_scale,fabry / tier1_promotion,1.095800790860454e-27,4.354190374606825e-28,1.9071622512854024e-27,4.296850166059001e-17,3.3237890977674365e-17,5.363706987206993e-17,
+cross_disease_ST,S_T gm2_synth,fabry / tier1_promotion,0.9907422272670842,0.8598608854985835,1.1169242586996244,0.9934542430238729,0.8774233398194503,1.11734693458182,
+cross_disease_ST,S_T k_T4_payload,fabry / tier1_promotion,1.5689659112440415e-08,1.2588524596615122e-08,1.9060389529881486e-08,1.9283907566538337e-07,1.5884555129165767e-07,2.3262041634537448e-07,
+cross_disease_ST,S_T km_brain,fabry / tier1_promotion,1.3064081031631694e-08,1.0731881065621996e-08,1.5775505201479495e-08,9.757453516420596e-08,8.002764064246638e-08,1.1773151690443317e-07,
+cross_disease_ST,S_T vmax_brain,fabry / tier1_promotion,1.5783776564977377e-08,1.2925133834186463e-08,1.8966728752251734e-08,1.8991068875388856e-07,1.5915680013772268e-07,2.2564388829403584e-07,
+cross_disease_ST,S_T k_T4_decay,fabry / tier1_promotion,6.631643777429847e-09,5.489373629984662e-09,8.03664744694876e-09,8.421517694430282e-08,6.971464033051876e-08,1.0188239928525361e-07,
+cross_disease_ST,S_T IC50,fabry / tier1_promotion,0.008928166346150531,0.007513834789226931,0.01046769542944527,0.00708525347182966,0.00594608306122181,0.008312112278861769,
+cross_disease_ST,S_T inf_threshold,fabry / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_inf,fabry / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T k_res,fabry / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_g,fabry / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_ST,S_T rho_i,fabry / tier1_promotion,0.0,0.0,0.0,0.0,0.0,0.0,
+cross_disease_dominant,dominant parameter (max S_T),fabry / tier1_promotion,gm2_synth (0.991),,,gm2_synth (0.993),,,"same dominant: True; Y_mean v2=9.0, v3=42.3; tmax=8212.5; n_evals=4096"
+saturation,mean G_B at k=0.06,redesigned grid,21.040261782755184,,,,,,
+saturation,max |rel change| vs k=0.06 over k>=0.06,redesigned grid,0.2514357494659804,,,,,,v2 flat above calibrated (<1%): False
+saturation,elasticity d log Y / d log k at 0.06,redesigned grid,0.026545745503875402,,,,,,
+saturation,min mean G_B over archived range 1e-18..1e-6,secondary grid,226.62500406083095,,,,,,v2: 226.63..226.83
+saturation,mean G_B at k=0.06,redesigned grid,,,,24.788770308951797,,,
+saturation,max |rel change| vs k=0.06 over k>=0.06,redesigned grid,,,,0.31157480834216617,,,v3 flat above calibrated (<1%): False
+saturation,elasticity d log Y / d log k at 0.06,redesigned grid,,,,0.033249066401489856,,,
+saturation,min mean G_B over archived range 1e-18..1e-6,secondary grid,,,,1768.2202184314178,,,v3: 1768.22..1769.21
+dt_refinement,untreated mean (dt 0.05),day 45,667.1914996602816,,,1021.0786226216861,,,
+dt_refinement,Shapley SRT (dt 0.05),day 45,4.334219304246043,4.175085647416061,4.497375942050745,5.119624979592743,4.932328747996052,5.316247812333455,"share v2=3.618%, v3=3.911%"
+dt_refinement,Shapley AAV (dt 0.05),day 45,114.13899890117247,111.88185619625013,116.63730593319302,124.3345692729926,122.00800355670393,126.88249709026115,"share v2=95.286%, v3=94.973%"
+dt_refinement,Shapley FUS (dt 0.05),day 45,1.3125246379324076,1.276143528433929,1.3514776537629385,1.4611639630136324,1.421694431844924,1.5021963110532357,"share v2=1.096%, v3=1.116%"
+dt_refinement,untreated mean (dt 0.05),day 90,502.9301949581571,,,1116.7888423703578,,,
+dt_refinement,Shapley SRT (dt 0.05),day 90,4.725713173710782,4.526499422099354,4.9532637648087805,7.339912395792793,6.828805940839391,7.971184503037334,"share v2=0.947%, v3=0.684%"
+dt_refinement,Shapley AAV (dt 0.05),day 90,494.2185719413775,458.97400731220193,532.8376846295062,1065.398779809804,994.2345293398058,1141.8809637630125,"share v2=99.041%, v3=99.254%"
+dt_refinement,Shapley FUS (dt 0.05),day 90,0.05983620443189844,0.013456924935606669,0.13056943655368322,0.66709542188039,0.40497316308818226,0.9838428366813597,"share v2=0.012%, v3=0.062%"
+dt_refinement,untreated mean (dt 0.05),day 180,328.792941531545,,,1288.6253741666274,,,
+dt_refinement,Shapley SRT (dt 0.05),day 180,7.044545562357067,6.6502655184756305,7.4715961357465055,14.199494181230042,13.204510925300896,15.268065163472967,"share v2=2.175%, v3=1.106%"
+dt_refinement,Shapley AAV (dt 0.05),day 180,316.8577959815482,289.49145838265645,345.64452759260416,1269.3899421739463,1128.5878190706756,1416.0446121137227,"share v2=97.823%, v3=98.892%"
+dt_refinement,Shapley FUS (dt 0.05),day 180,0.0074996939259885185,0.006826816500087317,0.008155834608439723,0.017528197962709175,0.015933819577529106,0.01915673727420331,"share v2=0.002%, v3=0.001%"
+dt_refinement,untreated mean (dt 0.05),day 365,233.55773453486637,,,1566.8721181303824,,,
+dt_refinement,Shapley SRT (dt 0.05),day 365,9.119504401700235,8.609409981699095,9.637542749710303,29.538548566326615,27.07427251982138,32.29847511002857,"share v2=4.292%, v3=1.916%"
+dt_refinement,Shapley AAV (dt 0.05),day 365,203.36587320686556,189.23040231506795,218.59321835493117,1512.023757808849,1311.4225656304764,1748.2372317878207,"share v2=95.712%, v3=98.084%"
+dt_refinement,Shapley FUS (dt 0.05),day 365,-0.007434779297729695,-0.011226328243094367,-0.004465079039027604,0.0009016200621848238,-0.006207953975289608,0.006942137089238069,"share v2=-0.003%, v3=5.85e-05%"
+dt_ladder,mean G_B none,day45 dt=0.2,661.037341709191,,,,,,sem 18.600 (v2)
+dt_ladder,mean G_B none,day45 dt=0.1,651.1742904484142,,,,,,sem 17.315 (v2)
+dt_ladder,mean G_B none,day45 dt=0.05,667.1914996602817,,,,,,sem 20.054 (v2)
+dt_ladder,mean G_B none,day45 dt=0.025,659.4588086123507,,,,,,sem 18.549 (v2)
+dt_ladder,mean G_B none,day45 dt=0.0125,647.6274996022215,,,,,,sem 18.326 (v2)
+dt_ladder,mean G_B none,day45 dt=0.2,,,,1011.8992171958962,,,sem 28.887 (v3)
+dt_ladder,mean G_B none,day45 dt=0.1,,,,996.4930498483714,,,sem 26.915 (v3)
+dt_ladder,mean G_B none,day45 dt=0.05,,,,1021.0786226216863,,,sem 31.160 (v3)
+dt_ladder,mean G_B none,day45 dt=0.025,,,,1009.1360618622338,,,sem 28.883 (v3)
+dt_ladder,mean G_B none,day45 dt=0.0125,,,,990.8491804561924,,,sem 28.508 (v3)
+dt_ladder,mean G_B SRT,day45 dt=0.2,655.7570220630279,,,,,,sem 18.541 (v2)
+dt_ladder,mean G_B SRT,day45 dt=0.1,646.4803909695437,,,,,,sem 17.268 (v2)
+dt_ladder,mean G_B SRT,day45 dt=0.05,662.8173907040596,,,,,,sem 19.998 (v2)
+dt_ladder,mean G_B SRT,day45 dt=0.025,655.2288594495659,,,,,,sem 18.508 (v2)
+dt_ladder,mean G_B SRT,day45 dt=0.0125,643.541493606755,,,,,,sem 18.281 (v2)
+dt_ladder,mean G_B SRT,day45 dt=0.2,,,,1005.7107702274068,,,sem 28.815 (v3)
+dt_ladder,mean G_B SRT,day45 dt=0.1,,,,990.9926661247162,,,sem 26.856 (v3)
+dt_ladder,mean G_B SRT,day45 dt=0.05,,,,1015.9429805446058,,,sem 31.090 (v3)
+dt_ladder,mean G_B SRT,day45 dt=0.025,,,,1004.1778552764165,,,sem 28.831 (v3)
+dt_ladder,mean G_B SRT,day45 dt=0.0125,,,,986.0598037437047,,,sem 28.453 (v3)
+dt_ladder,mean G_B AAV,day45 dt=0.2,551.5047672594704,,,,,,sem 18.073 (v2)
+dt_ladder,mean G_B AAV,day45 dt=0.1,538.0152201818678,,,,,,sem 16.737 (v2)
+dt_ladder,mean G_B AAV,day45 dt=0.05,554.301374321925,,,,,,sem 19.350 (v2)
+dt_ladder,mean G_B AAV,day45 dt=0.025,544.2101064435623,,,,,,sem 18.084 (v2)
+dt_ladder,mean G_B AAV,day45 dt=0.0125,532.5959698045823,,,,,,sem 17.738 (v2)
+dt_ladder,mean G_B AAV,day45 dt=0.2,,,,892.8871024630403,,,sem 28.415 (v3)
+dt_ladder,mean G_B AAV,day45 dt=0.1,,,,873.359744980339,,,sem 26.393 (v3)
+dt_ladder,mean G_B AAV,day45 dt=0.05,,,,898.1623291166869,,,sem 30.502 (v3)
+dt_ladder,mean G_B AAV,day45 dt=0.025,,,,883.5738210737801,,,sem 28.481 (v3)
+dt_ladder,mean G_B AAV,day45 dt=0.0125,,,,865.4119437599645,,,sem 27.983 (v3)
+dt_ladder,mean G_B AAV+FUS,day45 dt=0.2,546.4346579983294,,,,,,sem 18.038 (v2)
+dt_ladder,mean G_B AAV+FUS,day45 dt=0.1,535.1425944320875,,,,,,sem 16.712 (v2)
+dt_ladder,mean G_B AAV+FUS,day45 dt=0.05,551.6989440826871,,,,,,sem 19.326 (v2)
+dt_ladder,mean G_B AAV+FUS,day45 dt=0.025,541.5663848297163,,,,,,sem 18.068 (v2)
+dt_ladder,mean G_B AAV+FUS,day45 dt=0.0125,529.9714953804955,,,,,,sem 17.716 (v2)
+dt_ladder,mean G_B AAV+FUS,day45 dt=0.2,,,,887.2572846699517,,,sem 28.382 (v3)
+dt_ladder,mean G_B AAV+FUS,day45 dt=0.1,,,,870.1653894826867,,,sem 26.369 (v3)
+dt_ladder,mean G_B AAV+FUS,day45 dt=0.05,,,,895.2662465358057,,,sem 30.479 (v3)
+dt_ladder,mean G_B AAV+FUS,day45 dt=0.025,,,,880.6282682607131,,,sem 28.467 (v3)
+dt_ladder,mean G_B AAV+FUS,day45 dt=0.0125,,,,862.484763825486,,,sem 27.963 (v3)
+dt_ladder,mean G_B SRT+AAV,day45 dt=0.2,546.3435304242801,,,,,,sem 18.012 (v2)
+dt_ladder,mean G_B SRT+AAV,day45 dt=0.1,533.4340916849629,,,,,,sem 16.687 (v2)
+dt_ladder,mean G_B SRT+AAV,day45 dt=0.05,550.0296636973102,,,,,,sem 19.291 (v2)
+dt_ladder,mean G_B SRT+AAV,day45 dt=0.025,540.0844567199878,,,,,,sem 18.041 (v2)
+dt_ladder,mean G_B SRT+AAV,day45 dt=0.0125,528.613647257335,,,,,,sem 17.691 (v2)
+dt_ladder,mean G_B SRT+AAV,day45 dt=0.2,,,,886.7663264872355,,,sem 28.342 (v3)
+dt_ladder,mean G_B SRT+AAV,day45 dt=0.1,,,,867.9233529407521,,,sem 26.332 (v3)
+dt_ladder,mean G_B SRT+AAV,day45 dt=0.05,,,,893.0849665699361,,,sem 30.431 (v3)
+dt_ladder,mean G_B SRT+AAV,day45 dt=0.025,,,,878.674907170496,,,sem 28.429 (v3)
+dt_ladder,mean G_B SRT+AAV,day45 dt=0.0125,,,,860.6814628131523,,,sem 27.927 (v3)
+dt_ladder,mean G_B tri,day45 dt=0.2,541.2196735049736,,,,,,sem 17.976 (v2)
+dt_ladder,mean G_B tri,day45 dt=0.1,530.5351285924453,,,,,,sem 16.662 (v2)
+dt_ladder,mean G_B tri,day45 dt=0.05,547.4057568169308,,,,,,sem 19.267 (v2)
+dt_ladder,mean G_B tri,day45 dt=0.025,537.4189663052983,,,,,,sem 18.024 (v2)
+dt_ladder,mean G_B tri,day45 dt=0.0125,525.9683039127686,,,,,,sem 17.670 (v2)
+dt_ladder,mean G_B tri,day45 dt=0.2,,,,881.0728352806655,,,sem 28.309 (v3)
+dt_ladder,mean G_B tri,day45 dt=0.1,,,,864.6976288238463,,,sem 26.308 (v3)
+dt_ladder,mean G_B tri,day45 dt=0.05,,,,890.1632644060874,,,sem 30.408 (v3)
+dt_ladder,mean G_B tri,day45 dt=0.025,,,,875.7033495661766,,,sem 28.413 (v3)
+dt_ladder,mean G_B tri,day45 dt=0.0125,,,,857.7292986596137,,,sem 27.907 (v3)
+dt_ladder,paired AAV − AAV+FUS,day45 (v2),,,,,,,dt=0.2: 5.0701±0.0659; dt=0.1: 2.8726±0.0396; dt=0.05: 2.6024±0.0383; dt=0.025: 2.6437±0.0346; dt=0.0125: 2.6245±0.0364
+dt_ladder,paired AAV − AAV+FUS,day45 (v3),,,,,,,dt=0.2: 5.6298±0.0697; dt=0.1: 3.1944±0.0418; dt=0.05: 2.8961±0.0406; dt=0.025: 2.9456±0.0372; dt=0.0125: 2.9272±0.0385
+dt_ladder,mean G_B none,day365 dt=0.2,250.7629131326234,,,,,,sem 9.546 (v2)
+dt_ladder,mean G_B none,day365 dt=0.1,240.96138972280087,,,,,,sem 8.265 (v2)
+dt_ladder,mean G_B none,day365 dt=0.05,233.5577345348664,,,,,,sem 7.499 (v2)
+dt_ladder,mean G_B none,day365 dt=0.025,244.43130039410136,,,,,,sem 8.925 (v2)
+dt_ladder,mean G_B none,day365 dt=0.0125,244.89449066851842,,,,,,sem 8.255 (v2)
+dt_ladder,mean G_B none,day365 dt=0.2,,,,1864.8720934813266,,,sem 182.608 (v3)
+dt_ladder,mean G_B none,day365 dt=0.1,,,,1692.262741405223,,,sem 119.070 (v3)
+dt_ladder,mean G_B none,day365 dt=0.05,,,,1566.8721181303822,,,sem 111.382 (v3)
+dt_ladder,mean G_B none,day365 dt=0.025,,,,1605.102836876667,,,sem 110.890 (v3)
+dt_ladder,mean G_B none,day365 dt=0.0125,,,,1653.5874462840045,,,sem 111.096 (v3)
+dt_ladder,mean G_B SRT,day365 dt=0.2,230.12090693182384,,,,,,sem 8.917 (v2)
+dt_ladder,mean G_B SRT,day365 dt=0.1,223.01605771800664,,,,,,sem 7.702 (v2)
+dt_ladder,mean G_B SRT,day365 dt=0.05,217.38999320287738,,,,,,sem 7.044 (v2)
+dt_ladder,mean G_B SRT,day365 dt=0.025,228.17923344810984,,,,,,sem 8.369 (v2)
+dt_ladder,mean G_B SRT,day365 dt=0.0125,228.8734787470632,,,,,,sem 7.774 (v2)
+dt_ladder,mean G_B SRT,day365 dt=0.2,,,,1788.2705966839058,,,sem 178.482 (v3)
+dt_ladder,mean G_B SRT,day365 dt=0.1,,,,1627.9609151188974,,,sem 116.122 (v3)
+dt_ladder,mean G_B SRT,day365 dt=0.05,,,,1510.471704077073,,,sem 109.136 (v3)
+dt_ladder,mean G_B SRT,day365 dt=0.025,,,,1547.1883872235078,,,sem 108.134 (v3)
+dt_ladder,mean G_B SRT,day365 dt=0.0125,,,,1596.756289260016,,,sem 108.935 (v3)
+dt_ladder,mean G_B AAV,day365 dt=0.2,25.139384118349977,,,,,,sem 1.302 (v2)
+dt_ladder,mean G_B AAV,day365 dt=0.1,24.435771746311307,,,,,,sem 1.349 (v2)
+dt_ladder,mean G_B AAV,day365 dt=0.05,23.133007538105474,,,,,,sem 1.233 (v2)
+dt_ladder,mean G_B AAV,day365 dt=0.025,22.310412532736073,,,,,,sem 1.050 (v2)
+dt_ladder,mean G_B AAV,day365 dt=0.0125,24.346638443328967,,,,,,sem 1.109 (v2)
+dt_ladder,mean G_B AAV,day365 dt=0.2,,,,30.379539397149745,,,sem 1.898 (v3)
+dt_ladder,mean G_B AAV,day365 dt=0.1,,,,29.33045414436187,,,sem 1.972 (v3)
+dt_ladder,mean G_B AAV,day365 dt=0.05,,,,27.93448310648985,,,sem 1.863 (v3)
+dt_ladder,mean G_B AAV,day365 dt=0.025,,,,26.144092257799386,,,sem 1.455 (v3)
+dt_ladder,mean G_B AAV,day365 dt=0.0125,,,,29.03821625372752,,,sem 1.533 (v3)
+dt_ladder,mean G_B AAV+FUS,day365 dt=0.2,25.171210060771273,,,,,,sem 1.305 (v2)
+dt_ladder,mean G_B AAV+FUS,day365 dt=0.1,24.45547690317682,,,,,,sem 1.352 (v2)
+dt_ladder,mean G_B AAV+FUS,day365 dt=0.05,23.150229785580194,,,,,,sem 1.234 (v2)
+dt_ladder,mean G_B AAV+FUS,day365 dt=0.025,22.329224526005188,,,,,,sem 1.052 (v2)
+dt_ladder,mean G_B AAV+FUS,day365 dt=0.0125,24.363343854690108,,,,,,sem 1.110 (v2)
+dt_ladder,mean G_B AAV+FUS,day365 dt=0.2,,,,30.42706599795347,,,sem 1.903 (v3)
+dt_ladder,mean G_B AAV+FUS,day365 dt=0.1,,,,29.359977164564725,,,sem 1.976 (v3)
+dt_ladder,mean G_B AAV+FUS,day365 dt=0.05,,,,27.960347018583107,,,sem 1.866 (v3)
+dt_ladder,mean G_B AAV+FUS,day365 dt=0.025,,,,26.170419629030466,,,sem 1.457 (v3)
+dt_ladder,mean G_B AAV+FUS,day365 dt=0.0125,,,,29.062298478198628,,,sem 1.535 (v3)
+dt_ladder,mean G_B SRT+AAV,day365 dt=0.2,22.38202802643054,,,,,,sem 1.155 (v2)
+dt_ladder,mean G_B SRT+AAV,day365 dt=0.1,22.05770046932075,,,,,,sem 1.231 (v2)
+dt_ladder,mean G_B SRT+AAV,day365 dt=0.05,21.064092373203167,,,,,,sem 1.120 (v2)
+dt_ladder,mean G_B SRT+AAV,day365 dt=0.025,20.38464648421685,,,,,,sem 0.944 (v2)
+dt_ladder,mean G_B SRT+AAV,day365 dt=0.0125,22.23484181781847,,,,,,sem 1.007 (v2)
+dt_ladder,mean G_B SRT+AAV,day365 dt=0.2,,,,26.866635408998956,,,sem 1.669 (v3)
+dt_ladder,mean G_B SRT+AAV,day365 dt=0.1,,,,26.327776064691708,,,sem 1.790 (v3)
+dt_ladder,mean G_B SRT+AAV,day365 dt=0.05,,,,25.285465558840816,,,sem 1.674 (v3)
+dt_ladder,mean G_B SRT+AAV,day365 dt=0.025,,,,23.772202238377353,,,sem 1.300 (v3)
+dt_ladder,mean G_B SRT+AAV,day365 dt=0.0125,,,,26.366323066446803,,,sem 1.379 (v3)
+dt_ladder,mean G_B tri,day365 dt=0.2,22.41040848798106,,,,,,sem 1.157 (v2)
+dt_ladder,mean G_B tri,day365 dt=0.1,22.07546741837705,,,,,,sem 1.233 (v2)
+dt_ladder,mean G_B tri,day365 dt=0.05,21.079791705598314,,,,,,sem 1.122 (v2)
+dt_ladder,mean G_B tri,day365 dt=0.025,20.401758286982734,,,,,,sem 0.946 (v2)
+dt_ladder,mean G_B tri,day365 dt=0.0125,22.25008675968077,,,,,,sem 1.008 (v2)
+dt_ladder,mean G_B tri,day365 dt=0.2,,,,26.908682239387055,,,sem 1.674 (v3)
+dt_ladder,mean G_B tri,day365 dt=0.1,,,,26.354211354063796,,,sem 1.795 (v3)
+dt_ladder,mean G_B tri,day365 dt=0.05,,,,25.30891013514413,,,sem 1.677 (v3)
+dt_ladder,mean G_B tri,day365 dt=0.025,,,,23.795977784467883,,,sem 1.302 (v3)
+dt_ladder,mean G_B tri,day365 dt=0.0125,,,,26.388151276686067,,,sem 1.382 (v3)
+dt_ladder,paired AAV − AAV+FUS,day365 (v2),,,,,,,dt=0.2: -0.0318±0.0067; dt=0.1: -0.0197±0.0039; dt=0.05: -0.0172±0.0036; dt=0.025: -0.0188±0.0029; dt=0.0125: -0.0167±0.0036
+dt_ladder,paired AAV − AAV+FUS,day365 (v3),,,,,,,dt=0.2: -0.0475±0.0100; dt=0.1: -0.0295±0.0070; dt=0.05: -0.0259±0.0067; dt=0.025: -0.0263±0.0042; dt=0.0125: -0.0241±0.0056
+dt_sobol_fixed_matrix,S_T k_T4_entry,as_documented dt=0.2,0.03859785333129251,,,,,,
+dt_sobol_fixed_matrix,S_T t4_dose_total,as_documented dt=0.2,0.052645672637617824,,,,,,
+dt_sobol_fixed_matrix,S_T fus_entry_gain_scale,as_documented dt=0.2,2.3369855974770875e-06,,,,,,
+dt_sobol_fixed_matrix,S_T gm2_synth,as_documented dt=0.2,0.22685659367871086,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_payload,as_documented dt=0.2,0.0954925917139859,,,,,,
+dt_sobol_fixed_matrix,S_T km_brain,as_documented dt=0.2,0.18449349319158317,,,,,,
+dt_sobol_fixed_matrix,S_T vmax_brain,as_documented dt=0.2,0.21270129250211856,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_decay,as_documented dt=0.2,0.21919179892049326,,,,,,
+dt_sobol_fixed_matrix,S_T IC50,as_documented dt=0.2,0.0032025900685971375,,,,,,
+dt_sobol_fixed_matrix,S_T inf_threshold,as_documented dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_inf,as_documented dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_res,as_documented dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T rho_g,as_documented dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T rho_i,as_documented dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_entry,as_documented dt=0.05,0.05794903234125238,,,,,,
+dt_sobol_fixed_matrix,S_T t4_dose_total,as_documented dt=0.05,0.47559897957088404,,,,,,
+dt_sobol_fixed_matrix,S_T fus_entry_gain_scale,as_documented dt=0.05,2.6879090322348368e-06,,,,,,
+dt_sobol_fixed_matrix,S_T gm2_synth,as_documented dt=0.05,0.2566171236171155,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_payload,as_documented dt=0.05,0.03752454699119469,,,,,,
+dt_sobol_fixed_matrix,S_T km_brain,as_documented dt=0.05,0.04336586529739426,,,,,,
+dt_sobol_fixed_matrix,S_T vmax_brain,as_documented dt=0.05,0.09965326044050934,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_decay,as_documented dt=0.05,0.06857573925062325,,,,,,
+dt_sobol_fixed_matrix,S_T IC50,as_documented dt=0.05,0.001612678960434255,,,,,,
+dt_sobol_fixed_matrix,S_T inf_threshold,as_documented dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_inf,as_documented dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_res,as_documented dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T rho_g,as_documented dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T rho_i,as_documented dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_entry,as_documented dt=0.2,,,,0.0394340582943413,,,
+dt_sobol_fixed_matrix,S_T t4_dose_total,as_documented dt=0.2,,,,0.05370193648956596,,,
+dt_sobol_fixed_matrix,S_T fus_entry_gain_scale,as_documented dt=0.2,,,,2.3710080423476435e-06,,,
+dt_sobol_fixed_matrix,S_T gm2_synth,as_documented dt=0.2,,,,0.22077581094810744,,,
+dt_sobol_fixed_matrix,S_T k_T4_payload,as_documented dt=0.2,,,,0.09686199564177835,,,
+dt_sobol_fixed_matrix,S_T km_brain,as_documented dt=0.2,,,,0.18548922459217634,,,
+dt_sobol_fixed_matrix,S_T vmax_brain,as_documented dt=0.2,,,,0.21479536356883042,,,
+dt_sobol_fixed_matrix,S_T k_T4_decay,as_documented dt=0.2,,,,0.2207064326893806,,,
+dt_sobol_fixed_matrix,S_T IC50,as_documented dt=0.2,,,,0.0031149728996908597,,,
+dt_sobol_fixed_matrix,S_T inf_threshold,as_documented dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_inf,as_documented dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_res,as_documented dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T rho_g,as_documented dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T rho_i,as_documented dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_T4_entry,as_documented dt=0.05,,,,0.06368906974569884,,,
+dt_sobol_fixed_matrix,S_T t4_dose_total,as_documented dt=0.05,,,,0.49435140871568284,,,
+dt_sobol_fixed_matrix,S_T fus_entry_gain_scale,as_documented dt=0.05,,,,3.0130133734283923e-06,,,
+dt_sobol_fixed_matrix,S_T gm2_synth,as_documented dt=0.05,,,,0.23271829582171735,,,
+dt_sobol_fixed_matrix,S_T k_T4_payload,as_documented dt=0.05,,,,0.04150744929265761,,,
+dt_sobol_fixed_matrix,S_T km_brain,as_documented dt=0.05,,,,0.042635355818255005,,,
+dt_sobol_fixed_matrix,S_T vmax_brain,as_documented dt=0.05,,,,0.11048057361092282,,,
+dt_sobol_fixed_matrix,S_T k_T4_decay,as_documented dt=0.05,,,,0.06923462654386173,,,
+dt_sobol_fixed_matrix,S_T IC50,as_documented dt=0.05,,,,0.0014211273086318131,,,
+dt_sobol_fixed_matrix,S_T inf_threshold,as_documented dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_inf,as_documented dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_res,as_documented dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T rho_g,as_documented dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T rho_i,as_documented dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_T4_entry,equal_width dt=0.2,0.0013153748712430727,,,,,,
+dt_sobol_fixed_matrix,S_T t4_dose_total,equal_width dt=0.2,0.0013374034292500813,,,,,,
+dt_sobol_fixed_matrix,S_T fus_entry_gain_scale,equal_width dt=0.2,4.6568387140594725e-07,,,,,,
+dt_sobol_fixed_matrix,S_T gm2_synth,equal_width dt=0.2,0.2486125838261716,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_payload,equal_width dt=0.2,0.09384757809419857,,,,,,
+dt_sobol_fixed_matrix,S_T km_brain,equal_width dt=0.2,0.19984718375678576,,,,,,
+dt_sobol_fixed_matrix,S_T vmax_brain,equal_width dt=0.2,0.23170163059068186,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_decay,equal_width dt=0.2,0.23715081018096246,,,,,,
+dt_sobol_fixed_matrix,S_T IC50,equal_width dt=0.2,0.0033338102642378703,,,,,,
+dt_sobol_fixed_matrix,S_T inf_threshold,equal_width dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_inf,equal_width dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_res,equal_width dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T rho_g,equal_width dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T rho_i,equal_width dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_entry,equal_width dt=0.05,0.01723825981294781,,,,,,
+dt_sobol_fixed_matrix,S_T t4_dose_total,equal_width dt=0.05,0.1561813188838785,,,,,,
+dt_sobol_fixed_matrix,S_T fus_entry_gain_scale,equal_width dt=0.05,5.5848205264133025e-06,,,,,,
+dt_sobol_fixed_matrix,S_T gm2_synth,equal_width dt=0.05,0.4098595527565508,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_payload,equal_width dt=0.05,0.060102475461223236,,,,,,
+dt_sobol_fixed_matrix,S_T km_brain,equal_width dt=0.05,0.07525184068733803,,,,,,
+dt_sobol_fixed_matrix,S_T vmax_brain,equal_width dt=0.05,0.17231803980115956,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_decay,equal_width dt=0.05,0.12020158040200556,,,,,,
+dt_sobol_fixed_matrix,S_T IC50,equal_width dt=0.05,0.0028715898795353763,,,,,,
+dt_sobol_fixed_matrix,S_T inf_threshold,equal_width dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_inf,equal_width dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_res,equal_width dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T rho_g,equal_width dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T rho_i,equal_width dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_entry,equal_width dt=0.2,,,,0.0013368646374940713,,,
+dt_sobol_fixed_matrix,S_T t4_dose_total,equal_width dt=0.2,,,,0.0013612708933227436,,,
+dt_sobol_fixed_matrix,S_T fus_entry_gain_scale,equal_width dt=0.2,,,,4.7063972416675436e-07,,,
+dt_sobol_fixed_matrix,S_T gm2_synth,equal_width dt=0.2,,,,0.24283435441196152,,,
+dt_sobol_fixed_matrix,S_T k_T4_payload,equal_width dt=0.2,,,,0.09515993763539066,,,
+dt_sobol_fixed_matrix,S_T km_brain,equal_width dt=0.2,,,,0.20112248956187556,,,
+dt_sobol_fixed_matrix,S_T vmax_brain,equal_width dt=0.2,,,,0.23419417037234463,,,
+dt_sobol_fixed_matrix,S_T k_T4_decay,equal_width dt=0.2,,,,0.23918135873704505,,,
+dt_sobol_fixed_matrix,S_T IC50,equal_width dt=0.2,,,,0.0032488784756302316,,,
+dt_sobol_fixed_matrix,S_T inf_threshold,equal_width dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_inf,equal_width dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_res,equal_width dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T rho_g,equal_width dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T rho_i,equal_width dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_T4_entry,equal_width dt=0.05,,,,0.018736683512294478,,,
+dt_sobol_fixed_matrix,S_T t4_dose_total,equal_width dt=0.05,,,,0.1682792481380838,,,
+dt_sobol_fixed_matrix,S_T fus_entry_gain_scale,equal_width dt=0.05,,,,6.0988927530971086e-06,,,
+dt_sobol_fixed_matrix,S_T gm2_synth,equal_width dt=0.05,,,,0.37068636725317433,,,
+dt_sobol_fixed_matrix,S_T k_T4_payload,equal_width dt=0.05,,,,0.06745336164172085,,,
+dt_sobol_fixed_matrix,S_T km_brain,equal_width dt=0.05,,,,0.07533567174839124,,,
+dt_sobol_fixed_matrix,S_T vmax_brain,equal_width dt=0.05,,,,0.19171705344368975,,,
+dt_sobol_fixed_matrix,S_T k_T4_decay,equal_width dt=0.05,,,,0.12613123070846477,,,
+dt_sobol_fixed_matrix,S_T IC50,equal_width dt=0.05,,,,0.0025630780066189752,,,
+dt_sobol_fixed_matrix,S_T inf_threshold,equal_width dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_inf,equal_width dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_res,equal_width dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T rho_g,equal_width dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T rho_i,equal_width dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_T4_entry,tier1_promotion dt=0.2,0.003163118407382688,,,,,,
+dt_sobol_fixed_matrix,S_T t4_dose_total,tier1_promotion dt=0.2,0.04060089744581372,,,,,,
+dt_sobol_fixed_matrix,S_T fus_entry_gain_scale,tier1_promotion dt=0.2,1.668090375189783e-06,,,,,,
+dt_sobol_fixed_matrix,S_T gm2_synth,tier1_promotion dt=0.2,0.23388154486228843,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_payload,tier1_promotion dt=0.2,0.09394721009289254,,,,,,
+dt_sobol_fixed_matrix,S_T km_brain,tier1_promotion dt=0.2,0.18926128681440282,,,,,,
+dt_sobol_fixed_matrix,S_T vmax_brain,tier1_promotion dt=0.2,0.22162170759897573,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_decay,tier1_promotion dt=0.2,0.22766844768991887,,,,,,
+dt_sobol_fixed_matrix,S_T IC50,tier1_promotion dt=0.2,0.00329953438103733,,,,,,
+dt_sobol_fixed_matrix,S_T inf_threshold,tier1_promotion dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_inf,tier1_promotion dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_res,tier1_promotion dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T rho_g,tier1_promotion dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T rho_i,tier1_promotion dt=0.2,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_entry,tier1_promotion dt=0.05,0.00888098103381324,,,,,,
+dt_sobol_fixed_matrix,S_T t4_dose_total,tier1_promotion dt=0.05,0.5008013876765006,,,,,,
+dt_sobol_fixed_matrix,S_T fus_entry_gain_scale,tier1_promotion dt=0.05,2.9118790580426545e-06,,,,,,
+dt_sobol_fixed_matrix,S_T gm2_synth,tier1_promotion dt=0.05,0.26401259955303824,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_payload,tier1_promotion dt=0.05,0.03776854066700433,,,,,,
+dt_sobol_fixed_matrix,S_T km_brain,tier1_promotion dt=0.05,0.04410516992918941,,,,,,
+dt_sobol_fixed_matrix,S_T vmax_brain,tier1_promotion dt=0.05,0.10174281162657273,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_decay,tier1_promotion dt=0.05,0.0690937310274309,,,,,,
+dt_sobol_fixed_matrix,S_T IC50,tier1_promotion dt=0.05,0.0016648390702514206,,,,,,
+dt_sobol_fixed_matrix,S_T inf_threshold,tier1_promotion dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_inf,tier1_promotion dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_res,tier1_promotion dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T rho_g,tier1_promotion dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T rho_i,tier1_promotion dt=0.05,0.0,,,,,,
+dt_sobol_fixed_matrix,S_T k_T4_entry,tier1_promotion dt=0.2,,,,0.0032138014633775413,,,
+dt_sobol_fixed_matrix,S_T t4_dose_total,tier1_promotion dt=0.2,,,,0.04148576710866152,,,
+dt_sobol_fixed_matrix,S_T fus_entry_gain_scale,tier1_promotion dt=0.2,,,,1.6948376513882146e-06,,,
+dt_sobol_fixed_matrix,S_T gm2_synth,tier1_promotion dt=0.2,,,,0.227732602698849,,,
+dt_sobol_fixed_matrix,S_T k_T4_payload,tier1_promotion dt=0.2,,,,0.09519786342546256,,,
+dt_sobol_fixed_matrix,S_T km_brain,tier1_promotion dt=0.2,,,,0.190184974676091,,,
+dt_sobol_fixed_matrix,S_T vmax_brain,tier1_promotion dt=0.2,,,,0.22381977033165482,,,
+dt_sobol_fixed_matrix,S_T k_T4_decay,tier1_promotion dt=0.2,,,,0.22933145523925744,,,
+dt_sobol_fixed_matrix,S_T IC50,tier1_promotion dt=0.2,,,,0.0032113707377327367,,,
+dt_sobol_fixed_matrix,S_T inf_threshold,tier1_promotion dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_inf,tier1_promotion dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_res,tier1_promotion dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T rho_g,tier1_promotion dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T rho_i,tier1_promotion dt=0.2,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_T4_entry,tier1_promotion dt=0.05,,,,0.009904138970038513,,,
+dt_sobol_fixed_matrix,S_T t4_dose_total,tier1_promotion dt=0.05,,,,0.5188496902640076,,,
+dt_sobol_fixed_matrix,S_T fus_entry_gain_scale,tier1_promotion dt=0.05,,,,3.2718563685074067e-06,,,
+dt_sobol_fixed_matrix,S_T gm2_synth,tier1_promotion dt=0.05,,,,0.24014959856911106,,,
+dt_sobol_fixed_matrix,S_T k_T4_payload,tier1_promotion dt=0.05,,,,0.04215708503116228,,,
+dt_sobol_fixed_matrix,S_T km_brain,tier1_promotion dt=0.05,,,,0.04358219894415164,,,
+dt_sobol_fixed_matrix,S_T vmax_brain,tier1_promotion dt=0.05,,,,0.11340974828570097,,,
+dt_sobol_fixed_matrix,S_T k_T4_decay,tier1_promotion dt=0.05,,,,0.07028185997409148,,,
+dt_sobol_fixed_matrix,S_T IC50,tier1_promotion dt=0.05,,,,0.001469628672198006,,,
+dt_sobol_fixed_matrix,S_T inf_threshold,tier1_promotion dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_inf,tier1_promotion dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T k_res,tier1_promotion dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T rho_g,tier1_promotion dt=0.05,,,,0.0,,,
+dt_sobol_fixed_matrix,S_T rho_i,tier1_promotion dt=0.05,,,,0.0,,,
+acoustic_k1_shapley,Shapley SRT,day 45,5.24899617574753,5.05989404579594,5.444267883934919,6.187183515761072,5.959310568709502,6.417114353965899,
+acoustic_k1_shapley,Shapley share % SRT,day 45,4.380819836020456,4.222994923563234,4.543793887438788,4.729308741236972,4.555129081358262,4.905061395127386,share CI = Shapley CI / point total benefit
+acoustic_k1_shapley,Shapley AAV,day 45,112.00539945229556,109.48876460468382,114.35718763658925,121.79171744782937,119.16907685887966,124.22276828961344,
+acoustic_k1_shapley,Shapley share % AAV,day 45,93.47986914700545,91.3794820460627,95.44267498319087,93.0941570536932,91.08948448646662,94.95238381667077,share CI = Shapley CI / point total benefit
+acoustic_k1_shapley,Shapley FUS,day 45,2.563272576174294,2.496231114633703,2.6316604863863153,2.847480951640288,2.7763773015653435,2.9190749453662073,
+acoustic_k1_shapley,Shapley share % FUS,day 45,2.1393110169740983,2.083358115748942,2.196387666217064,2.17653420506983,2.122184578462396,2.2312586365475036,share CI = Shapley CI / point total benefit
+acoustic_k1_shapley,total tri-modal benefit,day 45,119.8176682042174,,,130.82638191523074,,,
+acoustic_k1_shapley,Shapley SRT,day 90,5.598495096370651,5.378851924689981,5.832332493358236,8.546211942368434,8.066002441654987,9.074492235454727,
+acoustic_k1_shapley,Shapley share % SRT,day 90,1.1445704704605768,1.0996660659703466,1.192376778204753,0.8046502958070139,0.7594371979568652,0.8543893962374085,share CI = Shapley CI / point total benefit
+acoustic_k1_shapley,Shapley AAV,day 90,483.4683246681959,450.6344373979122,518.2853933074281,1052.521428746978,982.647909978241,1124.490715664437,
+acoustic_k1_shapley,Shapley share % AAV,day 90,98.84148477275511,92.12884197266393,105.95957417829878,99.09790263752456,92.51911101317833,105.87401682679008,share CI = Shapley CI / point total benefit
+acoustic_k1_shapley,Shapley FUS,day 90,0.0682086900649305,0.028411013671576762,0.1458191483745305,1.034987856526148,0.6032452017929131,1.4938278473975297,
+acoustic_k1_shapley,Shapley share % FUS,day 90,0.01394475678432362,0.00580841935637655,0.029811634802608622,0.09744706666842097,0.05679726097833102,0.14064816405197425,share CI = Shapley CI / point total benefit
+acoustic_k1_shapley,total tri-modal benefit,day 90,489.1350284546315,,,1062.1026285458727,,,
+acoustic_k1_shapley,Shapley SRT,day 180,8.905700731161062,8.413167761169307,9.43911766456956,18.15216900926752,16.886329805516393,19.55415110853884,
+acoustic_k1_shapley,Shapley share % SRT,day 180,2.58135442472759,2.438591693327488,2.7359675430935306,1.3139650894371868,1.2223359005661063,1.4154491343200803,share CI = Shapley CI / point total benefit
+acoustic_k1_shapley,Shapley AAV,day 180,336.07738727220084,307.39583525340856,367.89801326616697,1363.2835773670067,1215.707657943328,1524.7419531669486,
+acoustic_k1_shapley,Shapley share % AAV,day 180,97.41342954075222,89.09996230816179,106.63677043067422,98.68280902126584,88.00036076589156,110.37015443381905,share CI = Shapley CI / point total benefit
+acoustic_k1_shapley,Shapley FUS,day 180,0.017995375604130004,0.0164695030088005,0.019562504595941967,0.044565025505373036,0.04058278438053549,0.04899799283572292,
+acoustic_k1_shapley,Shapley share % FUS,day 180,0.005216034520205551,0.004773753997377913,0.005670273381273286,0.003225889296978339,0.002937630311890322,0.0035467746033966243,share CI = Shapley CI / point total benefit
+acoustic_k1_shapley,total tri-modal benefit,day 180,345.00108337896603,,,1381.4803114017795,,,
+acoustic_k1_shapley,Shapley SRT,day 365,11.702968681443323,11.012225526171637,12.372242456477451,40.100676847779674,35.91669146625227,44.93390424649238,
+acoustic_k1_shapley,Shapley share % SRT,day 365,5.124957442290923,4.822467589444068,5.418045436256936,2.1817995180155974,1.9541570439632865,2.4447659823722967,share CI = Shapley CI / point total benefit
+acoustic_k1_shapley,Shapley AAV,day 365,216.6621610328237,199.65966226094207,235.6658149767214,1797.8430195467754,1478.0749230193524,2194.995893959439,
+acoustic_k1_shapley,Shapley share % AAV,day 365,94.88057132107618,87.43484665151735,103.20264073453448,97.81712783563769,80.41917015206494,119.42544016565851,share CI = Shapley CI / point total benefit
+acoustic_k1_shapley,Shapley FUS,day 365,-0.012625069624675689,-0.018370551595636657,-0.006792304466898477,0.019714847384724028,0.007823428137233654,0.03272380279406756,
+acoustic_k1_shapley,Shapley share % FUS,day 365,-0.005528763367111988,-0.008044821590297223,-0.0029744821400004033,0.0010726463467192967,0.0004256574472256357,0.0017804382064360894,share CI = Shapley CI / point total benefit
+acoustic_k1_shapley,total tri-modal benefit,day 365,228.35250464464235,,,1837.9634112419396,,,
+acoustic_k1_contrast,untreated_vs_FUS_alone,day 45,2.1065885249527126e-08,1.8405408443555873e-08,2.4106082598507327e-08,2.2964214849707786e-08,2.0053044366363794e-08,2.627667154087021e-08,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,AAV_vs_AAV_FUS,day 45,5.0701092611410425,4.939779782442101,5.202665816818413,5.629817793088543,5.487497499985661,5.7656386562965585,v2: different (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,SRT_vs_SRT_FUS,day 45,0.06181231515957563,0.059228172167310876,0.06433244703328225,0.06808545768495236,0.06526152719551387,0.07083802903143276,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,SRT_AAV_vs_tri_modal,day 45,5.123856919306526,4.989020748081523,5.248055957201028,5.6934912065699566,5.551575055160324,5.828034351940037,v2: different (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,untreated_vs_FUS_alone,day 90,2.1859020016279374e-07,1.9344356685557785e-07,2.45098523466325e-07,2.829550747662779e-07,2.501794520313183e-07,3.1764139601619946e-07,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,AAV_vs_AAV_FUS,day 90,0.10579141369654596,0.023841714165274662,0.26771289147356375,2.05837502490783,1.1921579456511402,3.1579558166186366,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,SRT_vs_SRT_FUS,day 90,0.10353986635486984,0.09873141621040454,0.10833042305320574,0.14998503460035295,0.14279396850775666,0.15711449755725632,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,SRT_AAV_vs_tri_modal,day 90,0.09996021157885888,0.02154811587953899,0.2533608170912685,2.000783256869121,1.1588051900441512,2.9905581093233793,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,untreated_vs_FUS_alone,day 180,8.581060886569958e-07,7.534488633620385e-07,9.751474860344445e-07,1.6192860448427382e-06,1.4174706998240084e-06,1.846404388849976e-06,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,AAV_vs_AAV_FUS,day 180,0.010899315640831934,0.009425536901871902,0.01251218181111212,0.011564002181905994,0.009980794694014448,0.013290761301566634,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,SRT_vs_SRT_FUS,day 180,0.07748139237161183,0.0691292357437762,0.08621390544323476,0.2350616623130702,0.20991836552689713,0.26221728305705727,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,SRT_AAV_vs_tri_modal,day 180,0.009794914700114208,0.008418295286205245,0.011236620825225864,0.010380624983076547,0.008885427063308995,0.01195677098480105,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,untreated_vs_FUS_alone,day 365,7.330042965492112e-07,6.424731750787061e-07,8.333677285996543e-07,3.3855856034392673e-06,2.905661266524362e-06,3.922507056230984e-06,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,AAV_vs_AAV_FUS,day 365,-0.03182594242129918,-0.04676906826574433,-0.01964917689396022,-0.04752660080372016,-0.07021345718825359,-0.02895429668967212,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,SRT_vs_SRT_FUS,day 365,0.012834981765693953,0.010437364961443315,0.015855547246096884,0.24990257471714258,0.20250459700887533,0.3083726617608231,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k1_contrast,SRT_AAV_vs_tri_modal,day 365,-0.028380461550517308,-0.04059915944999851,-0.017526525969927167,-0.04204683038810195,-0.05980565775615893,-0.026277737607503786,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_shapley,Shapley SRT,day 45,5.2487512059666415,5.059647687351154,5.444026959966591,6.1870488916339355,5.9591729878807485,6.416990834430031,
+acoustic_k2_shapley,Shapley share % SRT,day 45,4.360250595704349,4.203158232714148,4.5224703674734865,4.706824169581799,4.533466591480046,4.881753495809806,share CI = Shapley CI / point total benefit
+acoustic_k2_shapley,Shapley AAV,day 45,112.28532941264945,109.76347061280983,114.64446289471466,122.10283448560745,119.46972823262215,124.54349469316075,
+acoustic_k2_shapley,Shapley share % AAV,day 45,93.27783986099558,91.18287747798473,95.23762282019312,92.89025876430831,90.88711180851382,94.74700155975997,share CI = Shapley CI / point total benefit
+acoustic_k2_shapley,Shapley FUS,day 45,2.843202538861817,2.7687758889527485,2.9190820659415984,3.1585979919628926,3.079699562686632,3.238046953158048,
+acoustic_k2_shapley,Shapley share % FUS,day 45,2.3619095433000687,2.3000817233353144,2.4249442996008197,2.402917066109893,2.3428947452322135,2.4633582065229223,share CI = Shapley CI / point total benefit
+acoustic_k2_shapley,total tri-modal benefit,day 45,120.3772831574779,,,131.44848136920427,,,
+acoustic_k2_shapley,Shapley SRT,day 90,5.59824710790707,5.37872265200186,5.832079380122792,8.54362100653687,8.063428126443869,9.071411634621555,
+acoustic_k2_shapley,Shapley share % SRT,day 90,1.1444953194328522,1.0996161443193255,1.1922995581391522,0.8042451355663272,0.7590426637276421,0.8539281733450198,share CI = Shapley CI / point total benefit
+acoustic_k2_shapley,Shapley AAV,day 90,483.473673727918,450.64346250921074,518.294845914497,1052.6291769247978,982.7227593714987,1124.6125415178633,
+acoustic_k2_shapley,Shapley share % AAV,day 90,98.84046666483687,92.12871879955738,105.95924292042882,99.08818455889238,92.50761453839488,105.864265891547,share CI = Shapley CI / point total benefit
+acoustic_k2_shapley,Shapley FUS,day 90,0.07355777401727437,0.029618443003510936,0.1592740829098479,1.1427360657332504,0.6637069113118945,1.650751772943392,
+acoustic_k2_shapley,Shapley share % FUS,day 90,0.015038015730274456,0.006055139891650828,0.03256169991850009,0.1075703055412917,0.06247737984350386,0.15539185111341394,share CI = Shapley CI / point total benefit
+acoustic_k2_shapley,total tri-modal benefit,day 90,489.14547860984237,,,1062.3155339970679,,,
+acoustic_k2_shapley,Shapley SRT,day 180,8.905660553719722,8.41313176497264,9.439075066148561,18.152125965959346,16.886288906910234,19.55410747383703,
+acoustic_k2_shapley,Shapley share % SRT,day 180,2.58133478907266,2.4385737115149,2.735946727134198,1.3139608973772552,1.2223319388100513,1.4154448163216178,share CI = Shapley CI / point total benefit
+acoustic_k2_shapley,Shapley AAV,day 180,336.0779412576957,307.3963214752767,367.89857855563434,1363.2841646136612,1215.7082201580408,1524.7425173809854,
+acoustic_k2_shapley,Shapley share % AAV,day 180,97.41328859048613,89.0998274491462,106.63660420780145,98.68277069447369,88.00032937758111,110.37010486618732,share CI = Shapley CI / point total benefit
+acoustic_k2_shapley,Shapley FUS,day 180,0.01854945618766616,0.01697451592823664,0.02014122266656528,0.045152452061605196,0.04117719804364792,0.049612381643522475,
+acoustic_k2_shapley,Shapley share % FUS,day 180,0.0053766204412094105,0.004920118864728542,0.005837999152342274,0.0032684081490459583,0.0029806551692278926,0.003591244883800056,share CI = Shapley CI / point total benefit
+acoustic_k2_shapley,total tri-modal benefit,day 180,345.0021512676031,,,1381.4814430316821,,,
+acoustic_k2_shapley,Shapley SRT,day 365,11.703099827419189,11.012353764980936,12.372389527240628,40.10088524572079,35.916921335596705,44.93407362451989,
+acoustic_k2_shapley,Shapley share % SRT,day 365,5.125087456512539,4.822592046540598,5.418186575199996,2.1818165378046057,1.95417463920935,2.444781563902482,share CI = Shapley CI / point total benefit
+acoustic_k2_shapley,Shapley AAV,day 365,216.66047842492964,199.65750081516666,235.66469052614147,1797.8405222095994,1478.0715654606292,2194.9930353411064,
+acoustic_k2_shapley,Shapley share % AAV,day 365,94.88117820682409,87.43513839205677,103.20360991270685,97.8172466681581,80.41919687857451,119.42559560787258,share CI = Shapley CI / point total benefit
+acoustic_k2_shapley,Shapley FUS,day 365,-0.014307596530917028,-0.02066625108976332,-0.00785697114457816,0.017217886810082433,0.004570049033233658,0.031055038158978233,
+acoustic_k2_shapley,Shapley share % FUS,day 365,-0.006265663336618369,-0.00905028119004276,-0.0034407690999025222,0.0009367940372910938,0.0002486480908884963,0.001689648381132488,share CI = Shapley CI / point total benefit
+acoustic_k2_shapley,total tri-modal benefit,day 365,228.3492706558179,,,1837.9586253421303,,,
+acoustic_k2_contrast,untreated_vs_FUS_alone,day 45,2.3400646540494564e-08,2.0445552454617653e-08,2.6776478243561996e-08,2.5509281158520026e-08,2.227521478914696e-08,2.918760852566038e-08,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,AAV_vs_AAV_FUS,day 45,5.630459123743203,5.485785071421496,5.777637128982724,6.252321119442762,6.094304857898435,6.403115864827164,v2: different (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,SRT_vs_SRT_FUS,day 45,0.061812317492376964,0.05922817459523062,0.0643324493007041,0.06808546022881189,0.06526152984416111,0.0708380315056616,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,SRT_AAV_vs_tri_modal,day 45,5.683471872567087,5.533849457962378,5.821362048451481,6.315590660543501,6.158027834761959,6.464963707804776,v2: different (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,untreated_vs_FUS_alone,day 90,2.42854155132477e-07,2.1494337517502515e-07,2.723060983083059e-07,3.143592688559238e-07,2.7795334661817607e-07,3.529178914405406e-07,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,AAV_vs_AAV_FUS,day 90,0.11698553426445056,0.026426764023129067,0.2959421801541632,2.279053283581247,1.318728153575823,3.498008296531152,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,SRT_vs_SRT_FUS,day 90,0.1035398905514105,0.09873143959828155,0.1083304471526516,0.14998506597111685,0.14279400134680983,0.15711453023895106,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,SRT_AAV_vs_tri_modal,day 90,0.11041036678974744,0.02382832595602425,0.2797990301903701,2.2136887080642143,1.2808679304893953,3.3119852392948035,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,untreated_vs_FUS_alone,day 180,9.535938600890859e-07,8.373039409566019e-07,1.0839093469616756e-06,1.799366710031336e-06,1.5752763511578394e-06,2.0512834282442324e-06,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,AAV_vs_AAV_FUS,day 180,0.01208773620281861,0.010451841614741997,0.013875316065562911,0.012824761829790728,0.011068778997180933,0.014739707248585816,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,SRT_vs_SRT_FUS,day 180,0.07748148706107763,0.06912932303812955,0.0862140094131331,0.2350618420354796,0.20991852507598563,0.2622174813587567,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,SRT_AAV_vs_tri_modal,day 180,0.010862803337171602,0.009336540466704549,0.012461361327557142,0.011512254885748635,0.009854522892095386,0.013261602998695346,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,untreated_vs_FUS_alone,day 365,8.147460503238335e-07,7.143445688502226e-07,9.264157613042556e-07,3.7627397064454727e-06,3.2298440905513816e-06,4.359506136552227e-06,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,AAV_vs_AAV_FUS,day 365,-0.035453369927263514,-0.05206483112975127,-0.021924215054564513,-0.05293769498942958,-0.07815323964362668,-0.032297679279485916,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,SRT_vs_SRT_FUS,day 365,0.012835061999556316,0.010437446895376307,0.015855634302840805,0.24990295076522245,0.2025049687579526,0.30837303717708087,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+acoustic_k2_contrast,SRT_AAV_vs_tri_modal,day 365,-0.03161445037494704,-0.045201568701704435,-0.019553031864402635,-0.04683273019731356,-0.0665791211635755,-0.02931160243367473,v2: equivalent (δ=2.508); v3: equivalent (δ=18.649)
+fus_gain_mapping,fus_entry_gain_scale k2,,1.6659611955222513,,,1.6659611955222513,,,mapping is GM2-model-independent; rerun identical: True
+verification,a_zero_srt_dose_baseline_synthesis,,True,,,True,,,
+verification,b_high_srt_dose_monotonic_decrease,,True,,,True,,,
+verification,c_milstein_matches_gbm_moments,,True,,,True,,,
+verification,d_fus_off_equals_fus_disabled_when_aav_srt_inactive,,True,,,True,,,
+verification,e_all_states_nonnegative_1000_reps,,True,,,True,,,
+verification_clamps,"clamp events E_expr (lower,upper)","test e, tri-modal x1000","(0, 77)",,,"(0, 77)",,,
+verification_clamps,"clamp events T4_entry (lower,upper)","test e, tri-modal x1000","(9717, 0)",,,"(9717, 0)",,,
+verification_clamps,"clamp events T4_sys (lower,upper)","test e, tri-modal x1000","(108234, 0)",,,"(108234, 0)",,,
+verification_clamps,"clamp events anti_capsid_cellular (lower,upper)","test e, tri-modal x1000","(11813, 2)",,,"(11813, 2)",,,
+verification_clamps,"clamp events anti_capsid_humoral (lower,upper)","test e, tri-modal x1000","(11797, 0)",,,"(11797, 0)",,,
+verification_clamps,"clamp events bayley_cognitive_composite (lower,upper)","test e, tri-modal x1000","(4075, 26897)",,,"(7734, 19337)",,,
+verification_clamps,"clamp events bayley_motor_composite (lower,upper)","test e, tri-modal x1000","(1791, 45727)",,,"(3656, 43638)",,,
+verification_clamps,"clamp events brain_drug (lower,upper)","test e, tri-modal x1000","(994, 0)",,,"(994, 0)",,,
+verification_clamps,"clamp events inflammation (lower,upper)","test e, tri-modal x1000","(1607966, 0)",,,"(1558128, 0)",,,
+verification_clamps,"clamp events plasma (lower,upper)","test e, tri-modal x1000","(621, 0)",,,"(621, 0)",,,
+verification_clamps,"clamp events quality_of_life (lower,upper)","test e, tri-modal x1000","(0, 21)",,,"(0, 19)",,,
+verification_clamps,"clamp events respiratory (lower,upper)","test e, tri-modal x1000","(0, 80133)",,,"(0, 75803)",,,
+external_untreated,untreated G_B mean,day 0,890.0,,,890.0,,,
+external_untreated,untreated Bayley motor mean,day 0,65.0,,,65.0,,,
+external_untreated,untreated G_B mean,day 5,856.3098599689454,,,899.993823922199,,,
+external_untreated,untreated Bayley motor mean,day 5,60.33066293707812,,,60.314550082319954,,,
+external_untreated,untreated G_B mean,day 10,798.6604331728219,,,881.7350576083269,,,
+external_untreated,untreated Bayley motor mean,day 10,58.950422487303,,,58.91334010569403,,,
+external_untreated,untreated G_B mean,day 20,738.1153290462945,,,897.3155514546124,,,
+external_untreated,untreated Bayley motor mean,day 20,57.84463714730638,,,57.506557911304085,,,
+external_untreated,untreated G_B mean,day 30,686.7896227421692,,,916.7406225897399,,,
+external_untreated,untreated Bayley motor mean,day 30,54.13361687907525,,,53.17682995775126,,,
+external_untreated,untreated G_B mean,day 50,655.6407121736797,,,1048.0058530051433,,,
+external_untreated,untreated Bayley motor mean,day 50,55.83500446849526,,,52.619697031532574,,,
+external_untreated,untreated G_B mean,day 75,465.08802310073105,,,914.4951105715248,,,
+external_untreated,untreated Bayley motor mean,day 75,58.92070572449559,,,52.550477251183125,,,
+external_untreated,untreated G_B mean,day 100,382.0654536452404,,,900.0746173803021,,,
+external_untreated,untreated Bayley motor mean,day 100,67.42945364153927,,,53.60542668294538,,,
+external_untreated,untreated G_B mean,day 150,301.15176582813285,,,960.7416224817289,,,
+external_untreated,untreated Bayley motor mean,day 150,73.78160191192019,,,53.77419757323757,,,
+external_untreated,untreated G_B mean,day 200,314.67392395669776,,,1322.6005941681426,,,
+external_untreated,untreated Bayley motor mean,day 200,80.42403281895659,,,56.435040974973255,,,
+external_untreated,untreated G_B mean,day 207,291.82305930626484,,,1240.7103377577976,,,
+external_untreated,untreated Bayley motor mean,day 207,78.79546850348979,,,55.696397298362626,,,
+external_untreated,untreated G_B mean,day 300,244.60386287883117,,,1395.779669309272,,,
+external_untreated,untreated Bayley motor mean,day 300,85.23987973938337,,,54.742731234182976,,,
+external_untreated,untreated G_B mean,day 398,244.53151251723062,,,1899.5880051790198,,,
+external_untreated,untreated Bayley motor mean,day 398,79.1972318617131,,,51.628829556714535,,,
+external_untreated,untreated G_B mean,day 500,221.2098515931944,,,1572.4939530840613,,,
+external_untreated,untreated Bayley motor mean,day 500,87.02888865056511,,,53.76918332129217,,,
+external_untreated,untreated G_B mean,day 600,226.46487250431696,,,1815.8086345384986,,,
+external_untreated,untreated Bayley motor mean,day 600,90.61614296092164,,,52.03177276607373,,,
+external_untreated,untreated G_B mean,day 730,243.24588046901908,,,2566.1545571012616,,,
+external_untreated,untreated Bayley motor mean,day 730,95.59278149576342,,,58.9636433149774,,,
+external_treated,aav_only % reduction vs own baseline 890,day84,99.61894568394915,,,99.32628387266317,,,
+external_treated,aav_only % reduction vs matched untreated,day84,99.17529483884144,,,99.37336128438247,,,
+external_treated,aav_only % reduction vs own baseline 890,day168,99.50601974127412,,,99.49485476929742,,,
+external_treated,aav_only % reduction vs matched untreated,day168,98.25800782600038,,,99.43208791327766,,,
+external_treated,srt_only % reduction vs own baseline 890,day84,50.73560876829471,,,-4.239768569068512,,,
+external_treated,srt_only % reduction vs matched untreated,day84,2.2710121737316418,,,1.4853326874241422,,,
+external_treated,srt_only % reduction vs own baseline 890,day168,63.39169585775233,,,-32.96621709496206,,,
+external_treated,srt_only % reduction vs matched untreated,day168,5.502622875027383,,,3.1414711227758056,,,
+trajectories,G_B at t_ref (end),tay-sachs,36.2350663590293,,,42.40053836696306,,,
+trajectories,G_B at 0.5 t_ref,tay-sachs,,,,,,,"v2=3.44, v3=3.50"
+trajectories,max G_B,tay-sachs,1151.3301349199287,,,1251.793388458493,,,
+trajectories,G_B at t_ref (end),sandhoff,47.7295065441338,,,56.837656782739685,,,
+trajectories,G_B at 0.5 t_ref,sandhoff,,,,,,,"v2=4.76, v3=4.85"
+trajectories,max G_B,sandhoff,1871.1789311434184,,,2010.878313410477,,,
+trajectories,G_B at t_ref (end),pompe,17.51430094714869,,,18.34735953430992,,,
+trajectories,G_B at 0.5 t_ref,pompe,,,,,,,"v2=40.68, v3=128.73"
+trajectories,max G_B,pompe,1167.067211946748,,,1353.4797817778483,,,
+trajectories,G_B at t_ref (end),krabbe_infantile,36.2350663590293,,,42.40053836696306,,,
+trajectories,G_B at 0.5 t_ref,krabbe_infantile,,,,,,,"v2=3.44, v3=3.50"
+trajectories,max G_B,krabbe_infantile,1151.3301349199287,,,1251.793388458493,,,
+trajectories,G_B at t_ref (end),gm1_infantile,20.875379841124865,,,23.591595277972807,,,
+trajectories,G_B at 0.5 t_ref,gm1_infantile,,,,,,,"v2=4.24, v3=4.31"
+trajectories,max G_B,gm1_infantile,1154.338240344425,,,1271.6165378047,,,
+trajectories,G_B at t_ref (end),mps1_hurler,41.75170779878071,,,8979.788465045594,,,
+trajectories,G_B at 0.5 t_ref,mps1_hurler,,,,,,,"v2=37.59, v3=143.41"
+trajectories,max G_B,mps1_hurler,1139.6382943377778,,,16654.766655961485,,,
+trajectories,G_B at t_ref (end),mld_late_infantile,156.19659262973607,,,904.2045067879624,,,
+trajectories,G_B at 0.5 t_ref,mld_late_infantile,,,,,,,"v2=29.79, v3=43.74"
+trajectories,max G_B,mld_late_infantile,1143.5626711952027,,,1222.718411861324,,,
+trajectories,G_B at t_ref (end),cln2,55.27947128332072,,,11931.475566823388,,,
+trajectories,G_B at 0.5 t_ref,cln2,,,,,,,"v2=28.64, v3=109.71"
+trajectories,max G_B,cln2,1139.6064158267422,,,16564.982777688045,,,
+trajectories,G_B at t_ref (end),niemann_pick_c,30.64890963520397,,,186.43392239022936,,,
+trajectories,G_B at 0.5 t_ref,niemann_pick_c,,,,,,,"v2=44.60, v3=431.50"
+trajectories,max G_B,niemann_pick_c,1137.4991833422637,,,11812.831161032693,,,
+trajectories,G_B at t_ref (end),fabry,21.565994835799486,,,803.4739419096051,,,
+trajectories,G_B at 0.5 t_ref,fabry,,,,,,,"v2=8.41, v3=39.46"
+trajectories,max G_B,fabry,1119.0323893391103,,,2515.669241779829,,,
