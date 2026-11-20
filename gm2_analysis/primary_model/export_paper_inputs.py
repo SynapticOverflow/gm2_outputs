@@ -29,6 +29,9 @@ SCEN = {"as_documented": "asdocumented", "equal_width": "equalwidth", "tier1_pro
 NINE = ["tay-sachs", "sandhoff", "pompe", "gm1_infantile", "mps1_hurler", "mld_late_infantile",
         "cln2", "niemann_pick_c", "fabry"]
 ENZ_SYNTH = {"gm2_synth", "vmax_brain", "km_brain"}
+# paper's enzyme-kinetics class (user, 2026-11-19): synthesis, catalytic decay, catalytic capacity,
+# Michaelis constant, expression rate
+ENZ_KIN = ["gm2_synth", "k_T4_decay", "vmax_brain", "km_brain", "k_T4_payload"]
 DAYS = [45, 90, 180, 365]
 README = []
 J = lambda p: json.load(open(p))
@@ -149,13 +152,21 @@ write(cd, "crossdisease_nine.csv", "cross-disease Sobol (first+total order, calc
 sm = []
 for sc in SCEN:
     s = cd[cd.prior == sc]; ts = s[s.disease == "tay-sachs"].dominant_parameter.iloc[0]
-    sm.append({"prior": sc, "n_diseases": len(s), "enzyme_synthesis_set": "gm2_synth|vmax_brain|km_brain",
-               "n_enzyme_synthesis_dominant": int(s.dominant_parameter.isin(ENZ_SYNTH).sum()),
+    sm.append({"prior": sc, "n_diseases": len(s),
+               "enzyme_kinetics_class": "|".join(ENZ_KIN),
+               "n_enzyme_kinetics_dominant": int(s.dominant_parameter.isin(ENZ_KIN).sum()),
+               "exceptions_enzyme_kinetics": "; ".join(
+                   f"{r.disease}({r.dominant_parameter}, ST={r.ST_dom:.3f})" for r in s.itertuples() if r.dominant_parameter not in ENZ_KIN) or "none",
+               "enzyme_synthesis_narrow_set": "gm2_synth|vmax_brain|km_brain",
+               "n_enzyme_synthesis_narrow_dominant": int(s.dominant_parameter.isin(ENZ_SYNTH).sum()),
                "tay_sachs_dominant": ts, "diseases_differing_from_tay_sachs": "; ".join(
                    f"{r.disease}({r.dominant_parameter})" for r in s.itertuples() if r.dominant_parameter != ts),
+               "dominant_not_separated_from_second": "; ".join(
+                   f"{r.disease}({r.dominant_parameter} {r.ST_dom:.3f} vs {r.second_parameter} {r.ST_second:.3f})"
+                   for r in s.itertuples() if r.ST_dom_lo <= r.ST_second) or "none",
                "dominant_by_disease": "; ".join(f"{r.disease}:{r.dominant_parameter}" for r in s.itertuples())})
 write(pd.DataFrame(sm), "crossdisease_dominant_summary.csv",
-      "per prior: how many of nine diseases have an enzyme/synthesis parameter (gm2_synth, vmax_brain, km_brain) dominant; which differ from Tay-Sachs",
+      "per prior: how many of nine diseases have a dominant (max ST) parameter in the paper's enzyme-kinetics class (gm2_synth, k_T4_decay, vmax_brain, km_brain, k_T4_payload), exceptions; also the narrow enzyme/synthesis set; dominant not separated = ST_dom - ST_conf <= second ST",
       "from crossdisease_nine.csv", "noise 42", "9 diseases")
 write(pd.DataFrame(dist), "raw_output_distributions.csv",
       "raw Sobol outputs Y (day-t_max brain GM2) per disease and prior: quantiles, Gaussian KDE on 128-point grid, mean, SD, n",
