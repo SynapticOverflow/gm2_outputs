@@ -1,5 +1,7 @@
 # Sobol rigor checks (Parts B and C), model M3
 
+> **Update 2026-11-21 (prompt #4).** C1-C9 were not rerun: the 2026-11-20 runs already used the requested design (D=14, three priors, M3, N=256, noise seeds 0-9, 10 sample seeds, N=2048/4096 single path, 2 dummies, Morris r=50, untreated/AAV arms). This update adds rank 6 and P(rank 1..6) to C2, answers the S2 question in C6, adds the 40-noise-seed ST for every parameter, and adds Part D (D1, D2). New job: 3602205 (1 node, 0:01:09 = **0.02 node-h**), plus 10 login-node runs for the D2 check. Running total: 2.44 node-h. Some CSVs were renamed (see README).
+
 Date: 2026-11-20. Default model M3 = `gm2_model_v3_m3.py` (v3 with sigma_g 0.01, sha256 81c2ce15c561e086...).
 `gm2_model_v2.py` was not modified (sha256 6693427f... checked at the start and end of every job).
 Code: `gm2_analysis/sobol_rigor/`. Raw outputs (X, Y, per-seed Y): `$SCRATCH/gm2_m3_outputs/sobol_rigor/` (not in git).
@@ -89,7 +91,14 @@ with P >= 0.999. Ranks 3-5 are not resolved: in run C's bootstrap, each of the t
 4 or 5 with probability 0.17-0.51.
 *Supports* the top-2 ranks and the top-5 set. *Drops* any ordering within ranks 3-5.
 
-### C3. Larger N, single path (`rigor_c3_large_n.csv`, 295 k runs, 0.17 node-h)
+**Addendum 2026-11-21: rank 6 and the 40-seed design** (`rigor_c2_rank_probabilities_1to6.csv`, no runs).
+t4_dose_total is rank 6 with P = 0.997-1.000 in every source and prior. Its magnitude is not stable, though. The
+as_documented ST is 0.071 [0.056, 0.089] at 10 noise seeds but **0.029 [0.023, 0.036] at 40**, outside run C's
+CI (tier1_promotion: 0.077 -> 0.027; equal_width: 0.018 -> 0.007). With 40 noise seeds, k_T4_decay is rank 3 with
+P = 0.984-0.987 in all priors. km_brain vs k_T4_payload (ranks 4/5) is still a coin toss (P 0.47-0.83).
+*Supports* rank 6 as a rank, and rank 3 = k_T4_decay at 40 seeds. *Drops* the 0.071 dose value. *Drops* any 4-vs-5 ordering.
+
+### C3. Larger N, single path (`sobol_rigor_convergence.csv`, 295 k runs, 0.17 node-h)
 N=2048 and 4096 were run with second order off, noise path seed 42 and sample seed 20260816. This extends the
 N=64-1024 convergence grid exactly. In this single-path design, km_brain (rank 4) and k_T4_payload (rank 5) hold
 their ranks at every N from 64 to 4096 in all priors, so ranks 4-5 settle.
@@ -106,7 +115,7 @@ Only the five structural-zero parameters overlap that floor (they are also exact
 (ST about 1.5e-6) sits above it but is negligible. Real-parameter ST values are within 0.025 of run C.
 *Supports* the findings, but the dummy floor is uninformative under CRN.
 
-### C5. Estimators (`rigor_c5_estimators.csv`, no runs)
+### C5. Estimators (`sobol_rigor_estimators.csv`, no runs)
 The run C samples were re-analysed with 5 S1 and 4 ST variance-based estimators, plus delta and PAWN. The
 largest disagreement is gm2_synth ST: 0.435 with Jansen (SALib) vs 0.346 with Homma-Saltelli (equal_width;
 0.085-0.089 in all priors). For S1 the largest is 0.098 (vmax_brain).
@@ -123,7 +132,16 @@ and never with a CI entirely below 0. No ST is negative. Every per-parameter ST 
 single parameter shows a significant interaction.
 *Supports* the analysis.
 
-### C7. Seed-averaging adequacy (`rigor_c7_noise_seed_count.csv`, 691 k runs, 0.39 node-h)
+**Addendum 2026-11-21: S2 for the structural-zero pairs** (`rigor_c6_s2_structural_zero_artifact.csv`, no runs).
+For each zero parameter k, Y(AB_k) equals Y(A) bit for bit (common random numbers). SALib's Saltelli-2002 S2 estimator
+then reduces algebraically to S2(j,k) = S1_mirror(j) - S1_SALib(j), with S1_mirror(j) = mean(A(BA_j - B))/Var. This
+term does not depend on k, which is why every zero pair with j shows the same value (vmax_brain: 0.047). The identity
+was verified to 1e-16 on all 135 (j, k, prior) cells. The true S2 is exactly 0: it is the gap between two estimators of
+the same S1(j). Every such CI includes 0 (vmax_brain 0.047 +- 0.125). This is a known property of this estimator,
+not an interaction. These pairs should be reported as structurally zero and dropped from any S2 table or figure.
+*Drops* S2 for every pair involving inf_threshold, k_inf, k_res, rho_g or rho_i.
+
+### C7. Seed-averaging adequacy (`sobol_rigor_noiseseeds.csv`, 691 k runs, 0.39 node-h)
 Noise seeds 10-39 were added on run C's X. The top-5 set is the same in every disjoint subset for K >= 10 seeds
 (87.5% of subsets at K=5).
 
@@ -135,13 +153,13 @@ k_T4_decay 0.158, km_brain 0.119, k_T4_payload 0.118.
 *Weakens* run C's CIs, because they leave out noise-seed uncertainty, and any rank 3-5 claim. Use 20 or more
 noise seeds for magnitudes.
 
-### C8. Morris screening (`rigor_c8_morris.csv`, 22.5 k runs, 0.02 node-h)
+### C8. Morris screening (`morris_screening.csv`, 22.5 k runs, 0.02 node-h)
 Morris with r=50 trajectories and 4 levels agrees with Sobol: Spearman(mu*, ST) = 0.986 / 1.000 / 0.986. Ranks
 1-2 and the top-5 set are the same, and the five structural zeros have mu* = 0 exactly. No disagreements were
 flagged; the only differences are swaps within ranks 3-5.
 *Supports* the Sobol results.
 
-### C9. Arm and endpoint (`rigor_c9_arms.csv`, 461 k runs, 0.25 node-h)
+### C9. Arm and endpoint (`sobol_arms.csv`, 461 k runs, 0.25 node-h)
 From the code (task10 `_eval` -> `run_single`), the main Sobol uses only the tri-modal arm: SRT 3 mg/d, AAV dose
 t4_dose_total at day 30, and FUS on days 30/60/90. The endpoint is Tay-Sachs day-365 brain GM2.
 
@@ -150,6 +168,29 @@ arm, gm2_synth explains nearly everything (ST 0.996); vmax_brain is 0.003, k_T4_
 initial enzyme level E0 = 0.02), and every other parameter is at most 1e-5. These values are identical across
 priors.
 *Supports* the result for treated arms; the ranking is specific to treatment.
+
+---
+
+## Part D (exports, M3)
+
+### D1. Per-seed factorial raw values (`factorial_raw_per_seed.csv`, 24 re-runs)
+The 8-arm x 200-seed day-365 brain GM2 values were exported from the M3 factorial JSON
+(rundir_m3/data/factorial_arms_shapley.json, job 3596127). Seeds 0-199 are matched across arms. The arm means equal
+factorial_8arms.csv at day 365. Seeds 0, 1 and 199 of every arm were re-run, and all 24 are bit-identical to the JSON.
+
+### D2. Tri-modal state trajectories to day 730 (`trajectories_tay_sachs_states.csv`, 50 runs, <0.01 node-h)
+Mean brain GM2 falls to its minimum at day 100 (3.17 nmol/g; per-seed minimum: median day 100, range 80-252) and then
+rises: 24.7 at day 364, 79 at day 500, 289 at day 730. E_expr peaks at the same time (mean 4.28 at day 98; per-seed
+peak median day 103) and then declines monotonically: 4.23 (day 100) -> 0.97 (364) -> 0.15 (730). T4_entry is about
+0 after day 150, so no new expression is added. The humoral response (Ab) peaks at 0.21 (day 96) and the cellular
+response (A_T) peaks at 0.11 (day 118); both then decline. In all 50 seeds, E_expr is lower and GM2 is higher at
+day 730 than at that seed's GM2 minimum.
+
+Across seeds, the size of the E_expr drop does not predict the size of the GM2 rise (r = -0.08).
+**What this shows:** the rebound starts when expression peaks and tracks its decline over time. That is consistent
+with the waning-expression explanation. In the model equations, E decays through k_T4_decay = 1/240 per day plus
+CTL clearance of 0.05 x A_T. **What it does not show:** causation. No counterfactual was run (for example, E_expr
+held at its peak, or k_T4_decay = k_ctl_clear_expr = 0).
 
 ---
 
@@ -164,6 +205,9 @@ priors.
 - The Milstein correction is implemented correctly for M3's noise (B2 T1-T3). Liver uses the same noise as
   brain under M3, with untreated CV 0.12 (B1). The saturation table is verified (B5).
 - Bootstrap CIs are conservative with respect to the choice of Sobol sample (C1).
+- t4_dose_total is rank 6 (P >= 0.997 in every source and prior; C2 addendum).
+- With 40 noise seeds, k_T4_decay is rank 3 (P >= 0.98, all priors). This can be stated only if the paper switches to the 40-seed values (C2 addendum, C7).
+- After the day-100 minimum, the burden rebound coincides with the decline of transgene expression E_expr in every seed (D2). Describe this as an association.
 
 ## Claims the paper must soften
 - **gm2_synth ST magnitude.** Run C's 0.41 is at the top of the range: 10 sample-seed replicates average 0.383
@@ -177,6 +221,8 @@ priors.
 - **The five structural-zero parameters.** They are zero for GM2 only. They do change damage, inflammation and
   the Bayley/QOL outputs (B6).
 
+- **Cause of the burden rebound.** "Waning expression" is supported by timing only, not by a counterfactual (D2).
+
 ## Claims the paper must drop
 - Any ordering of ranks 3-5 (k_T4_payload / km_brain / k_T4_decay), for example "k_T4_payload ranks third".
   The ordering is unresolved by bootstrap (C2), changes with the noise seeds (C7: k_T4_decay is third at 40
@@ -185,3 +231,6 @@ priors.
 - The old task9 benchmark prose: "untreated recovers above baseline", the "-0.01*G_B" root cause, and
   "SRT high-variance". All three are false under M3 (B3).
 - Any statement that the five structural-zero parameters do not matter for the model's clinical outputs (B6).
+- t4_dose_total ST = 0.071 as a value. It is 0.029 [0.023, 0.036] with 40 noise seeds (C2 addendum).
+- S2 values for any pair involving the five structural-zero parameters (the identical 0.047s). They are an estimator artifact; the true value is 0 (C6 addendum).
+- Any ordering of km_brain vs k_T4_payload (ranks 4/5), even at 40 seeds.

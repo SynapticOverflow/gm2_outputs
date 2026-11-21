@@ -138,3 +138,20 @@ crossing day 7.1, max day 128.6, lowest value 781.5; fraction >890 at d30/60/90 
   set are robust; ranks 3-5 are not (k_T4_decay ST 0.116 at 10 seeds -> 0.158 at 40, outside run C's CI); run C's gm2_synth ST
   is above all 10 sample-seed replicates.
 - New tarball results_paper_inputs_rigor.tar.gz (the earlier results_paper_inputs.tar.gz is untouched; neither is in git).
+
+---
+
+## 2026-11-21 — Prompt #4 (Sobol rigor C1-C9 + Part D), M3
+- C1-C9 had already run on 2026-11-20 (commit 8a074c1, 2.42 node-h) under exactly the prompt's design. Not rerun.
+  This session fills the gaps: C2 rank 6 / P(rank 1..6), C6 S2 artifact for the structural-zero pairs, D1, D2.
+- Code: gm2_analysis/sobol_rigor/part4_gapfill.py (+ part4_export.py); job script jobs/jobD_part4.slurm; outputs
+  $SCRATCH/gm2_m3_outputs/sobol_rigor/part4/ (new dir). Smoke tests (S2 only, login node, <5 s) in sobol_rigor_smoke/part4_s2{,b};
+  the first smoke compared against unstandardized Y (SALib 1.5 standardizes Y), fixed before submitting.
+- Estimate before submitting: < 0.5 node-h (development queue). Job 3602205 submitted from tmux session gm2p4.
+- Job 3602205 COMPLETED in 0:01:09 (0.02 node-h); v2/v3/M3 hashes OK at start and end.
+- D2 in-job consistency check was wrong (it compared grid index 182 = day 364 with day 365). Re-checked on the login node
+  (10 runs): 730-day run at day 365 == run_single exactly for seeds 0-4 -> d2_day365_consistency_check_v2.csv. The first file is kept, not used.
+- New finding: t4_dose_total ST 0.071 (10 noise seeds) -> 0.029 [0.023, 0.036] (40 seeds), as_documented; rank 6 stable (P>=0.997).
+- C6 S2 for structural-zero pairs = S1_mirror(j) - S1_SALib(j) exactly (1e-16): estimator artifact, true value 0.
+- Renamed rigor_c3/c5/c7/c8/c9 CSVs to the prompt-#4 names; old item-level summary -> sobol_rigor_items.csv; new
+  sobol_rigor_summary.csv is per parameter x prior. Tarball results_paper_inputs_rigor2.tar.gz (earlier tarballs untouched).
