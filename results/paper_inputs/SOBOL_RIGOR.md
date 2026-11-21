@@ -1,6 +1,8 @@
 # Sobol rigor checks (Parts B and C), model M3
 
-> **Update 2026-11-21 (prompt #4).** C1-C9 were not rerun: the 2026-11-20 runs already used the requested design (D=14, three priors, M3, N=256, noise seeds 0-9, 10 sample seeds, N=2048/4096 single path, 2 dummies, Morris r=50, untreated/AAV arms). This update adds rank 6 and P(rank 1..6) to C2, answers the S2 question in C6, adds the 40-noise-seed ST for every parameter, and adds Part D (D1, D2). New job: 3602205 (1 node, 0:01:09 = **0.02 node-h**), plus 10 login-node runs for the D2 check. Running total: 2.44 node-h. Some CSVs were renamed (see README).
+> **Decision 2026-11-21 (user):** the 10-noise-seed run-C tables (all three priors, design fixed in advance) stay the primary Sobol result. The 40-seed values are reported as a stated caveat. Only ranks 1-2 are firm; ranks 3-6 are unresolved. The lists below follow this decision.
+>
+> **Update 2026-11-21 (prompt #4).** C1-C9 were not rerun: the 2026-11-20 runs already used the requested design (D=14, three priors, M3, N=256, noise seeds 0-9, 10 sample seeds, N=2048/4096 single path, 2 dummies, Morris r=50, untreated/AAV arms). This update adds rank 6 and P(rank 1..6) to C2, answers the S2 question in C6, adds the 40-noise-seed ST for every parameter, and adds Part D (D1, D2). New job: 3602205 (1 node, 0:01:09 = **0.02 node-h**), plus 10 login-node runs for the D2 check. Running total: 2.44 node-h (plus 0.002 for the D2 counterfactual, job 3602469). Some CSVs were renamed (see README).
 
 Date: 2026-11-20. Default model M3 = `gm2_model_v3_m3.py` (v3 with sigma_g 0.01, sha256 81c2ce15c561e086...).
 `gm2_model_v2.py` was not modified (sha256 6693427f... checked at the start and end of every job).
@@ -96,7 +98,7 @@ t4_dose_total is rank 6 with P = 0.997-1.000 in every source and prior. Its magn
 as_documented ST is 0.071 [0.056, 0.089] at 10 noise seeds but **0.029 [0.023, 0.036] at 40**, outside run C's
 CI (tier1_promotion: 0.077 -> 0.027; equal_width: 0.018 -> 0.007). With 40 noise seeds, k_T4_decay is rank 3 with
 P = 0.984-0.987 in all priors. km_brain vs k_T4_payload (ranks 4/5) is still a coin toss (P 0.47-0.83).
-*Supports* rank 6 as a rank, and rank 3 = k_T4_decay at 40 seeds. *Drops* the 0.071 dose value. *Drops* any 4-vs-5 ordering.
+*Supports* rank 6 as a rank. *Weakens* the 0.071 dose magnitude and any ordering within ranks 3-6; report both as a caveat on the primary 10-seed table.
 
 ### C3. Larger N, single path (`sobol_rigor_convergence.csv`, 295 k runs, 0.17 node-h)
 N=2048 and 4096 were run with second order off, noise path seed 42 and sample seed 20260816. This extends the
@@ -151,7 +153,7 @@ k_T4_decay is rank 3 in every prior. as_documented at 40 seeds: gm2_synth 0.387,
 k_T4_decay 0.158, km_brain 0.119, k_T4_payload 0.118.
 
 *Weakens* run C's CIs, because they leave out noise-seed uncertainty, and any rank 3-5 claim. Use 20 or more
-noise seeds for magnitudes.
+noise seeds for magnitudes (decision: kept as a caveat; the 10-seed tables stay primary).
 
 ### C8. Morris screening (`morris_screening.csv`, 22.5 k runs, 0.02 node-h)
 Morris with r=50 trajectories and 4 levels agrees with Sobol: Spearman(mu*, ST) = 0.986 / 1.000 / 0.986. Ranks
@@ -187,10 +189,30 @@ response (A_T) peaks at 0.11 (day 118); both then decline. In all 50 seeds, E_ex
 day 730 than at that seed's GM2 minimum.
 
 Across seeds, the size of the E_expr drop does not predict the size of the GM2 rise (r = -0.08).
-**What this shows:** the rebound starts when expression peaks and tracks its decline over time. That is consistent
-with the waning-expression explanation. In the model equations, E decays through k_T4_decay = 1/240 per day plus
-CTL clearance of 0.05 x A_T. **What it does not show:** causation. No counterfactual was run (for example, E_expr
-held at its peak, or k_T4_decay = k_ctl_clear_expr = 0).
+So the rebound starts when expression peaks and tracks its decline over time. In the model equations, E declines
+through k_T4_decay = 1/240 per day plus CTL clearance of 0.05 x A_T.
+
+### D2 follow-up: counterfactual test of the rebound cause (`rebound_counterfactual_*.csv`, 200 runs, job 3602469, 0:00:08 = 0.002 node-h)
+The design and decision rule were written into RUN_LOG.md before the run. Arms: tri-modal, nominal parameters,
+seeds 0-49 matched, 730 days. BASE (nominal); NOWANE (k_T4_decay = 0 and k_ctl_clear_expr = 0); NODECAY; NOCTL.
+Rebound = G_B(730) minus the minimum over days 60-730. BASE reproduces the D2 export exactly. Results:
+
+| arm | mean rebound (nmol/g) | ratio to BASE [95% CI] | G_B day 365 | G_B day 730 | E_expr day 730 |
+|---|---|---|---|---|---|
+| BASE | 286.4 | 1 | 25.0 | 289.1 | 0.15 |
+| NOWANE | 4.4 | **0.015 [0.011, 0.020]** | 3.5 | 6.1 | 3.36 |
+| NODECAY | 52.2 | 0.18 [0.10, 0.28] | 10.3 | 54.3 | 1.49 |
+| NOCTL | 93.8 | 0.33 [0.26, 0.40] | 9.1 | 95.9 | 0.47 |
+
+With both waning routes switched off, 98.5% of the rebound disappears. Under the pre-specified rule (ratio <= 0.10),
+**waning transgene expression causes the post-day-100 rebound in the model.** Both routes contribute: removing only
+intrinsic decay leaves 18% of the rebound, and removing only CTL clearance leaves 33%.
+
+Even in NOWANE, mean E_expr still drifts down (5.5 at day 100 to 3.4 at day 730), and a 4.4 nmol/g residual rebound
+remains. With no decay terms, that drift can come only from E's multiplicative noise (sigma_e 0.04) together with the
+state bounds; this source was not isolated.
+*Supports* stating the cause as waning expression (intrinsic decay plus CTL clearance) **within the model**. It is a
+model mechanism, not an empirical finding.
 
 ---
 
@@ -206,8 +228,7 @@ held at its peak, or k_T4_decay = k_ctl_clear_expr = 0).
   brain under M3, with untreated CV 0.12 (B1). The saturation table is verified (B5).
 - Bootstrap CIs are conservative with respect to the choice of Sobol sample (C1).
 - t4_dose_total is rank 6 (P >= 0.997 in every source and prior; C2 addendum).
-- With 40 noise seeds, k_T4_decay is rank 3 (P >= 0.98, all priors). This can be stated only if the paper switches to the 40-seed values (C2 addendum, C7).
-- After the day-100 minimum, the burden rebound coincides with the decline of transgene expression E_expr in every seed (D2). Describe this as an association.
+- In the model, the burden rebound after about day 100 is caused by waning transgene expression. Switching off intrinsic decay and CTL clearance removes 98.5% of it (ratio 0.015 [0.011, 0.020]; pre-specified test). Both routes contribute (D2 follow-up).
 
 ## Claims the paper must soften
 - **gm2_synth ST magnitude.** Run C's 0.41 is at the top of the range: 10 sample-seed replicates average 0.383
@@ -215,22 +236,23 @@ held at its peak, or k_T4_decay = k_ctl_clear_expr = 0).
   from both the sample and the noise seeds (C1, C5, C7).
 - **Meaning of the CIs.** State that they cover Sobol-sample variation only, not noise-seed variation (C7).
 - **Seed-42 (single-path) tables.** Ranks 1-3 are tied even at N=4096. Present them as a sensitivity check (C3).
+- **Noise-seed caveat on the primary (10-seed) table (state it in the text).** With 40 noise seeds, t4_dose_total ST falls from 0.071 to 0.029 [0.023, 0.036], and k_T4_decay rises from 0.116 to 0.158 and becomes rank 3 (P >= 0.98). Both 40-seed values are outside the 10-seed CIs. Ranks 1-2 and the top-5 set are unchanged. This is consistent with ranks 3-6 being unresolved (C2 addendum, C7).
+- **Magnitudes for ranks 3-6.** Present the 10-seed values as estimates with the caveat above, not as precise values.
 - **Scope of the rankings.** They apply to treated arms only; untreated variation is almost entirely gm2_synth (C9).
 - **Absolute tri-modal endpoints at dt 0.2.** They are about 2.4% (about 0.7 nmol/g) below a dt 0.0125
   reference. Shapley shares and contrasts are unaffected in practice (B2).
 - **The five structural-zero parameters.** They are zero for GM2 only. They do change damage, inflammation and
   the Bayley/QOL outputs (B6).
 
-- **Cause of the burden rebound.** "Waning expression" is supported by timing only, not by a counterfactual (D2).
+- **Cause of the burden rebound.** Say "in the model". The waning rate depends on k_T4_decay = 1/240 per day and the CTL parameters, which are assumptions. The timing of the rebound inherits their uncertainty (D2 follow-up).
 
 ## Claims the paper must drop
 - Any ordering of ranks 3-5 (k_T4_payload / km_brain / k_T4_decay), for example "k_T4_payload ranks third".
   The ordering is unresolved by bootstrap (C2), changes with the noise seeds (C7: k_T4_decay is third at 40
   seeds), and differs between estimators and Morris (C5, C8).
-- Run C's k_T4_decay ST and CI as a final value (0.116 [0.095, 0.139]). The 40-seed value, 0.158, lies outside it (C7).
 - The old task9 benchmark prose: "untreated recovers above baseline", the "-0.01*G_B" root cause, and
   "SRT high-variance". All three are false under M3 (B3).
 - Any statement that the five structural-zero parameters do not matter for the model's clinical outputs (B6).
-- t4_dose_total ST = 0.071 as a value. It is 0.029 [0.023, 0.036] with 40 noise seeds (C2 addendum).
+- Any reading of the 10-seed dose (0.071) or decay (0.116) ST as precise, or any claim built on decay < payload or dose >> 0.03 (C2 addendum, C7).
 - S2 values for any pair involving the five structural-zero parameters (the identical 0.047s). They are an estimator artifact; the true value is 0 (C6 addendum).
 - Any ordering of km_brain vs k_T4_payload (ranks 4/5), even at 40 seeds.

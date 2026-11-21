@@ -155,3 +155,18 @@ crossing day 7.1, max day 128.6, lowest value 781.5; fraction >890 at d30/60/90 
 - C6 S2 for structural-zero pairs = S1_mirror(j) - S1_SALib(j) exactly (1e-16): estimator artifact, true value 0.
 - Renamed rigor_c3/c5/c7/c8/c9 CSVs to the prompt-#4 names; old item-level summary -> sobol_rigor_items.csv; new
   sobol_rigor_summary.csv is per parameter x prior. Tarball results_paper_inputs_rigor2.tar.gz (earlier tarballs untouched).
+
+### 2026-11-21 — D2 follow-up: rebound-cause counterfactual (PRE-SPECIFIED before any run)
+- Design: Tay-Sachs tri-modal, nominal M3 params, seeds 0-49 matched across arms, dt 0.2, 730 days.
+  Arms: BASE (nominal); NOWANE (k_T4_decay = 0 and k_ctl_clear_expr = 0, so E_expr cannot decline except via its noise);
+  NODECAY (k_T4_decay = 0 only); NOCTL (k_ctl_clear_expr = 0 only). Parameter overrides only; model file untouched.
+- Rebound per seed = G_B(730) - min_{t in [60, 730]} G_B(t). Primary endpoint: mean rebound in NOWANE / mean rebound in BASE.
+- Decision rule (fixed now): ratio <= 0.10 -> "waning expression causes the rebound (in the model)";
+  0.10-0.50 -> "main but not sole cause"; > 0.50 -> "waning is not the main cause". Paired 95% bootstrap CI on the ratio (B=2000, seed 20261121).
+- Secondary (descriptive only): NODECAY and NOCTL ratios split the two waning routes.
+- Decision from user (same day): 10-seed Sobol tables stay primary; 40-seed results reported as a caveat. Renames approved.
+- Job 3602469 COMPLETED 0:00:08 (0.002 node-h); hashes OK; BASE == D2 export (assert passed).
+  Result: NOWANE/BASE rebound ratio 0.015 [0.011, 0.020] -> pre-specified verdict "waning expression causes the rebound (in the model)".
+  NODECAY 0.18 [0.10, 0.28]; NOCTL 0.33 [0.26, 0.40]. Residual E_expr drift in NOWANE (5.5 -> 3.4) not isolated.
+- SOBOL_RIGOR.md claims reworded to the decision: 10-seed tables primary, 40-seed values as a caveat.
+- Tarball results_paper_inputs_rigor3.tar.gz (rigor2 left as built).
