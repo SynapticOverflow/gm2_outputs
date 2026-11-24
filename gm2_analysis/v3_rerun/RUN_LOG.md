@@ -232,3 +232,14 @@ crossing day 7.1, max day 128.6, lowest value 781.5; fraction >890 at d30/60/90 
   k_T4_decay 0.116->0.158 / 0.118->0.161 / 0.113->0.158; t4_dose_total 0.071->0.029 / 0.018->0.007 / 0.077->0.027.
 - Pre-specified stability (same rank at 10 and 40 AND P(rank) >= 0.95 at 40): ranks 1, 2, 6 stable in all three priors; rank 3 NOT stable
   (k_T4_decay P = 0.984-0.987 at 40 seeds but it was rank 4 at 10 seeds); ranks 4-5 NOT stable (km_brain vs k_T4_payload, P 0.52-0.83).
+
+### Task 3 — housekeeping and tests
+- Commits (local, branch fix-gm2-loss-terms, not pushed): a9bfd0a (pipeline files left untracked: archive/trajectory_driver.py and task9b_*,
+  which stage_rundir.py copies, task9b byte-identical to aadce80 on main; bayley_motor_untreated.py; .gitignore), 1063b43 (rebound_cause/,
+  sobol_40seed.py, tests/), a142ff4 (Task 1/2 CSVs + docs), then RELEASE_READINESS.md.
+- New test: tests/test_release_suite.py, including the no-identical-disease-output test, which did not exist anywhere before (not on main either).
+- Full suite once at the end: job 3611503 (submitted afterany:3611479; development, 0:01:52). pytest 13/13 passed + v3 suite (full, 1000 reps)
+  5/5 passed = 18 passed, 0 failed. Logs $SCRATCH/gm2_m3_outputs/tests_3611503/.
+- A scancel of the queued test job (to make its pytest step non-fatal under set -e) was blocked by the permission system; the job ran
+  unchanged, and the script in git is the one that ran.
+- origin/main has 20 commits not on this branch; `git merge-tree --write-tree HEAD origin/main` reports no conflicts (nothing merged).
