@@ -243,3 +243,10 @@ crossing day 7.1, max day 128.6, lowest value 781.5; fraction >890 at d30/60/90 
 - A scancel of the queued test job (to make its pytest step non-fatal under set -e) was blocked by the permission system; the job ran
   unchanged, and the script in git is the one that ran.
 - origin/main has 20 commits not on this branch; `git merge-tree --write-tree HEAD origin/main` reports no conflicts (nothing merged).
+
+### Task 4 — final tarball
+- ~/gm2_outputs/results_paper_inputs_final.tar.gz (894 KB, 111 files; untracked via .gitignore): results/paper_inputs/ + results/paper_inputs_v3default/.
+- tar tzf: both directories present; every CSV named in either README is present (68 + 36; the one v3default row marked NOT PRODUCED is absent
+  as documented); all earlier tarball files present, the 5 files renamed on 11-21 under their new names (byte-identical to the old copies).
+  Earlier tarballs unchanged (sha256 before/after identical).
+- End: v2 sha256 6693427fa909a0a9… OK. Prompt #5 compute: Task 1 job 3611479 (0:00:10) + test job 3611503 (0:01:52) = 0.034 node-h on 1 node each; Task 2 no new runs.
