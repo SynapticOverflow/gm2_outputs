@@ -170,3 +170,65 @@ crossing day 7.1, max day 128.6, lowest value 781.5; fraction >890 at d30/60/90 
   NODECAY 0.18 [0.10, 0.28]; NOCTL 0.33 [0.26, 0.40]. Residual E_expr drift in NOWANE (5.5 -> 3.4) not isolated.
 - SOBOL_RIGOR.md claims reworded to the decision: 10-seed tables primary, 40-seed values as a caveat.
 - Tarball results_paper_inputs_rigor3.tar.gz (rigor2 left as built).
+
+---
+
+## 2026-11-24 — Prompt #5 (final TACC pass), M3 primary
+- Start: v2 sha256 6693427fa909a0a9… OK. Branch fix-gm2-loss-terms, HEAD 0941b1a. Work run from tmux session `gm2p5`.
+
+### Task 1 — rebound-cause test (PRE-SPECIFIED here before any run)
+- New code only: `gm2_analysis/rebound_cause/m3_counterfactual.py` (copy of M3 `simulate_milstein` loop with flags;
+  imports M3 read-only from the staged rundir; v2/v3/M3 files untouched). Flags off must reproduce
+  `m3.simulate_milstein` bit-for-bit (all 50 seeds, all 17 states) and the D2 export `part4/d2_traj_perseed.npy` exactly.
+- Design: Tay-Sachs, tri-modal (SRT 3 mg/d, AAV dose 1, DEFAULT_FUS_EVENTS), nominal M3 params, dt 0.2, 730 d, noise seeds 0-49
+  matched across arms (same RNG stream; the full dW vector is still drawn every step in every arm).
+- Arms (primary): (a) BASE; (b) HOLD_E: from t > 100 d, E_expr fixed at that seed's own E_expr(day 100) (drift and noise for E removed);
+  (c) NODECAY: k_T4_decay = 0; (d) NOIMMUNE: all immune-mediated loss off = k_ctl_clear_expr = 0 AND c_hum_suppress = 0 AND
+  c_cell_suppress = 0; (e) NODECAY+NOIMMUNE.
+  Model note: there is no antibody-driven *expression* loss term in M3. Humoral Ab only suppresses vector entry (c_hum_suppress);
+  CTL both suppresses entry (c_cell_suppress) and clears expressing cells (k_ctl_clear_expr). (d) therefore switches off every immune route.
+  Descriptive sub-arms (not used for the verdict): (d1) AB_ENTRY_OFF: c_hum_suppress = 0 only; (d2) CTL_CLEAR_OFF: k_ctl_clear_expr = 0 only.
+- Caveat fixed in advance: (c), (d), (e) also change dynamics before day 100 (E is higher at day 100); (b) is identical to BASE up to day 100 by construction.
+- Endpoints: brain GM2 mean and SD at days 100, 365, 730; rebound_i = G(730) - G(100) per seed.
+  Per arm: mean rebound with 95% t-CI over seeds. Paired vs BASE: mean difference (arm - BASE) with 95% paired t-CI;
+  % reduction = 1 - mean_arm/mean_BASE with paired bootstrap 95% CI (B = 2000, seed 20261124).
+- Wording rule (fixed now): "abolishes" if the arm's rebound 95% CI includes 0 or lies entirely below 0; "reduces by X%" if the paired
+  difference CI lies entirely below 0 but the arm's rebound CI is above 0; "does not reduce" if the paired difference CI includes 0 or is above 0.
+
+### Task 2 — 40-noise-seed Sobol, all three priors (PRE-SPECIFIED)
+- Compute estimate: seeds 10-39 for all three priors were already simulated on 2026-11-20 (c7_noise_seeds, job 3598904; same run-C X,
+  N=256, D=14, sample seed 20260816, M3 hash recorded in meta). Seeds 0-9 = run C per-seed Y (job 3596127). New simulation needed: 0 node-h.
+  Analysis only (SALib, B=1000, seed 8162026), run on the login node in tmux (seconds).
+- Checks before use: X in seedsens == X regenerated from the sample seed; the c7 meta model sha = M3 sha; mean of the run-C per-seed Y == the saved run-C Y;
+  recomputing the 10-seed analysis reproduces the paper 10-seed CSV ST/S1/CIs exactly.
+- "Stable at 40 seeds" for rank r (r = 3..6): the same parameter holds rank r at 10 and at 40 seeds AND its bootstrap P(rank = r) >= 0.95 at 40 seeds
+  (joint resamples of ST). Otherwise "not stable" (both numbers reported).
+
+### Task 1 — results (job 3611479, development, 0:00:10 wall, 0.003 node-h; 400 runs incl. 50 M3 reference runs; hashes OK start/end)
+- Equivalence (rebound_cause_equivalence_check.csv): flag off == m3.simulate_milstein bit-for-bit (all 17 states, 50 seeds x 3651 steps);
+  == D2 export bit-for-bit; HOLD_E == BASE up to day 100 bit-for-bit; c_NODECAY / d2_CTL_CLEAR_OFF day-730 G_B equal the 2026-11-21
+  NODECAY / NOCTL runs to <= 6e-14 (CSV float repr).
+- Brain GM2 mean (SD) d100 / d365 / d730, rebound d730-d100 mean [95% t-CI], % reduction vs BASE [paired bootstrap CI]:
+  (a) BASE 3.17 (0.62) / 25.0 (19.4) / 289.1 (198.7); rebound 285.9 [229.4, 342.4]; rebound > 0 in 50/50 seeds.
+  (b) HOLD_E 3.17 (0.62) / 3.21 (0.59) / 3.21 (0.64); rebound 0.04 [-0.02, 0.10]; 99.99% [99.97, 100.01] -> ABOLISHES (rule).
+  (c) NODECAY 2.80 / 10.3 / 54.3; rebound 51.5 [18.8, 84.2]; 82.0% [71.8, 89.9] -> reduces.
+  (d) NOIMMUNE 2.75 / 9.0 / 95.2; rebound 92.5 [66.1, 118.9]; 67.6% [60.1, 74.2] -> reduces.
+  (e) NODECAY+NOIMMUNE 2.41 / 3.49 / 6.09; rebound 3.68 [2.13, 5.22]; 98.7% [98.2, 99.1] -> reduces (CI excludes 0, so not "abolishes").
+  Descriptive: (d1) Ab entry suppression off: rebound +0.14% LARGER (paired diff +0.40 [0.21, 0.59]) -> no reduction;
+  (d2) CTL clearance off: 67.4% [60.4, 74.3], i.e. all of (d)'s effect is the CTL expression-clearance term.
+- Caveats: the held value is each seed's own E(day 100), on average 82% of that seed's peak E (range 47-97%; per-seed peak day 75-252,
+  median 101.7), not literally each seed's peak. (c)-(e) also raise E and lower G_B before day 100. In (e) E still drifts 5.55 -> 3.37
+  (noise + expr_cap clamp; not isolated). Agrees with the 11-21 counterfactual (NODECAY 82%, NOCTL 67% here vs ratio 0.18 / 0.33 then).
+- Plain summary: In the model, the day-100 to day-730 brain-GM2 rebound under tri-modal therapy is driven by the loss of transgene expression:
+  freezing expression at its day-100 level abolishes it (285.9 -> 0.04 nmol/g, 99.99% reduction). Switching off intrinsic expression decay
+  removes 82% of it, switching off immune clearance removes 68% (all through CTL killing of expressing cells; antibody acts only on vector
+  entry and contributes nothing), and switching off both removes 98.7%. This is a mechanism statement about the model, not evidence about patients.
+
+### Task 2 — results (no new simulation; analysis on login node in tmux, < 1 min)
+- Input checks 18/18 pass (sobol_40seed_checks.csv; 6 per prior); the 10-seed recompute reproduces the paper 10-seed CSVs to <= 1.1e-16.
+- Top 6 at 40 seeds, every prior: gm2_synth, vmax_brain, k_T4_decay, km_brain, k_T4_payload, t4_dose_total.
+  At 10 seeds rank 3 was k_T4_payload (as_documented, tier1) or km_brain (equal_width), and k_T4_decay was 4th.
+- ST 10 -> 40 (as_doc / equal / tier1): gm2_synth 0.407->0.387 / 0.435->0.401 / 0.408->0.393; vmax_brain 0.240->0.249 / 0.254->0.258 / 0.239->0.252;
+  k_T4_decay 0.116->0.158 / 0.118->0.161 / 0.113->0.158; t4_dose_total 0.071->0.029 / 0.018->0.007 / 0.077->0.027.
+- Pre-specified stability (same rank at 10 and 40 AND P(rank) >= 0.95 at 40): ranks 1, 2, 6 stable in all three priors; rank 3 NOT stable
+  (k_T4_decay P = 0.984-0.987 at 40 seeds but it was rank 4 at 10 seeds); ranks 4-5 NOT stable (km_brain vs k_T4_payload, P 0.52-0.83).

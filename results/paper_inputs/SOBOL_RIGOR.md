@@ -4,6 +4,8 @@
 >
 > **Update 2026-11-21 (prompt #4).** C1-C9 were not rerun: the 2026-11-20 runs already used the requested design (D=14, three priors, M3, N=256, noise seeds 0-9, 10 sample seeds, N=2048/4096 single path, 2 dummies, Morris r=50, untreated/AAV arms). This update adds rank 6 and P(rank 1..6) to C2, answers the S2 question in C6, adds the 40-noise-seed ST for every parameter, and adds Part D (D1, D2). New job: 3602205 (1 node, 0:01:09 = **0.02 node-h**), plus 10 login-node runs for the D2 check. Running total: 2.44 node-h (plus 0.002 for the D2 counterfactual, job 3602469). Some CSVs were renamed (see README).
 
+> **Update 2026-11-24 (prompt #5).** Full 40-noise-seed tables for all three priors are now exported in the 10-seed schema (`sobol_gm2_40seed_*.csv`, no new runs) with a per-parameter comparison (`sobol_40seed_vs_10seed.csv`). They are an adequacy check; the 10-seed tables stay primary. Pre-specified stability (same rank at 10 and 40 seeds and bootstrap P(rank) >= 0.95): ranks 1, 2 and 6 are stable in every prior; rank 3 (k_T4_decay at 40 seeds, P 0.98-0.99, but rank 4 at 10 seeds) and ranks 4-5 (km_brain vs k_T4_payload, P 0.52-0.83) are not. The rebound-cause test (`rebound_cause_test.csv`) is summarised in `gm2_analysis/v3_rerun/RUN_LOG.md`.
+
 Date: 2026-11-20. Default model M3 = `gm2_model_v3_m3.py` (v3 with sigma_g 0.01, sha256 81c2ce15c561e086...).
 `gm2_model_v2.py` was not modified (sha256 6693427f... checked at the start and end of every job).
 Code: `gm2_analysis/sobol_rigor/`. Raw outputs (X, Y, per-seed Y): `$SCRATCH/gm2_m3_outputs/sobol_rigor/` (not in git).

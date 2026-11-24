@@ -42,4 +42,4 @@ Sobol output Y everywhere = brain GM2 (nmol/g) at t_max under the tri-modal prot
 | `noise_variant_robustness.csv` | variant x prior: d365 Shapley shares (prior-independent) with CIs, Sobol run-C top-5 set and ST [CI] | variability_sweep run_variant.py/analyze.py (job 3580555) | factorial 0-199; Sobol noise 0-9 | 200; N=256 | M1 |
 | `verification_tests.csv` | code verification tests: 5/5 passed | verification_tests.py | per test | - | M1 |
 | `software_manifest.json` | v2/v3/model sha256, driver and script hashes, package versions, Slurm jobs (nodes, wall-clock), seeds | export_paper_inputs.py | - | - | M1 |
-| `sobol_rigor_summary.csv` | NOT PRODUCED: the Krabbe/cleanup/Sobol-rigor prompt (replicate SD, rank probabilities, dummy floor, Morris, estimator comparison) was never run; user chose to proceed without it | - | - | - | - |
+| `sobol_rigor_summary.csv` | NOT PRODUCED for M1 (v3 default): the Sobol-rigor analyses (2026-11-20/21) were run for the primary model M3 only; see ../paper_inputs/SOBOL_RIGOR.md and ../paper_inputs/sobol_rigor_summary.csv | - | - | - | - |
