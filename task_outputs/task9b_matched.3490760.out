@@ -1,0 +1,8 @@
+host=c311-162.ls6.tacc.utexas.edu  job=3490760  start=2026-10-06T02:23:33Z
+model sha256 BEFORE:
+6693427fa909a0a95093cf6797890c6c4004912fd2a54b7c9e9966e77fa8a4a6  ../gm2_analysis/gm2_model_v2.py
+[untreated] done (10/10 seeds)
+[aav_only] done (10/10 seeds)
+[srt_only] done (10/10 seeds)
+[untreated_fus_on] done (10/10 seeds)
+[untreated_tmax200] done (10/10 seeds)

@@ -1,0 +1,45 @@
+host=c311-103.ls6.tacc.utexas.edu  job=3490762  start=2026-10-06T02:37:43Z
+model sha256 BEFORE:
+6693427fa909a0a95093cf6797890c6c4004912fd2a54b7c9e9966e77fa8a4a6  ../gm2_analysis/gm2_model_v2.py
+[untreated] done (10/10 seeds)
+[aav_only] done (10/10 seeds)
+[srt_only] done (10/10 seeds)
+[untreated_fus_on] done (10/10 seeds)
+[untreated_tmax200] done (10/10 seeds)
+
+=== reproduction of published (a) numbers ===
+aav_only   day84  published=99.61895  recomputed=99.61895  match_2dp=True
+aav_only   day168 published=99.50602  recomputed=99.50602  match_2dp=True
+srt_only   day84  published=50.73561  recomputed=50.73561  match_2dp=True
+srt_only   day168 published=63.39170  recomputed=63.39170  match_2dp=True
+
+=== untreated arm gm2_brain (nmol/g) ===
+day84  mean=  448.27  sd= 120.63  [min 290.70, max 572.10]
+day168 mean=  343.01  sd= 215.34  [min 151.25, max 769.39]
+
+=== (a) vs own initial value 890  |  (b) vs matched untreated (paired) ===
+arm        day       (a) %  (b) mean%   (b) SD             (b) 95% CI
+aav_only   84        99.62      99.18     0.34         [98.95, 99.35]
+aav_only   168       99.51      98.26     1.08         [97.57, 98.83]
+srt_only   84        50.74       2.27     0.69           [1.94, 2.73]
+srt_only   168       63.39       5.50     1.18           [4.82, 6.20]
+
+=== validity controls ===
+{
+  "untreated_fus_on": {
+    "day84_max_abs_diff_vs_untreated": 5.818399131385377e-07,
+    "day168_max_abs_diff_vs_untreated": 5.229480848356616e-06,
+    "identical_to_untreated": false
+  },
+  "untreated_tmax200": {
+    "day84_max_abs_diff_vs_untreated": 0.0,
+    "day168_max_abs_diff_vs_untreated": 0.0,
+    "identical_to_untreated": true
+  }
+}
+
+model_sha256 = 6693427fa909a0a95093cf6797890c6c4004912fd2a54b7c9e9966e77fa8a4a6
+Wrote /home1/11502/kartheek_nekkanti/gm2_outputs/task_outputs/external_benchmark_matched.json
+model sha256 AFTER:
+6693427fa909a0a95093cf6797890c6c4004912fd2a54b7c9e9966e77fa8a4a6  ../gm2_analysis/gm2_model_v2.py
+end=2026-10-06T02:37:58Z
