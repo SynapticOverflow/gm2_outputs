@@ -1,0 +1,7 @@
+check,max_abs_diff,bit_identical
+"BASE (flag off) == m3.simulate_milstein, all 17 states + time, 50 seeds x 3651 steps",0.0,True
+BASE == D2 export part4/d2_traj_perseed.npy (every 10th step; time + 6 states),0.0,True
+HOLD_E == BASE for t <= 100 (all states),0.0,True
+HOLD_E: E_expr constant for t >= 100,0.0,True
+"c_NODECAY G(730) == 2026-11-21 NODECAY (CSV, float repr)",2.842170943040401e-14,
+"d2_CTL_CLEAR_OFF G(730) == 2026-11-21 NOCTL (CSV, float repr)",5.684341886080802e-14,

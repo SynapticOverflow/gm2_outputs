@@ -1,0 +1,19 @@
+prior,check,pass,value
+as_documented,saved X == regenerated X (seed 20260816),True,
+as_documented,c7 seeds == 10..39,True,
+as_documented,c7 model sha == M3,True,
+as_documented,run-C per-seed mean == saved run-C Y,True,
+as_documented,"shapes (rows x 10, rows x 30)",True,
+as_documented,10-seed recompute reproduces paper CSV (max abs diff over S1/ST and CIs),True,1.1102230246251565e-16
+equal_width,saved X == regenerated X (seed 20260816),True,
+equal_width,c7 seeds == 10..39,True,
+equal_width,c7 model sha == M3,True,
+equal_width,run-C per-seed mean == saved run-C Y,True,
+equal_width,"shapes (rows x 10, rows x 30)",True,
+equal_width,10-seed recompute reproduces paper CSV (max abs diff over S1/ST and CIs),True,1.1102230246251565e-16
+tier1_promotion,saved X == regenerated X (seed 20260816),True,
+tier1_promotion,c7 seeds == 10..39,True,
+tier1_promotion,c7 model sha == M3,True,
+tier1_promotion,run-C per-seed mean == saved run-C Y,True,
+tier1_promotion,"shapes (rows x 10, rows x 30)",True,
+tier1_promotion,10-seed recompute reproduces paper CSV (max abs diff over S1/ST and CIs),True,1.1102230246251565e-16

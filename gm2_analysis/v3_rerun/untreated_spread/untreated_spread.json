@@ -1,0 +1,120 @@
+{
+ "state_names": [
+  "A_gut",
+  "plasma",
+  "brain_drug",
+  "T4_sys",
+  "T4_entry",
+  "E_expr",
+  "gm2_brain",
+  "gm2_liver",
+  "inflammation",
+  "damage",
+  "bayley_motor_composite",
+  "bayley_cognitive_composite",
+  "seizures_week",
+  "respiratory",
+  "quality_of_life",
+  "anti_capsid_humoral",
+  "anti_capsid_cellular"
+ ],
+ "default (all sigma)": {
+  "n": 200,
+  "mean": 1864.8720934813266,
+  "median": 1241.2085125388446,
+  "sd": 2582.474029926534,
+  "frac_above_890": 0.665,
+  "log_sd": 0.7951909614194054,
+  "q05": 377.0604801880972,
+  "q95": 4304.60651043839,
+  "min_path_value_any_seed": 150.95011100154667,
+  "integrated_enzyme_clearance_mean": 42.79216728219815
+ },
+ "only sigma_g (others 0)": {
+  "n": 200,
+  "mean": 1866.0755587222118,
+  "median": 1234.8935961033094,
+  "sd": 2596.668643101081,
+  "frac_above_890": 0.66,
+  "log_sd": 0.7956815517014646,
+  "q05": 371.70020038118884,
+  "q95": 4272.713905755929,
+  "min_path_value_any_seed": 149.437356174628,
+  "integrated_enzyme_clearance_mean": 43.273775346263655
+ },
+ "sigma_g = 0 (others default)": {
+  "n": 200,
+  "mean": 1686.0069115350825,
+  "median": 1690.3575567910725,
+  "sd": 15.29834965750878,
+  "frac_above_890": 1.0,
+  "log_sd": 0.009119426907906803,
+  "q05": 1655.780807411157,
+  "q95": 1704.6425424045592,
+  "min_path_value_any_seed": 890.0,
+  "integrated_enzyme_clearance_mean": 43.50284195614162
+ },
+ "all sigma 0": {
+  "d365": 1685.4740407869751,
+  "min_path_value_any_seed": 890.0,
+  "integrated_enzyme_clearance_mean": 44.03641357578027
+ },
+ "sigma_g = 0.02": {
+  "n": 200,
+  "mean": 1730.2429535071901,
+  "median": 1667.754828453356,
+  "sd": 532.5931603003065,
+  "frac_above_890": 0.99,
+  "log_sd": 0.28867576494592034,
+  "q05": 1027.3887665829398,
+  "q95": 2527.6731308254343,
+  "min_path_value_any_seed": 579.8227380068821,
+  "integrated_enzyme_clearance_mean": 43.45496872065577
+ },
+ "sigma_g = 0.04": {
+  "n": 200,
+  "mean": 1782.7966570149158,
+  "median": 1494.3138334037412,
+  "sd": 1295.0680748958953,
+  "frac_above_890": 0.815,
+  "log_sd": 0.5595444971778544,
+  "q05": 626.2759131438627,
+  "q95": 3435.9669795189334,
+  "min_path_value_any_seed": 275.6470565454563,
+  "integrated_enzyme_clearance_mean": 43.221298672848974
+ },
+ "v2 loss 0.01 (default sigma)": {
+  "n": 200,
+  "mean": 250.7629131326234,
+  "median": 220.86318189528686,
+  "sd": 135.0005499353239,
+  "frac_above_890": 0.01,
+  "log_sd": 0.4201929758025756,
+  "q05": 119.10682467605278,
+  "q95": 487.7534900171827,
+  "min_path_value_any_seed": 68.57274337611824,
+  "integrated_enzyme_clearance_mean": 38.3931134237022
+ },
+ "reduced_1D_SDE": {
+  "a": 2.1814417113800992,
+  "sigma": 0.06,
+  "n": 20000,
+  "mean": 1697.38274133832,
+  "median": 1111.7585730666635,
+  "sd": 1979.5591625703523,
+  "frac_above_890": 0.60965,
+  "log_sd": 0.8031673052138669,
+  "q05": 350.769567974846,
+  "q95": 4892.1215760819805
+ },
+ "analytic": {
+  "pure_GBM_frac_above_G0": 0.2832718400882023,
+  "pure_GBM_log_sd": 1.1462983904725679,
+  "deterministic_log_rise": 0.6390268451581961,
+  "stationary_alpha_v3_b0": 1.0,
+  "stationary_alpha_v2_b0.01": 6.555555555555556,
+  "stationary_beta": 1211.912061877833,
+  "stationary_v3_frac_below_890": 0.25622509437648905,
+  "stationary_v3_median": 1748.419521664668
+ }
+}

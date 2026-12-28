@@ -1,0 +1,5 @@
+# Python bytecode
+__pycache__/
+*.pyc
+# Results tarballs (large, built for hand-off; intentionally untracked)
+/results_paper_inputs*.tar.gz

@@ -1,0 +1,631 @@
+prior,seed,source,parameter,ST
+as_documented,0,C perseed column,k_T4_entry,0.03843875768315092
+as_documented,0,C perseed column,t4_dose_total,0.17590463258856678
+as_documented,0,C perseed column,fus_entry_gain_scale,1.764887704262305e-05
+as_documented,0,C perseed column,gm2_synth,0.34004043076256024
+as_documented,0,C perseed column,k_T4_payload,0.08395106335325371
+as_documented,0,C perseed column,km_brain,0.1157082426132094
+as_documented,0,C perseed column,vmax_brain,0.22204135434084205
+as_documented,0,C perseed column,k_T4_decay,0.09935107500625061
+as_documented,0,C perseed column,IC50,0.005997372796068393
+as_documented,0,C perseed column,inf_threshold,0.0
+as_documented,0,C perseed column,k_inf,0.0
+as_documented,0,C perseed column,k_res,0.0
+as_documented,0,C perseed column,rho_g,0.0
+as_documented,0,C perseed column,rho_i,0.0
+as_documented,1,C perseed column,k_T4_entry,0.009137469005227711
+as_documented,1,C perseed column,t4_dose_total,0.023389067165656613
+as_documented,1,C perseed column,fus_entry_gain_scale,2.927774074205123e-06
+as_documented,1,C perseed column,gm2_synth,0.35503795456939136
+as_documented,1,C perseed column,k_T4_payload,0.1294235027497662
+as_documented,1,C perseed column,km_brain,0.10081297646218752
+as_documented,1,C perseed column,vmax_brain,0.2519735875180736
+as_documented,1,C perseed column,k_T4_decay,0.20825020927052185
+as_documented,1,C perseed column,IC50,0.005237944657616294
+as_documented,1,C perseed column,inf_threshold,0.0
+as_documented,1,C perseed column,k_inf,0.0
+as_documented,1,C perseed column,k_res,0.0
+as_documented,1,C perseed column,rho_g,0.0
+as_documented,1,C perseed column,rho_i,0.0
+as_documented,2,C perseed column,k_T4_entry,0.035195302682581774
+as_documented,2,C perseed column,t4_dose_total,0.2538497517642241
+as_documented,2,C perseed column,fus_entry_gain_scale,2.4538830804881196e-06
+as_documented,2,C perseed column,gm2_synth,0.3151671971867304
+as_documented,2,C perseed column,k_T4_payload,0.09182864088236026
+as_documented,2,C perseed column,km_brain,0.09856723662682522
+as_documented,2,C perseed column,vmax_brain,0.21295509967454415
+as_documented,2,C perseed column,k_T4_decay,0.0842680052792343
+as_documented,2,C perseed column,IC50,0.003703783828893518
+as_documented,2,C perseed column,inf_threshold,0.0
+as_documented,2,C perseed column,k_inf,0.0
+as_documented,2,C perseed column,k_res,0.0
+as_documented,2,C perseed column,rho_g,0.0
+as_documented,2,C perseed column,rho_i,0.0
+as_documented,3,C perseed column,k_T4_entry,0.005647581124811918
+as_documented,3,C perseed column,t4_dose_total,0.056381620653240046
+as_documented,3,C perseed column,fus_entry_gain_scale,2.987450008260435e-06
+as_documented,3,C perseed column,gm2_synth,0.3598644579526091
+as_documented,3,C perseed column,k_T4_payload,0.14817847427070246
+as_documented,3,C perseed column,km_brain,0.1695422897143186
+as_documented,3,C perseed column,vmax_brain,0.26754562790717357
+as_documented,3,C perseed column,k_T4_decay,0.07239495468609289
+as_documented,3,C perseed column,IC50,0.0035998341214677557
+as_documented,3,C perseed column,inf_threshold,0.0
+as_documented,3,C perseed column,k_inf,0.0
+as_documented,3,C perseed column,k_res,0.0
+as_documented,3,C perseed column,rho_g,0.0
+as_documented,3,C perseed column,rho_i,0.0
+as_documented,4,C perseed column,k_T4_entry,0.05315846647204979
+as_documented,4,C perseed column,t4_dose_total,0.10344222726736779
+as_documented,4,C perseed column,fus_entry_gain_scale,2.2698787758557517e-06
+as_documented,4,C perseed column,gm2_synth,0.34435467617201126
+as_documented,4,C perseed column,k_T4_payload,0.13776233825797496
+as_documented,4,C perseed column,km_brain,0.09384698316990292
+as_documented,4,C perseed column,vmax_brain,0.23489065109534604
+as_documented,4,C perseed column,k_T4_decay,0.09423103376224587
+as_documented,4,C perseed column,IC50,0.0032229807020820673
+as_documented,4,C perseed column,inf_threshold,0.0
+as_documented,4,C perseed column,k_inf,0.0
+as_documented,4,C perseed column,k_res,0.0
+as_documented,4,C perseed column,rho_g,0.0
+as_documented,4,C perseed column,rho_i,0.0
+as_documented,5,C perseed column,k_T4_entry,0.03576479177084632
+as_documented,5,C perseed column,t4_dose_total,0.393134834346117
+as_documented,5,C perseed column,fus_entry_gain_scale,2.5595327212005607e-06
+as_documented,5,C perseed column,gm2_synth,0.37380603099131005
+as_documented,5,C perseed column,k_T4_payload,0.05442281544843238
+as_documented,5,C perseed column,km_brain,0.03674237590093571
+as_documented,5,C perseed column,vmax_brain,0.10630552180070008
+as_documented,5,C perseed column,k_T4_decay,0.029537706381991016
+as_documented,5,C perseed column,IC50,0.0039707067766295715
+as_documented,5,C perseed column,inf_threshold,0.0
+as_documented,5,C perseed column,k_inf,0.0
+as_documented,5,C perseed column,k_res,0.0
+as_documented,5,C perseed column,rho_g,0.0
+as_documented,5,C perseed column,rho_i,0.0
+as_documented,6,C perseed column,k_T4_entry,0.007878430516867416
+as_documented,6,C perseed column,t4_dose_total,0.016293695111051117
+as_documented,6,C perseed column,fus_entry_gain_scale,2.591819718309803e-07
+as_documented,6,C perseed column,gm2_synth,0.33080642350589645
+as_documented,6,C perseed column,k_T4_payload,0.13783774729533588
+as_documented,6,C perseed column,km_brain,0.15113206535329843
+as_documented,6,C perseed column,vmax_brain,0.2678421587799299
+as_documented,6,C perseed column,k_T4_decay,0.18147096747387595
+as_documented,6,C perseed column,IC50,0.002492265768424043
+as_documented,6,C perseed column,inf_threshold,0.0
+as_documented,6,C perseed column,k_inf,0.0
+as_documented,6,C perseed column,k_res,0.0
+as_documented,6,C perseed column,rho_g,0.0
+as_documented,6,C perseed column,rho_i,0.0
+as_documented,7,C perseed column,k_T4_entry,0.01721439703678446
+as_documented,7,C perseed column,t4_dose_total,0.15459750450980292
+as_documented,7,C perseed column,fus_entry_gain_scale,5.208198679626927e-06
+as_documented,7,C perseed column,gm2_synth,0.261961095576563
+as_documented,7,C perseed column,k_T4_payload,0.07073363918436558
+as_documented,7,C perseed column,km_brain,0.17581338124452528
+as_documented,7,C perseed column,vmax_brain,0.25330747639376405
+as_documented,7,C perseed column,k_T4_decay,0.15618924371021783
+as_documented,7,C perseed column,IC50,0.0016590220951586477
+as_documented,7,C perseed column,inf_threshold,0.0
+as_documented,7,C perseed column,k_inf,0.0
+as_documented,7,C perseed column,k_res,0.0
+as_documented,7,C perseed column,rho_g,0.0
+as_documented,7,C perseed column,rho_i,0.0
+as_documented,8,C perseed column,k_T4_entry,0.07427271144125923
+as_documented,8,C perseed column,t4_dose_total,0.1408011007404331
+as_documented,8,C perseed column,fus_entry_gain_scale,5.539140770771729e-06
+as_documented,8,C perseed column,gm2_synth,0.262560578484046
+as_documented,8,C perseed column,k_T4_payload,0.1128099823059508
+as_documented,8,C perseed column,km_brain,0.1238057274182885
+as_documented,8,C perseed column,vmax_brain,0.21000729475518282
+as_documented,8,C perseed column,k_T4_decay,0.15891483315452906
+as_documented,8,C perseed column,IC50,0.0022224631881609946
+as_documented,8,C perseed column,inf_threshold,0.0
+as_documented,8,C perseed column,k_inf,0.0
+as_documented,8,C perseed column,k_res,0.0
+as_documented,8,C perseed column,rho_g,0.0
+as_documented,8,C perseed column,rho_i,0.0
+as_documented,9,C perseed column,k_T4_entry,0.002938917048359118
+as_documented,9,C perseed column,t4_dose_total,0.024332392122697315
+as_documented,9,C perseed column,fus_entry_gain_scale,3.0318956734870824e-07
+as_documented,9,C perseed column,gm2_synth,0.2999302942228245
+as_documented,9,C perseed column,k_T4_payload,0.1225299516417567
+as_documented,9,C perseed column,km_brain,0.1889821966095159
+as_documented,9,C perseed column,vmax_brain,0.26836420308693887
+as_documented,9,C perseed column,k_T4_decay,0.16602196418309295
+as_documented,9,C perseed column,IC50,0.003294479338973663
+as_documented,9,C perseed column,inf_threshold,0.0
+as_documented,9,C perseed column,k_inf,0.0
+as_documented,9,C perseed column,k_res,0.0
+as_documented,9,C perseed column,rho_g,0.0
+as_documented,9,C perseed column,rho_i,0.0
+as_documented,42,A_seed json,k_T4_entry,0.03902280908338524
+as_documented,42,A_seed json,t4_dose_total,0.05765884017781577
+as_documented,42,A_seed json,fus_entry_gain_scale,1.895569167506014e-06
+as_documented,42,A_seed json,gm2_synth,0.24108682837940598
+as_documented,42,A_seed json,k_T4_payload,0.10052102227972519
+as_documented,42,A_seed json,km_brain,0.18435083084089326
+as_documented,42,A_seed json,vmax_brain,0.2207144088897033
+as_documented,42,A_seed json,k_T4_decay,0.21989332776762205
+as_documented,42,A_seed json,IC50,0.0029940310660609227
+as_documented,42,A_seed json,inf_threshold,0.0
+as_documented,42,A_seed json,k_inf,0.0
+as_documented,42,A_seed json,k_res,0.0
+as_documented,42,A_seed json,rho_g,0.0
+as_documented,42,A_seed json,rho_i,0.0
+as_documented,101,A_seed json,k_T4_entry,0.03537116016347306
+as_documented,101,A_seed json,t4_dose_total,0.0924815661398129
+as_documented,101,A_seed json,fus_entry_gain_scale,2.4082602007482053e-06
+as_documented,101,A_seed json,gm2_synth,0.35046209183222826
+as_documented,101,A_seed json,k_T4_payload,0.15254845997286784
+as_documented,101,A_seed json,km_brain,0.07525535843746295
+as_documented,101,A_seed json,vmax_brain,0.24450072663647926
+as_documented,101,A_seed json,k_T4_decay,0.11932647541348118
+as_documented,101,A_seed json,IC50,0.00438379109979704
+as_documented,101,A_seed json,inf_threshold,0.0
+as_documented,101,A_seed json,k_inf,0.0
+as_documented,101,A_seed json,k_res,0.0
+as_documented,101,A_seed json,rho_g,0.0
+as_documented,101,A_seed json,rho_i,0.0
+as_documented,2024,A_seed json,k_T4_entry,0.025785835090948096
+as_documented,2024,A_seed json,t4_dose_total,0.09065652624048576
+as_documented,2024,A_seed json,fus_entry_gain_scale,1.4136938220727988e-06
+as_documented,2024,A_seed json,gm2_synth,0.28127078769189345
+as_documented,2024,A_seed json,k_T4_payload,0.137549448482315
+as_documented,2024,A_seed json,km_brain,0.20107182789384925
+as_documented,2024,A_seed json,vmax_brain,0.2698760370293472
+as_documented,2024,A_seed json,k_T4_decay,0.05712410670218916
+as_documented,2024,A_seed json,IC50,0.006139638533843242
+as_documented,2024,A_seed json,inf_threshold,0.0
+as_documented,2024,A_seed json,k_inf,0.0
+as_documented,2024,A_seed json,k_res,0.0
+as_documented,2024,A_seed json,rho_g,0.0
+as_documented,2024,A_seed json,rho_i,0.0
+as_documented,31337,A_seed json,k_T4_entry,0.03904720452285055
+as_documented,31337,A_seed json,t4_dose_total,0.042515379674444534
+as_documented,31337,A_seed json,fus_entry_gain_scale,4.392974578212365e-06
+as_documented,31337,A_seed json,gm2_synth,0.2532294076394249
+as_documented,31337,A_seed json,k_T4_payload,0.11650113763085498
+as_documented,31337,A_seed json,km_brain,0.17874228182741447
+as_documented,31337,A_seed json,vmax_brain,0.2491478148284692
+as_documented,31337,A_seed json,k_T4_decay,0.203657069390012
+as_documented,31337,A_seed json,IC50,0.002624922255914419
+as_documented,31337,A_seed json,inf_threshold,0.0
+as_documented,31337,A_seed json,k_inf,0.0
+as_documented,31337,A_seed json,k_res,0.0
+as_documented,31337,A_seed json,rho_g,0.0
+as_documented,31337,A_seed json,rho_i,0.0
+as_documented,90210,A_seed json,k_T4_entry,0.03077308207931825
+as_documented,90210,A_seed json,t4_dose_total,0.15552762775714613
+as_documented,90210,A_seed json,fus_entry_gain_scale,2.913930469397524e-06
+as_documented,90210,A_seed json,gm2_synth,0.3089998521739061
+as_documented,90210,A_seed json,k_T4_payload,0.07569729729705842
+as_documented,90210,A_seed json,km_brain,0.11892842972202164
+as_documented,90210,A_seed json,vmax_brain,0.22765540712315138
+as_documented,90210,A_seed json,k_T4_decay,0.17607704410747863
+as_documented,90210,A_seed json,IC50,0.003919344872863051
+as_documented,90210,A_seed json,inf_threshold,0.0
+as_documented,90210,A_seed json,k_inf,0.0
+as_documented,90210,A_seed json,k_res,0.0
+as_documented,90210,A_seed json,rho_g,0.0
+as_documented,90210,A_seed json,rho_i,0.0
+equal_width,0,C perseed column,k_T4_entry,0.00883001297253355
+equal_width,0,C perseed column,t4_dose_total,0.043556435918218
+equal_width,0,C perseed column,fus_entry_gain_scale,2.278542250011712e-05
+equal_width,0,C perseed column,gm2_synth,0.3968573299519646
+equal_width,0,C perseed column,k_T4_payload,0.09152263302976779
+equal_width,0,C perseed column,km_brain,0.13721322510362044
+equal_width,0,C perseed column,vmax_brain,0.26126211487560924
+equal_width,0,C perseed column,k_T4_decay,0.11592661474335053
+equal_width,0,C perseed column,IC50,0.007045641802357044
+equal_width,0,C perseed column,inf_threshold,0.0
+equal_width,0,C perseed column,k_inf,0.0
+equal_width,0,C perseed column,k_res,0.0
+equal_width,0,C perseed column,rho_g,0.0
+equal_width,0,C perseed column,rho_i,0.0
+equal_width,1,C perseed column,k_T4_entry,0.00025113220155383584
+equal_width,1,C perseed column,t4_dose_total,0.0026383149845065454
+equal_width,1,C perseed column,fus_entry_gain_scale,1.474071450227502e-06
+equal_width,1,C perseed column,gm2_synth,0.36280943966206475
+equal_width,1,C perseed column,k_T4_payload,0.12354121662108639
+equal_width,1,C perseed column,km_brain,0.10681656325209063
+equal_width,1,C perseed column,vmax_brain,0.26151587196985493
+equal_width,1,C perseed column,k_T4_decay,0.2185527913526786
+equal_width,1,C perseed column,IC50,0.0055817703016661745
+equal_width,1,C perseed column,inf_threshold,0.0
+equal_width,1,C perseed column,k_inf,0.0
+equal_width,1,C perseed column,k_res,0.0
+equal_width,1,C perseed column,rho_g,0.0
+equal_width,1,C perseed column,rho_i,0.0
+equal_width,2,C perseed column,k_T4_entry,0.008348899226160162
+equal_width,2,C perseed column,t4_dose_total,0.06291067395329425
+equal_width,2,C perseed column,fus_entry_gain_scale,3.5935108760414826e-06
+equal_width,2,C perseed column,gm2_synth,0.3936636107058474
+equal_width,2,C perseed column,k_T4_payload,0.1077401795726921
+equal_width,2,C perseed column,km_brain,0.12560279133569313
+equal_width,2,C perseed column,vmax_brain,0.2695815605353781
+equal_width,2,C perseed column,k_T4_decay,0.10592137669711071
+equal_width,2,C perseed column,IC50,0.0046509357429240575
+equal_width,2,C perseed column,inf_threshold,0.0
+equal_width,2,C perseed column,k_inf,0.0
+equal_width,2,C perseed column,k_res,0.0
+equal_width,2,C perseed column,rho_g,0.0
+equal_width,2,C perseed column,rho_i,0.0
+equal_width,3,C perseed column,k_T4_entry,0.001373535983737276
+equal_width,3,C perseed column,t4_dose_total,0.012961604323657134
+equal_width,3,C perseed column,fus_entry_gain_scale,3.658130157158224e-06
+equal_width,3,C perseed column,gm2_synth,0.3778679814081927
+equal_width,3,C perseed column,k_T4_payload,0.15023159197140476
+equal_width,3,C perseed column,km_brain,0.17934394564984857
+equal_width,3,C perseed column,vmax_brain,0.28148341833010054
+equal_width,3,C perseed column,k_T4_decay,0.07151033719099818
+equal_width,3,C perseed column,IC50,0.0037919942695021553
+equal_width,3,C perseed column,inf_threshold,0.0
+equal_width,3,C perseed column,k_inf,0.0
+equal_width,3,C perseed column,k_res,0.0
+equal_width,3,C perseed column,rho_g,0.0
+equal_width,3,C perseed column,rho_i,0.0
+equal_width,4,C perseed column,k_T4_entry,0.004046702714851268
+equal_width,4,C perseed column,t4_dose_total,0.009795843798563702
+equal_width,4,C perseed column,fus_entry_gain_scale,9.81854038422407e-07
+equal_width,4,C perseed column,gm2_synth,0.40016182503198416
+equal_width,4,C perseed column,k_T4_payload,0.1552321502850157
+equal_width,4,C perseed column,km_brain,0.11669076696411787
+equal_width,4,C perseed column,vmax_brain,0.2824047716015165
+equal_width,4,C perseed column,k_T4_decay,0.10485289639117613
+equal_width,4,C perseed column,IC50,0.0038566655215472264
+equal_width,4,C perseed column,inf_threshold,0.0
+equal_width,4,C perseed column,k_inf,0.0
+equal_width,4,C perseed column,k_res,0.0
+equal_width,4,C perseed column,rho_g,0.0
+equal_width,4,C perseed column,rho_i,0.0
+equal_width,5,C perseed column,k_T4_entry,0.009219705623220933
+equal_width,5,C perseed column,t4_dose_total,0.10000086394807729
+equal_width,5,C perseed column,fus_entry_gain_scale,4.460510347948513e-06
+equal_width,5,C perseed column,gm2_synth,0.5779237995858161
+equal_width,5,C perseed column,k_T4_payload,0.07947017619862269
+equal_width,5,C perseed column,km_brain,0.055328358657522884
+equal_width,5,C perseed column,vmax_brain,0.16126655200867598
+equal_width,5,C perseed column,k_T4_decay,0.040411012187453445
+equal_width,5,C perseed column,IC50,0.006048711048584815
+equal_width,5,C perseed column,inf_threshold,0.0
+equal_width,5,C perseed column,k_inf,0.0
+equal_width,5,C perseed column,k_res,0.0
+equal_width,5,C perseed column,rho_g,0.0
+equal_width,5,C perseed column,rho_i,0.0
+equal_width,6,C perseed column,k_T4_entry,0.00010117493367164367
+equal_width,6,C perseed column,t4_dose_total,0.00323117636007964
+equal_width,6,C perseed column,fus_entry_gain_scale,1.0446126278690684e-07
+equal_width,6,C perseed column,gm2_synth,0.3381413657787313
+equal_width,6,C perseed column,k_T4_payload,0.13155178175022333
+equal_width,6,C perseed column,km_brain,0.15749345606520265
+equal_width,6,C perseed column,vmax_brain,0.27455508442474214
+equal_width,6,C perseed column,k_T4_decay,0.18357624615832252
+equal_width,6,C perseed column,IC50,0.0026126677306545177
+equal_width,6,C perseed column,inf_threshold,0.0
+equal_width,6,C perseed column,k_inf,0.0
+equal_width,6,C perseed column,k_res,0.0
+equal_width,6,C perseed column,rho_g,0.0
+equal_width,6,C perseed column,rho_i,0.0
+equal_width,7,C perseed column,k_T4_entry,0.00333301054961947
+equal_width,7,C perseed column,t4_dose_total,0.037162349914862676
+equal_width,7,C perseed column,fus_entry_gain_scale,5.998859015577263e-06
+equal_width,7,C perseed column,gm2_synth,0.29583918585886865
+equal_width,7,C perseed column,k_T4_payload,0.07405067846066869
+equal_width,7,C perseed column,km_brain,0.2019712527377153
+equal_width,7,C perseed column,vmax_brain,0.28731167507497957
+equal_width,7,C perseed column,k_T4_decay,0.1755680170086583
+equal_width,7,C perseed column,IC50,0.0019055911659515187
+equal_width,7,C perseed column,inf_threshold,0.0
+equal_width,7,C perseed column,k_inf,0.0
+equal_width,7,C perseed column,k_res,0.0
+equal_width,7,C perseed column,rho_g,0.0
+equal_width,7,C perseed column,rho_i,0.0
+equal_width,8,C perseed column,k_T4_entry,0.004721693058709264
+equal_width,8,C perseed column,t4_dose_total,0.01074180118882623
+equal_width,8,C perseed column,fus_entry_gain_scale,2.9298846320332027e-06
+equal_width,8,C perseed column,gm2_synth,0.32448009955805734
+equal_width,8,C perseed column,k_T4_payload,0.1192599306610875
+equal_width,8,C perseed column,km_brain,0.16187944845436653
+equal_width,8,C perseed column,vmax_brain,0.2618013549351066
+equal_width,8,C perseed column,k_T4_decay,0.19514941364902705
+equal_width,8,C perseed column,IC50,0.0029115987419176753
+equal_width,8,C perseed column,inf_threshold,0.0
+equal_width,8,C perseed column,k_inf,0.0
+equal_width,8,C perseed column,k_res,0.0
+equal_width,8,C perseed column,rho_g,0.0
+equal_width,8,C perseed column,rho_i,0.0
+equal_width,9,C perseed column,k_T4_entry,0.00015908761949160957
+equal_width,9,C perseed column,t4_dose_total,0.006726495206606096
+equal_width,9,C perseed column,fus_entry_gain_scale,2.6295754250442617e-07
+equal_width,9,C perseed column,gm2_synth,0.3066775033088651
+equal_width,9,C perseed column,k_T4_payload,0.11797847550849151
+equal_width,9,C perseed column,km_brain,0.19558491568366063
+equal_width,9,C perseed column,vmax_brain,0.275847728815992
+equal_width,9,C perseed column,k_T4_decay,0.16764051411144254
+equal_width,9,C perseed column,IC50,0.0034396317769490865
+equal_width,9,C perseed column,inf_threshold,0.0
+equal_width,9,C perseed column,k_inf,0.0
+equal_width,9,C perseed column,k_res,0.0
+equal_width,9,C perseed column,rho_g,0.0
+equal_width,9,C perseed column,rho_i,0.0
+equal_width,42,A_seed json,k_T4_entry,0.0014428998647314758
+equal_width,42,A_seed json,t4_dose_total,0.0014757280812954527
+equal_width,42,A_seed json,fus_entry_gain_scale,3.9813706600403573e-07
+equal_width,42,A_seed json,gm2_synth,0.2650515430514753
+equal_width,42,A_seed json,k_T4_payload,0.09589112791945018
+equal_width,42,A_seed json,km_brain,0.20515615968814221
+equal_width,42,A_seed json,vmax_brain,0.2433511761014831
+equal_width,42,A_seed json,k_T4_decay,0.24037061977106802
+equal_width,42,A_seed json,IC50,0.0034149576452021744
+equal_width,42,A_seed json,inf_threshold,0.0
+equal_width,42,A_seed json,k_inf,0.0
+equal_width,42,A_seed json,k_res,0.0
+equal_width,42,A_seed json,rho_g,0.0
+equal_width,42,A_seed json,rho_i,0.0
+equal_width,101,A_seed json,k_T4_entry,0.0016691057444088
+equal_width,101,A_seed json,t4_dose_total,0.00651367311282918
+equal_width,101,A_seed json,fus_entry_gain_scale,7.398567268531952e-07
+equal_width,101,A_seed json,gm2_synth,0.397478677021514
+equal_width,101,A_seed json,k_T4_payload,0.16674376499693364
+equal_width,101,A_seed json,km_brain,0.09140418035344183
+equal_width,101,A_seed json,vmax_brain,0.2851561837370174
+equal_width,101,A_seed json,k_T4_decay,0.1367470744591543
+equal_width,101,A_seed json,IC50,0.005200595945846369
+equal_width,101,A_seed json,inf_threshold,0.0
+equal_width,101,A_seed json,k_inf,0.0
+equal_width,101,A_seed json,k_res,0.0
+equal_width,101,A_seed json,rho_g,0.0
+equal_width,101,A_seed json,rho_i,0.0
+equal_width,2024,A_seed json,k_T4_entry,0.0019725257605048632
+equal_width,2024,A_seed json,t4_dose_total,0.010364242194506258
+equal_width,2024,A_seed json,fus_entry_gain_scale,8.633664948659543e-07
+equal_width,2024,A_seed json,gm2_synth,0.31246155666106273
+equal_width,2024,A_seed json,k_T4_payload,0.14835052719020128
+equal_width,2024,A_seed json,km_brain,0.2286279676576168
+equal_width,2024,A_seed json,vmax_brain,0.304481154842031
+equal_width,2024,A_seed json,k_T4_decay,0.056292546049168925
+equal_width,2024,A_seed json,IC50,0.007108211405237027
+equal_width,2024,A_seed json,inf_threshold,0.0
+equal_width,2024,A_seed json,k_inf,0.0
+equal_width,2024,A_seed json,k_res,0.0
+equal_width,2024,A_seed json,rho_g,0.0
+equal_width,2024,A_seed json,rho_i,0.0
+equal_width,31337,A_seed json,k_T4_entry,0.0007895901094505911
+equal_width,31337,A_seed json,t4_dose_total,0.0006899628692078402
+equal_width,31337,A_seed json,fus_entry_gain_scale,6.655631645008094e-07
+equal_width,31337,A_seed json,gm2_synth,0.2726792252770775
+equal_width,31337,A_seed json,k_T4_payload,0.11102639840182417
+equal_width,31337,A_seed json,km_brain,0.1980475932103369
+equal_width,31337,A_seed json,vmax_brain,0.2707708316461714
+equal_width,31337,A_seed json,k_T4_decay,0.21657893211084225
+equal_width,31337,A_seed json,IC50,0.0029372570320447366
+equal_width,31337,A_seed json,inf_threshold,0.0
+equal_width,31337,A_seed json,k_inf,0.0
+equal_width,31337,A_seed json,k_res,0.0
+equal_width,31337,A_seed json,rho_g,0.0
+equal_width,31337,A_seed json,rho_i,0.0
+equal_width,90210,A_seed json,k_T4_entry,0.005579724146611926
+equal_width,90210,A_seed json,t4_dose_total,0.03980340122143087
+equal_width,90210,A_seed json,fus_entry_gain_scale,3.2763823808908734e-06
+equal_width,90210,A_seed json,gm2_synth,0.347045865232258
+equal_width,90210,A_seed json,k_T4_payload,0.0790272919897006
+equal_width,90210,A_seed json,km_brain,0.1374376622950702
+equal_width,90210,A_seed json,vmax_brain,0.25937082123674177
+equal_width,90210,A_seed json,k_T4_decay,0.20033942624840187
+equal_width,90210,A_seed json,IC50,0.004494051824440905
+equal_width,90210,A_seed json,inf_threshold,0.0
+equal_width,90210,A_seed json,k_inf,0.0
+equal_width,90210,A_seed json,k_res,0.0
+equal_width,90210,A_seed json,rho_g,0.0
+equal_width,90210,A_seed json,rho_i,0.0
+tier1_promotion,0,C perseed column,k_T4_entry,0.006377911981535838
+tier1_promotion,0,C perseed column,t4_dose_total,0.1896341351400575
+tier1_promotion,0,C perseed column,fus_entry_gain_scale,1.9022577290225946e-05
+tier1_promotion,0,C perseed column,gm2_synth,0.34404369761785397
+tier1_promotion,0,C perseed column,k_T4_payload,0.08305462061660969
+tier1_promotion,0,C perseed column,km_brain,0.11659778019497861
+tier1_promotion,0,C perseed column,vmax_brain,0.22477954890545354
+tier1_promotion,0,C perseed column,k_T4_decay,0.09848306570540213
+tier1_promotion,0,C perseed column,IC50,0.0060546536777020266
+tier1_promotion,0,C perseed column,inf_threshold,0.0
+tier1_promotion,0,C perseed column,k_inf,0.0
+tier1_promotion,0,C perseed column,k_res,0.0
+tier1_promotion,0,C perseed column,rho_g,0.0
+tier1_promotion,0,C perseed column,rho_i,0.0
+tier1_promotion,1,C perseed column,k_T4_entry,0.0009624470390400229
+tier1_promotion,1,C perseed column,t4_dose_total,0.01743642320308619
+tier1_promotion,1,C perseed column,fus_entry_gain_scale,2.8258925728601226e-06
+tier1_promotion,1,C perseed column,gm2_synth,0.35894631641438435
+tier1_promotion,1,C perseed column,k_T4_payload,0.127862404276482
+tier1_promotion,1,C perseed column,km_brain,0.10279116034760086
+tier1_promotion,1,C perseed column,vmax_brain,0.25512665858629907
+tier1_promotion,1,C perseed column,k_T4_decay,0.2114291891906456
+tier1_promotion,1,C perseed column,IC50,0.005288521866215657
+tier1_promotion,1,C perseed column,inf_threshold,0.0
+tier1_promotion,1,C perseed column,k_inf,0.0
+tier1_promotion,1,C perseed column,k_res,0.0
+tier1_promotion,1,C perseed column,rho_g,0.0
+tier1_promotion,1,C perseed column,rho_i,0.0
+tier1_promotion,2,C perseed column,k_T4_entry,0.005301832636487269
+tier1_promotion,2,C perseed column,t4_dose_total,0.26862434078982783
+tier1_promotion,2,C perseed column,fus_entry_gain_scale,2.6281315389065037e-06
+tier1_promotion,2,C perseed column,gm2_synth,0.31922402114590237
+tier1_promotion,2,C perseed column,k_T4_payload,0.0916784839759042
+tier1_promotion,2,C perseed column,km_brain,0.09896746824603886
+tier1_promotion,2,C perseed column,vmax_brain,0.21552195163219634
+tier1_promotion,2,C perseed column,k_T4_decay,0.08296856983296488
+tier1_promotion,2,C perseed column,IC50,0.0037512337714928658
+tier1_promotion,2,C perseed column,inf_threshold,0.0
+tier1_promotion,2,C perseed column,k_inf,0.0
+tier1_promotion,2,C perseed column,k_res,0.0
+tier1_promotion,2,C perseed column,rho_g,0.0
+tier1_promotion,2,C perseed column,rho_i,0.0
+tier1_promotion,3,C perseed column,k_T4_entry,0.0010164113295071911
+tier1_promotion,3,C perseed column,t4_dose_total,0.05971846089234456
+tier1_promotion,3,C perseed column,fus_entry_gain_scale,3.1979523208247166e-06
+tier1_promotion,3,C perseed column,gm2_synth,0.36031255756922637
+tier1_promotion,3,C perseed column,k_T4_payload,0.1471546961748987
+tier1_promotion,3,C perseed column,km_brain,0.1696599277784951
+tier1_promotion,3,C perseed column,vmax_brain,0.2676178513779184
+tier1_promotion,3,C perseed column,k_T4_decay,0.07084925691891115
+tier1_promotion,3,C perseed column,IC50,0.0036060403321933852
+tier1_promotion,3,C perseed column,inf_threshold,0.0
+tier1_promotion,3,C perseed column,k_inf,0.0
+tier1_promotion,3,C perseed column,k_res,0.0
+tier1_promotion,3,C perseed column,rho_g,0.0
+tier1_promotion,3,C perseed column,rho_i,0.0
+tier1_promotion,4,C perseed column,k_T4_entry,0.0054462487732185195
+tier1_promotion,4,C perseed column,t4_dose_total,0.09166590974953177
+tier1_promotion,4,C perseed column,fus_entry_gain_scale,1.3898688813184066e-06
+tier1_promotion,4,C perseed column,gm2_synth,0.366537848597283
+tier1_promotion,4,C perseed column,k_T4_payload,0.145943396496019
+tier1_promotion,4,C perseed column,km_brain,0.1029596933797087
+tier1_promotion,4,C perseed column,vmax_brain,0.2523239407345194
+tier1_promotion,4,C perseed column,k_T4_decay,0.09867542872506248
+tier1_promotion,4,C perseed column,IC50,0.0034026944472843315
+tier1_promotion,4,C perseed column,inf_threshold,0.0
+tier1_promotion,4,C perseed column,k_inf,0.0
+tier1_promotion,4,C perseed column,k_res,0.0
+tier1_promotion,4,C perseed column,rho_g,0.0
+tier1_promotion,4,C perseed column,rho_i,0.0
+tier1_promotion,5,C perseed column,k_T4_entry,0.0051179416691579565
+tier1_promotion,5,C perseed column,t4_dose_total,0.40913146445062976
+tier1_promotion,5,C perseed column,fus_entry_gain_scale,2.626236689572082e-06
+tier1_promotion,5,C perseed column,gm2_synth,0.3833836928217106
+tier1_promotion,5,C perseed column,k_T4_payload,0.054742378653242545
+tier1_promotion,5,C perseed column,km_brain,0.03708240243340753
+tier1_promotion,5,C perseed column,vmax_brain,0.10756660232565385
+tier1_promotion,5,C perseed column,k_T4_decay,0.02892379764579886
+tier1_promotion,5,C perseed column,IC50,0.00408431458897756
+tier1_promotion,5,C perseed column,inf_threshold,0.0
+tier1_promotion,5,C perseed column,k_inf,0.0
+tier1_promotion,5,C perseed column,k_res,0.0
+tier1_promotion,5,C perseed column,rho_g,0.0
+tier1_promotion,5,C perseed column,rho_i,0.0
+tier1_promotion,6,C perseed column,k_T4_entry,0.0005812131748282474
+tier1_promotion,6,C perseed column,t4_dose_total,0.013508898339300033
+tier1_promotion,6,C perseed column,fus_entry_gain_scale,1.5827515692288924e-07
+tier1_promotion,6,C perseed column,gm2_synth,0.33473734422341966
+tier1_promotion,6,C perseed column,k_T4_payload,0.13587133776011945
+tier1_promotion,6,C perseed column,km_brain,0.1542821890837777
+tier1_promotion,6,C perseed column,vmax_brain,0.2711170101057874
+tier1_promotion,6,C perseed column,k_T4_decay,0.181736627395172
+tier1_promotion,6,C perseed column,IC50,0.002512588434125301
+tier1_promotion,6,C perseed column,inf_threshold,0.0
+tier1_promotion,6,C perseed column,k_inf,0.0
+tier1_promotion,6,C perseed column,k_res,0.0
+tier1_promotion,6,C perseed column,rho_g,0.0
+tier1_promotion,6,C perseed column,rho_i,0.0
+tier1_promotion,7,C perseed column,k_T4_entry,0.002534669085704924
+tier1_promotion,7,C perseed column,t4_dose_total,0.16288286321013323
+tier1_promotion,7,C perseed column,fus_entry_gain_scale,5.526475352813489e-06
+tier1_promotion,7,C perseed column,gm2_synth,0.2627405699310595
+tier1_promotion,7,C perseed column,k_T4_payload,0.06909259968659215
+tier1_promotion,7,C perseed column,km_brain,0.1751316586017551
+tier1_promotion,7,C perseed column,vmax_brain,0.25279029819993115
+tier1_promotion,7,C perseed column,k_T4_decay,0.15342462785241176
+tier1_promotion,7,C perseed column,IC50,0.0016482730460499592
+tier1_promotion,7,C perseed column,inf_threshold,0.0
+tier1_promotion,7,C perseed column,k_inf,0.0
+tier1_promotion,7,C perseed column,k_res,0.0
+tier1_promotion,7,C perseed column,rho_g,0.0
+tier1_promotion,7,C perseed column,rho_i,0.0
+tier1_promotion,8,C perseed column,k_T4_entry,0.007793739869037413
+tier1_promotion,8,C perseed column,t4_dose_total,0.11679770727397394
+tier1_promotion,8,C perseed column,fus_entry_gain_scale,3.913327947028856e-06
+tier1_promotion,8,C perseed column,gm2_synth,0.29012834719631125
+tier1_promotion,8,C perseed column,k_T4_payload,0.11770413881816914
+tier1_promotion,8,C perseed column,km_brain,0.14162871700618146
+tier1_promotion,8,C perseed column,vmax_brain,0.23297219368685887
+tier1_promotion,8,C perseed column,k_T4_decay,0.1739489307086906
+tier1_promotion,8,C perseed column,IC50,0.0024407773259070434
+tier1_promotion,8,C perseed column,inf_threshold,0.0
+tier1_promotion,8,C perseed column,k_inf,0.0
+tier1_promotion,8,C perseed column,k_res,0.0
+tier1_promotion,8,C perseed column,rho_g,0.0
+tier1_promotion,8,C perseed column,rho_i,0.0
+tier1_promotion,9,C perseed column,k_T4_entry,0.0002617593840559273
+tier1_promotion,9,C perseed column,t4_dose_total,0.026050250291147315
+tier1_promotion,9,C perseed column,fus_entry_gain_scale,2.9220367533789814e-07
+tier1_promotion,9,C perseed column,gm2_synth,0.3007573897191573
+tier1_promotion,9,C perseed column,k_T4_payload,0.12075569149329327
+tier1_promotion,9,C perseed column,km_brain,0.18991529374967756
+tier1_promotion,9,C perseed column,vmax_brain,0.2691345392570892
+tier1_promotion,9,C perseed column,k_T4_decay,0.16439281381568557
+tier1_promotion,9,C perseed column,IC50,0.0032983349148260495
+tier1_promotion,9,C perseed column,inf_threshold,0.0
+tier1_promotion,9,C perseed column,k_inf,0.0
+tier1_promotion,9,C perseed column,k_res,0.0
+tier1_promotion,9,C perseed column,rho_g,0.0
+tier1_promotion,9,C perseed column,rho_i,0.0
+tier1_promotion,42,A_seed json,k_T4_entry,0.0035875261466903996
+tier1_promotion,42,A_seed json,t4_dose_total,0.03746767849951666
+tier1_promotion,42,A_seed json,fus_entry_gain_scale,1.0468329156220753e-06
+tier1_promotion,42,A_seed json,gm2_synth,0.25491110573126263
+tier1_promotion,42,A_seed json,k_T4_payload,0.10090561698128805
+tier1_promotion,42,A_seed json,km_brain,0.19673410817743608
+tier1_promotion,42,A_seed json,vmax_brain,0.2336187124632928
+tier1_promotion,42,A_seed json,k_T4_decay,0.23064331826108478
+tier1_promotion,42,A_seed json,IC50,0.0031558758977447312
+tier1_promotion,42,A_seed json,inf_threshold,0.0
+tier1_promotion,42,A_seed json,k_inf,0.0
+tier1_promotion,42,A_seed json,k_res,0.0
+tier1_promotion,42,A_seed json,rho_g,0.0
+tier1_promotion,42,A_seed json,rho_i,0.0
+tier1_promotion,101,A_seed json,k_T4_entry,0.0032804711404076157
+tier1_promotion,101,A_seed json,t4_dose_total,0.07641358600782447
+tier1_promotion,101,A_seed json,fus_entry_gain_scale,1.5861587624326817e-06
+tier1_promotion,101,A_seed json,gm2_synth,0.36880528612341223
+tier1_promotion,101,A_seed json,k_T4_payload,0.15916459622774154
+tier1_promotion,101,A_seed json,km_brain,0.08117693511865325
+tier1_promotion,101,A_seed json,vmax_brain,0.2580073734240065
+tier1_promotion,101,A_seed json,k_T4_decay,0.12571036436360514
+tier1_promotion,101,A_seed json,IC50,0.004599674108061092
+tier1_promotion,101,A_seed json,inf_threshold,0.0
+tier1_promotion,101,A_seed json,k_inf,0.0
+tier1_promotion,101,A_seed json,k_res,0.0
+tier1_promotion,101,A_seed json,rho_g,0.0
+tier1_promotion,101,A_seed json,rho_i,0.0
+tier1_promotion,2024,A_seed json,k_T4_entry,0.002477119846559158
+tier1_promotion,2024,A_seed json,t4_dose_total,0.0841049147464409
+tier1_promotion,2024,A_seed json,fus_entry_gain_scale,9.325022763569924e-07
+tier1_promotion,2024,A_seed json,gm2_synth,0.2905609809381187
+tier1_promotion,2024,A_seed json,k_T4_payload,0.1408806724057008
+tier1_promotion,2024,A_seed json,km_brain,0.210188473956677
+tier1_promotion,2024,A_seed json,vmax_brain,0.2799716529509294
+tier1_promotion,2024,A_seed json,k_T4_decay,0.05671429615097403
+tier1_promotion,2024,A_seed json,IC50,0.006377597447050315
+tier1_promotion,2024,A_seed json,inf_threshold,0.0
+tier1_promotion,2024,A_seed json,k_inf,0.0
+tier1_promotion,2024,A_seed json,k_res,0.0
+tier1_promotion,2024,A_seed json,rho_g,0.0
+tier1_promotion,2024,A_seed json,rho_i,0.0
+tier1_promotion,31337,A_seed json,k_T4_entry,0.003442927976726563
+tier1_promotion,31337,A_seed json,t4_dose_total,0.019312310779033996
+tier1_promotion,31337,A_seed json,fus_entry_gain_scale,2.525497084346445e-06
+tier1_promotion,31337,A_seed json,gm2_synth,0.2670774551089847
+tier1_promotion,31337,A_seed json,k_T4_payload,0.11688268845856298
+tier1_promotion,31337,A_seed json,km_brain,0.1917768146269771
+tier1_promotion,31337,A_seed json,vmax_brain,0.2638375101582388
+tier1_promotion,31337,A_seed json,k_T4_decay,0.21176184128619321
+tier1_promotion,31337,A_seed json,IC50,0.0027659809287476312
+tier1_promotion,31337,A_seed json,inf_threshold,0.0
+tier1_promotion,31337,A_seed json,k_inf,0.0
+tier1_promotion,31337,A_seed json,k_res,0.0
+tier1_promotion,31337,A_seed json,rho_g,0.0
+tier1_promotion,31337,A_seed json,rho_i,0.0
+tier1_promotion,90210,A_seed json,k_T4_entry,0.005207406635260048
+tier1_promotion,90210,A_seed json,t4_dose_total,0.16514429813024267
+tier1_promotion,90210,A_seed json,fus_entry_gain_scale,3.332799039209305e-06
+tier1_promotion,90210,A_seed json,gm2_synth,0.31080842868997643
+tier1_promotion,90210,A_seed json,k_T4_payload,0.07297814456302759
+tier1_promotion,90210,A_seed json,km_brain,0.11929372817874241
+tier1_promotion,90210,A_seed json,vmax_brain,0.22893638273020886
+tier1_promotion,90210,A_seed json,k_T4_decay,0.17477537757053532
+tier1_promotion,90210,A_seed json,IC50,0.00391834390145507
+tier1_promotion,90210,A_seed json,inf_threshold,0.0
+tier1_promotion,90210,A_seed json,k_inf,0.0
+tier1_promotion,90210,A_seed json,k_res,0.0
+tier1_promotion,90210,A_seed json,rho_g,0.0
+tier1_promotion,90210,A_seed json,rho_i,0.0

@@ -1,0 +1,11 @@
+check,result,detail
+"required columns present (k, mean, SD, pct change vs k=0.06, CI)",True,"k,mean,SD,n,pct_change_vs_k0.06,ci_lo,ci_hi"
+row count / unique k,True,"exported 44, recomputed 44, unique k 44"
+k values equal,True,max rel diff 0.00e+00 (CSV stores k to 7 significant digits)
+"row at k=0.06 has pct change 0 and CI [0,0]",True,"[{'k': 0.06, 'mean': 24.99750141253419, 'SD': 19.348578482267616, 'n': 50, 'pct_change_vs_k0.06': 0.0, 'ci_lo': 0.0, 'ci_hi': 0.0}]"
+"SD uses ddof=1, n=50 realizations (CRN across k)",True,
+column mean matches independent recompute from saturation_sweep_redesigned_v3.json raw,True,max abs diff 2.274e-13
+column SD matches independent recompute from saturation_sweep_redesigned_v3.json raw,True,max abs diff 5.684e-14
+column pct_change_vs_k0.06 matches independent recompute from saturation_sweep_redesigned_v3.json raw,True,max abs diff 1.776e-15
+column ci_lo matches independent recompute from saturation_sweep_redesigned_v3.json raw,True,max abs diff 9.095e-13
+column ci_hi matches independent recompute from saturation_sweep_redesigned_v3.json raw,True,max abs diff 4.547e-13
